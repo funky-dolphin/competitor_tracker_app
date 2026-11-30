@@ -1,6 +1,46 @@
 {
-  "updated": "2026-11-29T23:37:45Z",
+  "updated": "2026-11-30T05:46:24Z",
   "signals": [
+    {
+      "company": "Apple",
+      "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
+      "summary": "Apple and F1 ACADEMY™ today announced that the all-female racing series will stream on Apple TV in the United States beginning in 2027.",
+      "badge": "new",
+      "date": "2026-11-30"
+    },
+    {
+      "company": "Apple",
+      "title": "Meet the 2026 App Store Award finalists",
+      "url": "https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/",
+      "summary": "Apple announced the finalists for the 2026 App Store Awards, recognizing 45 developers from around the world for exceptional apps and games.",
+      "badge": "new",
+      "date": "2026-11-30"
+    },
+    {
+      "company": "Apple",
+      "title": "Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend",
+      "url": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/",
+      "summary": "Formula 1® returns to the U.S. this weekend for the FORMULA 1® HEINEKEN LAS VEGAS GRAND PRIX™ 2026, streaming live on Apple TV.",
+      "badge": "new",
+      "date": "2026-11-30"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Podcasts names Baby, this is Keke Palmer the 2026 Show of the Year",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/",
+      "summary": "Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, honoring the podcast for its exceptional quality and cultural impact.",
+      "badge": "new",
+      "date": "2026-11-30"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple launches research study to explore the use of AI for health",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
+      "summary": "Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app.",
+      "badge": "hot",
+      "date": "2026-11-30"
+    },
     {
       "company": "Anthropic",
       "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
@@ -11,9 +51,17 @@
     },
     {
       "company": "Anthropic",
-      "title": "SpaceX Has $1.25 Billion a Month Riding on the “Claude Sabotage” Claims Musk Is Spreading - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdHZIalJrTENvMWo4OU5zNnI2dVRJWE1mYm1rbS1xMVJMOV9QX0xBcHJBQ3B3YzNkWkdleWxsNEU0MFA4R2ZycDJDRVFpTXEwMzR4YW1fOHJ0VGNCQ2RlVXJScnFsMzZ3M0Q3RGF5TkNVY2U2MHM0MkJ0ZUJMaFdVLTF4SHVpc1FMQzM0LTMyTUpZNTFKRWd2VzE3NFIwQlJYWXV5aW1pYUtIRW1pT191OHJiWEwybDdYYlZCWGFuTk9KamxSVEtTYzA5SE9iZ0NMRkh2TXJtQzFFSlVibWJjQVFlbmw0Tkpn?oc=5",
-      "summary": "SpaceX Has $1.25 Billion a Month Riding on the “Claude Sabotage” Claims Musk Is Spreading TIKR.com",
+      "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+      "summary": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy Wccftech",
+      "badge": "new",
+      "date": "2026-11-29"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHZVSHJ3eHB1Rjg0NUpqT2dHSGp5ck03TUM0a2ZIVzRoci1XSzZhWDhGdDlMSlI4M2xidWFoTUhLdmhmUmlGRVZZNTFmRE9jVHJkQ1ZCZVRadmUxTVI3UmRkemlMTXVPVVFuTmd6RTBRYXpYa04wZFhENm93Y0dyOTNvcjd3c3hEcUduUnFfSVlmUmNEUGpKN1ctb1VFTnplN1RLTk4tdHFrRjBBZGZlYUp4Zw?oc=5",
+      "summary": "Anthropic engineer sparks massive AI cybersecurity panic with vague post about cryptography New York Post",
       "badge": "new",
       "date": "2026-11-29"
     },
@@ -22,6 +70,14 @@
       "title": "Who will reap the riches of the AI Gilded Age? - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEZRSFNjUzEyLW1VamdEcmw3ZFc5V3JjQWFqcG1adzg1bVlMZFRmSnZqTGE5bTFTajBLNGxta2RQSnpBbFhBVjB6VldRc1RDaDlmWTFJcUttQjZ2UjNCMkRzdmlMRkFlOGQ2MS0waWJkdnlGclFDVkZOWjhKV0NlVEdFaUR6UW04eDJidUJpLVk5aTdRSnpoQldiMGdBUQ?oc=5",
       "summary": "Who will reap the riches of the AI Gilded Age? The Guardian",
+      "badge": "new",
+      "date": "2026-11-29"
+    },
+    {
+      "company": "Anthropic",
+      "title": "SpaceX Has $1.25 Billion a Month Riding on the “Claude Sabotage” Claims Musk Is Spreading - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdHZIalJrTENvMWo4OU5zNnI2dVRJWE1mYm1rbS1xMVJMOV9QX0xBcHJBQ3B3YzNkWkdleWxsNEU0MFA4R2ZycDJDRVFpTXEwMzR4YW1fOHJ0VGNCQ2RlVXJScnFsMzZ3M0Q3RGF5TkNVY2U2MHM0MkJ0ZUJMaFdVLTF4SHVpc1FMQzM0LTMyTUpZNTFKRWd2VzE3NFIwQlJYWXV5aW1pYUtIRW1pT191OHJiWEwybDdYYlZCWGFuTk9KamxSVEtTYzA5SE9iZ0NMRkh2TXJtQzFFSlVibWJjQVFlbmw0Tkpn?oc=5",
+      "summary": "SpaceX Has $1.25 Billion a Month Riding on the “Claude Sabotage” Claims Musk Is Spreading TIKR.com",
       "badge": "new",
       "date": "2026-11-29"
     },
@@ -38,6 +94,14 @@
       "title": "Anthropic's IPO Broke Records, But Should You Buy ANT Here? - Forbes",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5",
       "summary": "Anthropic's IPO Broke Records, But Should You Buy ANT Here? Forbes",
+      "badge": "new",
+      "date": "2026-11-29"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Satya Nadella's \"slop\" essay sent \"Microslop\" trending, and now the Copilot he designed as \"a copilot, not as an autopilot\" has an Autopilot that works while you sleep - Windows Latest",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPRFluNndENnlmSmprTDJCei1Mbm1Fb1d0cml0aWRMYVFYY3pNMmJrV0NMRTVITWlkbmNCZWJUbWJnaE1HOXFYSW1iRXpZUklhVmp2cGh2dE9wOGh2UDRhcGxaWlI3NnFSNGp3NWFQRE95cnlhMlVIX09xb1RtdWlnNEZKQnNzN0F6M052VDdQZkxfVVRVOThaWXA5eUg3ZEpsOEZuUDNzY0d0SVNnTWx0cUNPeXVFMWw4S1hORFZ0SXg0SVRwWHg2M25Wck9uR21UN0ZkMmdsRm9xZ1ZTdjE0bVNFbmVjY1F0bkxGRVU2T3FsSHRLTXlpTW5tVXF1WXBud0NXeER1dF9rRVFLLUdsM05yTk9MSGF6ZWNwaS1PS2lJSW83bWEw?oc=5",
+      "summary": "Satya Nadella's \"slop\" essay sent \"Microslop\" trending, and now the Copilot he designed as \"a copilot, not as an autopilot\" has an Autopilot that works while you sleep Windows Latest",
       "badge": "new",
       "date": "2026-11-29"
     },
@@ -66,46 +130,6 @@
       "date": "2026-11-29"
     },
     {
-      "company": "Apple",
-      "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
-      "summary": "Apple and F1 ACADEMY™ today announced that the all-female racing series will stream on Apple TV in the United States beginning in 2027.",
-      "badge": "new",
-      "date": "2026-11-29"
-    },
-    {
-      "company": "Apple",
-      "title": "Meet the 2026 App Store Award finalists",
-      "url": "https://www.apple.com/newsroom/2026/11/meet-the-2026-app-store-award-finalists/",
-      "summary": "Apple announced the finalists for the 2026 App Store Awards, recognizing 45 developers from around the world for exceptional apps and games.",
-      "badge": "new",
-      "date": "2026-11-29"
-    },
-    {
-      "company": "Apple",
-      "title": "Formula 1® Las Vegas Grand Prix™ streams live on Apple TV this weekend",
-      "url": "https://www.apple.com/newsroom/2026/11/formula-1-las-vegas-grand-prix-streams-live-on-apple-tv-this-weekend/",
-      "summary": "Formula 1® returns to the U.S. this weekend for the FORMULA 1® HEINEKEN LAS VEGAS GRAND PRIX™ 2026, streaming live on Apple TV.",
-      "badge": "new",
-      "date": "2026-11-29"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Podcasts names Baby, this is Keke Palmer the 2026 Show of the Year",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/",
-      "summary": "Apple Podcasts names Baby, this is Keke Palmer as its 2026 Show of the Year, honoring the podcast for its exceptional quality and cultural impact.",
-      "badge": "new",
-      "date": "2026-11-29"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple launches research study to explore the use of AI for health",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
-      "summary": "Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app.",
-      "badge": "hot",
-      "date": "2026-11-29"
-    },
-    {
       "company": "Perplexity",
       "title": "From Loss Curve to Decision Rule — Perplexity Series Part 4 - Medium",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa0M0QWhZSEp5bkl6dWpMYVY2WUdXVnhqSjMzVDRIZ0ZVRVhGbkR0Y0Z6OE5FX21WbExTcy1mSkFuT3hpQXF3czRneFlYWjJjaXpodkU4NVlzU0xnOTVGVkpKaGVIeEhnTHVlclZJRnFQTzNMN0xFVmdCQVVnQU1fMHNfRmVoVzRvNzFJeUI0MXVTM0VrZXdTei1HbUsya3k3TlhzMw?oc=5",
@@ -118,14 +142,6 @@
       "title": "Perplexity Objectives, Emergent Agent Behavior, and Swarm Verification in Modern AI Systems + Video - Howl.Link",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BZzkzOTk3RnZBR012MlppWnhGSGhqWUpBUlBaSkxfTzZmN2NTTEVmZFgxSnZsemgtbmFr?oc=5",
       "summary": "Perplexity Objectives, Emergent Agent Behavior, and Swarm Verification in Modern AI Systems + Video Howl.Link",
-      "badge": "new",
-      "date": "2026-11-29"
-    },
-    {
-      "company": "Perplexity",
-      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5",
-      "summary": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It The New York Times",
       "badge": "new",
       "date": "2026-11-29"
     },
@@ -186,26 +202,18 @@
       "date": "2026-11-28"
     },
     {
-      "company": "Anthropic",
-      "title": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRXpqUk5GVF9OdDBLMHdCMjNEeGpCRmItZEtDUzV2c21SeEluQURfUTFtaF9SUm1sNFlGM1NOeTU3ODJIcFBjdUVwXy1RY3YtRFdoOWdvYnVIMmNGdUlFaFc4dkxad3YxRWhOenhFVVdZMzMwemJrU2daQzhXeW5wcWI2UFRxa0tzT2dtMjcyT09LWklmNllvZEpRb2xEZzA0SlE?oc=5",
-      "summary": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst The Guardian",
-      "badge": "new",
-      "date": "2026-11-28"
-    },
-    {
-      "company": "Anthropic",
-      "title": "With ‘Lotto Ticket’ Fortunes, a Scramble to Manage Anthropic Employees’ Wealth - The Information",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQnlMcDNfMGhJdDN2cUN1SDdXT3lxazNuWkh5ci1kTHNOLVl6cElBLUFvX2ZIb2hSZk52amZJMHFrZlBVSnlySng2ZHdmS3gyRG5KbnNIcjJ4OXhmclEyd1Zld0FCb0x6TjVvdE9yS0I3ZU1aY0c2UFR3RFY2NzlKV05QQTJzN29qY1FTN2NJek03aHhCel94S2Z2NGJmX0NScG1ZWFdYdw?oc=5",
-      "summary": "With ‘Lotto Ticket’ Fortunes, a Scramble to Manage Anthropic Employees’ Wealth The Information",
+      "company": "Perplexity",
+      "title": "Perplexity Time Machine Closes AI Evaluation’s Hindsight Loophole - The Futurum Group",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEo3SF90RWYzaHVCd1ZOaUF5WU4tdnVpalZidmJldU5DWWhOUDh2Y1ZjX0llVlNEeGRiNU1uMGRrTFFOYzJteDB1US1EUndrTENHQTBMYWV3UDJVY3N1NHg5WWNoYjNLMVNTSEJDeWxVdmQ5TWpfTjE1WXRHSjRiNjRnOFRQeU53MExnanV5UDU4OE1DWllnQVRBWVFNS2tG?oc=5",
+      "summary": "Perplexity Time Machine Closes AI Evaluation’s Hindsight Loophole The Futurum Group",
       "badge": "new",
       "date": "2026-11-28"
     },
     {
       "company": "Perplexity",
-      "title": "Perplexity Time Machine Closes AI Evaluation’s Hindsight Loophole - The Futurum Group",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEo3SF90RWYzaHVCd1ZOaUF5WU4tdnVpalZidmJldU5DWWhOUDh2Y1ZjX0llVlNEeGRiNU1uMGRrTFFOYzJteDB1US1EUndrTENHQTBMYWV3UDJVY3N1NHg5WWNoYjNLMVNTSEJDeWxVdmQ5TWpfTjE1WXRHSjRiNjRnOFRQeU53MExnanV5UDU4OE1DWllnQVRBWVFNS2tG?oc=5",
-      "summary": "Perplexity Time Machine Closes AI Evaluation’s Hindsight Loophole The Futurum Group",
+      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5",
+      "summary": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It The New York Times",
       "badge": "new",
       "date": "2026-11-28"
     },
@@ -299,17 +307,9 @@
     },
     {
       "company": "Meta",
-      "title": "A Merry Meta Deal: Score 25% Off Meta’s AI Glasses for Black Friday - PCMag",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzhCa2doQW9Od25VZEVFVHRXb0VFMUlrbGpDaTVfSFpmTE52UEpkTUV1WTY3djJIbVc4MDdLMko5X2RxVnZCMFl1OE1jYjFRQS11MTItOFRabkRGY29ZalN5VVhreXg3eGp1dEZGYjg4QTFCY3l2Sm5udnVRWm84NVAyOEpONEpzTEg5aFNiSEttak92WEhB?oc=5",
-      "summary": "A Merry Meta Deal: Score 25% Off Meta’s AI Glasses for Black Friday PCMag",
-      "badge": "new",
-      "date": "2026-11-27"
-    },
-    {
-      "company": "Meta",
-      "title": "Meet Mister Toad: can Meta’s AI assistant plan my family’s life? - The Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWU9aZTNMdkw4dHl3WmlvVUhwRWV2eDhnbkpVVVE0b1E1MXM3ZWx6ZEZrWnJ4Rjh0MVlpZlI0a21IbEFua2xva0JSdElSUkx5QkVFbjNvRnc1MFFXQkhOMnVERmZ3U3NIRTMtRG5seEUyR0xiWUdteElzcWl3c3drRlRkLVVUM2ZoeHE4WA?oc=5",
-      "summary": "Meet Mister Toad: can Meta’s AI assistant plan my family’s life? The Times",
+      "title": "I let Meta’s new AI agent Muse organise my life. It started building files on my children - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEV1ekJzb25rRjlPN3R5bzRybzgxaEFjSkg3ZWV6cWpjSjlBT3JiT3JGY2ZQUlFQcFRZYXVXYk0zS0JCZjdLa0JmYzhTbWpmMmtrSXdGcUpuc3B0MU9GbjNndXpoODFmR0g0alZlNDN4QTVuLUgxMDVPSndBb0pnUXBScDcyTFJ2RVNzOXBWbXBnZw?oc=5",
+      "summary": "I let Meta’s new AI agent Muse organise my life. It started building files on my children The Independent",
       "badge": "new",
       "date": "2026-11-27"
     },
@@ -318,6 +318,14 @@
       "title": "Mark Zuckerberg's Thanksgiving menu: 'GTA 6,' smoked meat, and Meta's AI gadget - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmhnZExvVTVEWHhibWNmUjBWZkktZFQ4MGM1RG5NMnBETUVLMG43aHdMZFpBck5oVklycDE3THRKS05VOE5adlcxNDMwd29HVkhCVUpKZDV5UnFSQjR1R1dWZGJESWtFaThOTVNyVVUxTUlsaV9IYzlXWlM3X1REclEyUjNOakpTeHIxbmY3OGhwZUNZWmJuZFNFTGRKN0ZpTjRzRFItcUY?oc=5",
       "summary": "Mark Zuckerberg's Thanksgiving menu: 'GTA 6,' smoked meat, and Meta's AI gadget Business Insider",
+      "badge": "new",
+      "date": "2026-11-27"
+    },
+    {
+      "company": "Meta",
+      "title": "Meet Mister Toad: can Meta’s AI assistant plan my family’s life? - The Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWU9aZTNMdkw4dHl3WmlvVUhwRWV2eDhnbkpVVVE0b1E1MXM3ZWx6ZEZrWnJ4Rjh0MVlpZlI0a21IbEFua2xva0JSdElSUkx5QkVFbjNvRnc1MFFXQkhOMnVERmZ3U3NIRTMtRG5seEUyR0xiWUdteElzcWl3c3drRlRkLVVUM2ZoeHE4WA?oc=5",
+      "summary": "Meet Mister Toad: can Meta’s AI assistant plan my family’s life? The Times",
       "badge": "new",
       "date": "2026-11-27"
     },
@@ -352,14 +360,6 @@
       "summary": "Frontier AI Speedometers and Capability Thresholds: OpenAI’s Perplexity Proposal Reshapes Model Governance and Security + Video Howl.Link",
       "badge": "new",
       "date": "2026-11-26"
-    },
-    {
-      "company": "Microsoft",
-      "title": "\"Six months behind is a great place to be\": Satya Nadella admits Microsoft doesn't mind if Copilot runs on AI that's months behind, as long as it's cheaper, and most users let it pick - Windows Latest",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOVjdUTFU0ekNKZTcwbWE2Y3dUb2dVWmNjRjFRSXdraElFMTRfeUdYVVE4NGR2dGg4d09JclM4bWxyS0YydGkwLXdYSGwtbWd1WUF3OXg2cllxQ2hPamE5MTRBSmtZLW9yS0xDN0JMZDFzbVR6NlVOX1F0MzdEZEdRclNJcG9ab1VnMFJZYnA3QzU2bXpvMHd1c21zZV9MRE9RY0sza0lCOWZGM09lc2RYZklUVEdSZ1BBTllNRU1oYURQT09CcnI4NDJ2ZXNkT2cyTG0xSjk5aFcyVHl4eTh6aXdrNGRzLVNYd2IyX0NsM0JEUjFKNmttWVlEdjg1cTBCZElRTW5nazJISHFUWThsTkY5cVcwVkc3cjcxbXJlLU1vOEJsYldLbVMwVTdrSmpQTXZZVkNKb3E5bjladHc?oc=5",
-      "summary": "\"Six months behind is a great place to be\": Satya Nadella admits Microsoft doesn't mind if Copilot runs on AI that's months behind, as long as it's cheaper, and most users let it pick Windows Latest",
-      "badge": "new",
-      "date": "2026-11-25"
     },
     {
       "company": "OpenAI",
