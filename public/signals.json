@@ -1,11 +1,43 @@
 {
-  "updated": "2026-12-05T15:03:21Z",
+  "updated": "2026-12-05T23:44:18Z",
   "signals": [
+    {
+      "company": "OpenAI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
+      "summary": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards The Guardian OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ TechCrunch Anthro",
+      "badge": "new",
+      "date": "2026-12-05"
+    },
     {
       "company": "Anthropic",
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
       "summary": "Keep AI under human control or risk extinction, Anthropic investor warns BBC",
+      "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Better AI Stock: Anthropic vs. Nvidia - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oRVMxRWpENHRnRVZWdHhURThSREJwRFIzZWpQTjJ4WHRZT1dYODE5SWRaVjZYdmx4NW94T1NZdG9FT1Zac2M3MWI0VFJFWk5GVE5NSjFwUDFxMTkxQUFKc2JFcXB0TFU1YkY5Smc2TG54MWdkTFE?oc=5",
+      "summary": "Better AI Stock: Anthropic vs. Nvidia Nasdaq",
+      "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic and OpenAI 'aggressively' changing their systems to cope with AI advances - Sky News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUlBTWmxkMy1rZURHc0gybk1uSl9DR0VzRHFDNERuaE1Wd29xN1ZBVm9SRG1VdHZvY3N3NnhCLWhCb205aUhkTlJrcTdkYVRYR1NxMnhFQVJ0WUxyQmY5ajRCVl9KTlVGUjRYNnVteThnUmJZaFh1WmhOc1N3eFBvU2paZFBxX3o1cUxpN0ljWWJRLUpXaU8wbHZ5NkdrUldnY1Fkbnh6bVNRdGV4cmJWRHVJbUFfRW8?oc=5",
+      "summary": "Anthropic and OpenAI 'aggressively' changing their systems to cope with AI advances Sky News",
       "badge": "new",
       "date": "2026-12-05"
     },
@@ -66,6 +98,14 @@
       "date": "2026-12-05"
     },
     {
+      "company": "Perplexity",
+      "title": "How To Get Better Answers From Perplexity - Engadget",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FSlJQNUdqRmQ2ZXZnX0NIeGxJalllU3lkSFpjcExvZHZINHY3SGpNTGNPcGE2YUIwM0o1RUxFdmNnRFh6UXd5dkZveTQ2LWNycXBZU0dtY2tmZHJsaS1CR0YxMFVjT0QwNmRBZzRiQjc1OFlJM1E?oc=5",
+      "summary": "How To Get Better Answers From Perplexity Engadget",
+      "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
       "company": "OpenAI",
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
@@ -122,22 +162,6 @@
       "date": "2026-12-04"
     },
     {
-      "company": "Anthropic",
-      "title": "Anthropic’s Dario Amodei Calls For Legal Waiting Periods Of Successive AI Frontier Models, But Gotchas Abound - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONDQxQXZvOWxNc1pmd1VubkdwZ1BvQjVZbWRhWU85cEVWdUZUTEFVQmN3a0pULVk2SFc4QmpjVExKeU14TjhsY0tjMUxTRzRnZ2IzdmhuVy1xaGhwaUdZS0hMMC0zMG14b09vZkxhQ3dMek1hSV8wZTd0alNUU0ZBOXN2WlhTYUxXV2lOSzRfa01FTUVIbHB6bnB5a0lLdEcxc1A1UkNiZnEydDlKNjBaS3NVUDZsbGN5T29oX3d3UjY4aTRBX1pxR2V3Rmd0ZkZrT2RfZXNpRVZaUnZfZjlaRG9pR2NhTFd1ZGF5UHJJSVU?oc=5",
-      "summary": "Anthropic’s Dario Amodei Calls For Legal Waiting Periods Of Successive AI Frontier Models, But Gotchas Abound Forbes",
-      "badge": "new",
-      "date": "2026-12-04"
-    },
-    {
-      "company": "Anthropic",
-      "title": "My 3 Top AI Stocks to Buy in December - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcF81dks5X2VnWWcySFN4WjNNaTNnejNUaXFXbEVXYktXbHdHLVFWd0doVklXNWFuVmlGRU9JQkl1Q0lyRDJQRGhhb0pTaVVEZ2J0Q2paTTY4bHQ2c2tUblJDaDFULWViOWlURlFJekVvZml4NHd2MDdkYUszX2pYYy15WWdYZ1B2Y29nUg?oc=5",
-      "summary": "My 3 Top AI Stocks to Buy in December Yahoo Finance",
-      "badge": "new",
-      "date": "2026-12-04"
-    },
-    {
       "company": "Microsoft",
       "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you've been wishing for - Windows Blog",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3RXUEdEeFp2ZzVEd3VUNXU1UktJOTc5Rzlvb0hJa3NIc0dTanZ1MWtIWDZWbUpvZ1owU0JFWmMtOEJYZGFkMUo5Y0lkMGdlQkxfZDBmRnlrLTlDZHlXWW1SNERnRXR3VEpzT0tjbFpwRmluYU11MXVBclYxREtvSTBLLW83ZjRrTnliNnZSc0JnVlhTRV9tQmJqS3VJaTFpdlVzSTJlb3I3RUhKMHJaVDZqYkZ3ZkVWQWRzMFVxMDJiQ3luM2hyRUNFdU84Q0pCY0FxdUdqb1cwdlNUbllR?oc=5",
@@ -171,17 +195,17 @@
     },
     {
       "company": "Meta",
-      "title": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HbHVYb000NF9kQTZwcjRFeGdoWXR6NEtDRGdZemp4V3cyNjVYV1lfTkd6c2JmUmZ4QmpxOTJuZEtMbVpva3dqdnNKTjBoZGlCNHRRaHFVOTd4R2NiVU0tNnNDSXQ4OGVZMUxsWVB3N09PMjhyRThF?oc=5",
-      "summary": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets Gizmodo",
+      "title": "Meta's Llama Predicts DOGE Beats XRP by 2027 - Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90RkVuM29icjdXbFBvMVVRTnVxdUY1X2FOX2NKVGpBeC1uWkFBb2VBMUlmd2xWQm82Wl90UWZ2azU2SzBQdE9YTnVWdkRSU19hYkI0V3dKOTlKNW9QX0VQWjNZZnFQWmZhWm9hR2twMmtwcjZ2Yl9DWQ?oc=5",
+      "summary": "Meta's Llama Predicts DOGE Beats XRP by 2027 Cryptonews",
       "badge": "new",
       "date": "2026-12-04"
     },
     {
       "company": "Meta",
-      "title": "Meta's Llama Predicts DOGE Beats XRP by 2027 - Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90RkVuM29icjdXbFBvMVVRTnVxdUY1X2FOX2NKVGpBeC1uWkFBb2VBMUlmd2xWQm82Wl90UWZ2azU2SzBQdE9YTnVWdkRSU19hYkI0V3dKOTlKNW9QX0VQWjNZZnFQWmZhWm9hR2twMmtwcjZ2Yl9DWQ?oc=5",
-      "summary": "Meta's Llama Predicts DOGE Beats XRP by 2027 Cryptonews",
+      "title": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HbHVYb000NF9kQTZwcjRFeGdoWXR6NEtDRGdZemp4V3cyNjVYV1lfTkd6c2JmUmZ4QmpxOTJuZEtMbVpva3dqdnNKTjBoZGlCNHRRaHFVOTd4R2NiVU0tNnNDSXQ4OGVZMUxsWVB3N09PMjhyRThF?oc=5",
+      "summary": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets Gizmodo",
       "badge": "new",
       "date": "2026-12-04"
     },
@@ -206,14 +230,6 @@
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "url": "https://openai.com/business/customer-stories/pillsbury",
       "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
-      "company": "Anthropic",
-      "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5",
-      "summary": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow The New York Times Anthropic says mathematical find raises questions about some forms of post-quantum encryption Reuters",
       "badge": "new",
       "date": "2026-12-03"
     },
@@ -307,6 +323,14 @@
     },
     {
       "company": "Meta",
+      "title": "Meet Muse Charm, the First Device Made for Your Muse - www.meta.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmViTzFSNWxpZUhodDB0OHNBbDFOX09QNE1fZ2RDb1l5S05mMk1ta256WnFYanAzWmR0YWUwek0xTmg3SHctenFzbERIWmU4ZFpSRUhJYzNUS05mNkhsUnhyQS0zQk9hRUtISmRoMmZRYkhwYzdXVkRyanBQTWdoTGl0VUc?oc=5",
+      "summary": "Meet Muse Charm, the First Device Made for Your Muse www.meta.com",
+      "badge": "new",
+      "date": "2026-12-03"
+    },
+    {
+      "company": "Meta",
       "title": "Meet Muse Charm, the First Device Made Just for Your Muse - Facebook",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnR3UXpDcFFNWnhkMkxUdmV1by05bTUxcGozR2FhdXRjNkZqcjVTendPUkRhTHhWZW5VbklKeGRmMHFiWEpQdXJRTzFITER0YkluRy1TakxQaEdzR2FsSXltazUyMXU2d29DVUtrSEFwaGpzakJETXVNQTJyakVUSnB1Rm1SRWdqQUdyMC1uaDlSaVN4UjB0SC0wZ9IBoAFBVV95cUxPSlZSaVZ5TDlqWEJsZThldGh5N3Ztbkh4ZmtQZEdkc3Eyb1dSOWh0dFVacHdMckZYVHRQTExnSnQ1b2dwb2dwazdwLVJCbHIxSVIxRUhxUjVhYkJxUVBWUXNEUU9rMWcxZnhZWTZGNzd4QTRvak02UzVSb2M0N2lxTy00dGRReDJRQWk4QjlocjlPVE9Od3RBcEx0dlRfODB0?oc=5",
       "summary": "Meet Muse Charm, the First Device Made Just for Your Muse Facebook",
@@ -326,14 +350,6 @@
       "title": "Meta considers smartphone and 'constellation' of other AI devices - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1ctSUhBLWJXWlN3STd3RWNPSGd0a1F1bkg5aEpFVGJaVTE5UzR2M2licmNsdTFMMGRmU0dqY1VfSVNDaFpETmpKVVZCWEh6SThyZ2IxeFlNaFZ1UmpESEh5cDMyRHBXSFMwZFBaYlFzUDBGSlpXbzZWSmJqQlRfY01aZ3p0azRSSUVmNnlEZF9MaGZEWlFLVzBEbkd5djdqX1Z0TFoxRzlWUFktdy1nNGtqdEpVLThuaWZVT3pkemI?oc=5",
       "summary": "Meta considers smartphone and 'constellation' of other AI devices Yahoo Finance",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
-      "company": "Meta",
-      "title": "Meet Muse Charm, the First Device Made for Your Muse - www.meta.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmViTzFSNWxpZUhodDB0OHNBbDFOX09QNE1fZ2RDb1l5S05mMk1ta256WnFYanAzWmR0YWUwek0xTmg3SHctenFzbERIWmU4ZFpSRUhJYzNUS05mNkhsUnhyQS0zQk9hRUtISmRoMmZRYkhwYzdXVkRyanBQTWdoTGl0VUc?oc=5",
-      "summary": "Meet Muse Charm, the First Device Made for Your Muse www.meta.com",
       "badge": "new",
       "date": "2026-12-03"
     },
@@ -434,14 +450,6 @@
       "date": "2026-12-01"
     },
     {
-      "company": "Perplexity",
-      "title": "Amazon's suit against Perplexity over iPhone AI shopping assistant continues - Courthouse News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR0lzY0ZDaXRBU1NjMmg0WVY4Wmk3QmJUMHdxek52eHF4alBMdTNJb3ltOGhYWm5KTnp6VjRoQkUybXUwZm5CM3c5bUU5UWU0aVhvNDFnR1hnN0lXVEgtTXdDRU81ZDJLbDhpem94TDZ1NHY2Z0VCU2VNWENrS3otbXZGcmU4em42ejQ2SS01N2ZzNzRoQkE1UVRYN1MyWFZPdGRiMTAwWGpkQQ?oc=5",
-      "summary": "Amazon's suit against Perplexity over iPhone AI shopping assistant continues Courthouse News",
-      "badge": "new",
-      "date": "2026-12-01"
-    },
-    {
       "company": "Meta",
       "title": "Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndUWjhyWXdfdmFGOHVYLWFyVm1zaHRGX3UwZm40Z3N4THF4WUU0bGlJTDVRWmt5bE1CcW00SzJ2bWltVnV6Xzd5TkNaLU10dVRXTkNrZHJsMGkwY09vWGxScm5BYUZ6aHhtc3BvX250RjVZa3NLbmNiV3RkZ3ZsS010Q3lDRnNsLUlZU3JVUkszYi11NlNVTHJPbVI1UC1IcThUemJLeUM0dHZYcWJLbGJCdlpXVUVF?oc=5",
@@ -478,14 +486,6 @@
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "badge": "new",
-      "date": "2026-11-30"
-    },
-    {
-      "company": "OpenAI",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "badge": "new",
       "date": "2026-11-30"
     },
