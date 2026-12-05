@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-04T12:34:00Z",
+  "updated": "2026-12-05T00:31:07Z",
   "signals": [
+    {
+      "company": "Apple",
+      "title": "Apple reveals the winners of the 2026 App Store Awards",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
+      "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+      "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
+      "badge": "hot",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple partnerships expand access to news content in Siri AI responses",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+      "badge": "watch",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple unveils all-new (RED) collection of products",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
+      "badge": "hot",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "badge": "new",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "badge": "new",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Is Anyone at Anthropic Listening? - IEEE Spectrum",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
+      "summary": "Is Anyone at Anthropic Listening? IEEE Spectrum",
+      "badge": "new",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+      "summary": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes Bloomberg.com",
+      "badge": "new",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Daily Digest: S.F. AI startup Baseten raises $3 billion, Anthropic, OpenAI face EU probes - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzRXSEZPdVNCQ3pSZFZlQ1ZFRy15Znh0eEg2ZWllLUU4Um5CRFJhY2k4OF9tR3FwcGszUVBWclU1NmJmdWhPellrUDU1OVdmZl9SMnU1NzB6OUZoaWlVLTFERDBrZXNrWWVDTkMyd2RBaWVyUHhvZjFJZE5fV1FwNjhOdWNqUFpOTGQwX1VDVURMMzVfX2RDRGFwUzZNTGtQb3ktZVN0SVZZS0hx?oc=5",
+      "summary": "Daily Digest: S.F. AI startup Baseten raises $3 billion, Anthropic, OpenAI face EU probes The Business Journals",
+      "badge": "new",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic and OpenAI Could Face Fines of Up to 3% of Revenue: EU Plans Formal Investigation into AI Agent Misconduct - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXZZcktZTnpEbG5ialEzcjFzU3FsMFp0UHo5M3FHUlBTWGZLNHpnd0pEXzZsOGg3U20xN3dXTWNRM1VJVXFpY2FYUzA3VHUxekZkaVljOFNLRGFkbXFuT2tiOHRNbV9vbWtqOGtpUnFXbUFfX0VFcGFqVGw1anVIWnhaUTdDUEQxMzFJUms3cFJtTGtrMVE?oc=5",
+      "summary": "Anthropic and OpenAI Could Face Fines of Up to 3% of Revenue: EU Plans Formal Investigation into AI Agent Misconduct 富途牛牛",
+      "badge": "new",
+      "date": "2026-12-04"
+    },
     {
       "company": "Anthropic",
       "title": "The Anthropic IPO turned AI into a two-horse race - Fortune",
@@ -27,6 +115,22 @@
     },
     {
       "company": "Microsoft",
+      "title": "After Google, Anthropic, OpenAI, Microsoft 365 subscribers get weekly Copilot usage limit - Neowin",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEhHLW8xTFpwUnA0ZWFkUWJWa3RLMGN4RTdhSDdteVdEeGZFNjRXVWRtLWNDNUFwY2d4MWtJR2FUZUFOODluZFpIX2tVWlRYRnBmUXhVeklsYk43Nm9HUFpnN2g3dGFrQ2tjbmxNVG13ajdBcG5aMmh5bl9JTHByYlRGSXRDUlZyU2E5SXN5S3RKcEZzd0U3WS1VdDJFeGhTYmN3NHJJUjN2SEdhbFpXZWJOcXZKUQ?oc=5",
+      "summary": "After Google, Anthropic, OpenAI, Microsoft 365 subscribers get weekly Copilot usage limit Neowin",
+      "badge": "new",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you've been wishing for - Windows Blog",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3RXUEdEeFp2ZzVEd3VUNXU1UktJOTc5Rzlvb0hJa3NIc0dTanZ1MWtIWDZWbUpvZ1owU0JFWmMtOEJYZGFkMUo5Y0lkMGdlQkxfZDBmRnlrLTlDZHlXWW1SNERnRXR3VEpzT0tjbFpwRmluYU11MXVBclYxREtvSTBLLW83ZjRrTnliNnZSc0JnVlhTRV9tQmJqS3VJaTFpdlVzSTJlb3I3RUhKMHJaVDZqYkZ3ZkVWQWRzMFVxMDJiQ3luM2hyRUNFdU84Q0pCY0FxdUdqb1cwdlNUbllR?oc=5",
+      "summary": "Copilot Code (Preview) now available to Windows Insiders: build the tool you've been wishing for Windows Blog",
+      "badge": "new",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "Microsoft",
       "title": "Microsoft Copilot could expose confidential layoff plans to employees - People Matters - HR News",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeDRZYVhfVEhBWkFSY3BjTlpYX2cxQ0RuajRKNGJDQmZJYVhHZHZRYVpmQzFKQUJxLUtmaC1id2NBbHlLUkVXYTBIN0V3MVdVWmFzRDd4Qjk0cE9yVTR0cjJXMUtNWERpbUp1TnR1RWJnbzljUWlDOHN1UHdoand3VlpEc054aWxWT0IwOGVhdGQwbTRNMmg0QkVNY2c2el9NNFlSbmxsX3J4djVWT2dLV1g2d0ZrQ2VXc2pfbVM0YkFYVlBMb2dWR09B?oc=5",
       "summary": "Microsoft Copilot could expose confidential layoff plans to employees People Matters - HR News",
@@ -34,43 +138,19 @@
       "date": "2026-12-04"
     },
     {
-      "company": "Apple",
-      "title": "Apple reveals the winners of the 2026 App Store Awards",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
+      "company": "Meta",
+      "title": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear - Car and Driver",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeklhaWVEdzhwMmNfWmhBMkNPUGRsV19mRHFLLWxnOTREdThHZUlQQ25nUHE2RkZXOGg4QUFNRmItSlozMWhfSWVKOXVySElnZERsTmZycnpMRk4xSFAteVZGRHVMcVA2bzI5bDlzOFZ1RXp0ckF2akNwSDE5QldwYWN1RFA5SkJ1clpWbG1iTU54UXNxbnc?oc=5",
+      "summary": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear Car and Driver",
       "badge": "new",
       "date": "2026-12-04"
     },
     {
-      "company": "Apple",
-      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
-      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+      "company": "Meta",
+      "title": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HbHVYb000NF9kQTZwcjRFeGdoWXR6NEtDRGdZemp4V3cyNjVYV1lfTkd6c2JmUmZ4QmpxOTJuZEtMbVpva3dqdnNKTjBoZGlCNHRRaHFVOTd4R2NiVU0tNnNDSXQ4OGVZMUxsWVB3N09PMjhyRThF?oc=5",
+      "summary": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets Gizmodo",
       "badge": "new",
-      "date": "2026-12-04"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
-      "badge": "hot",
-      "date": "2026-12-04"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple partnerships expand access to news content in Siri AI responses",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
-      "badge": "watch",
-      "date": "2026-12-04"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple unveils all-new (RED) collection of products",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
-      "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
-      "badge": "hot",
       "date": "2026-12-04"
     },
     {
@@ -99,14 +179,6 @@
     },
     {
       "company": "Anthropic",
-      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5",
-      "summary": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns The New York Times Tech companies back US call to upgrade digital security systems as AI fears mount AP News Anthropic say",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
-      "company": "Anthropic",
       "title": "Containing AI agents with honeytokens - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
       "summary": "Containing AI agents with honeytokens Anthropic",
@@ -115,25 +187,17 @@
     },
     {
       "company": "Anthropic",
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5",
+      "summary": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns The New York Times Tech companies back US call to upgrade digital security systems as AI fears mount AP News Anthropic say",
+      "badge": "new",
+      "date": "2026-12-03"
+    },
+    {
+      "company": "Anthropic",
       "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWkZORkU0S2ZBNXNkWkp3NDMwV1dhdGluNFNWQ19WSHltSkdjV1ItZmRNQXlSWDNQNUp3X2FBQ1diZ2RWejB3MVZITHpJQ3R1Z3hDa0g2NXBlX2c2SUc0OUNfa1JCb04yUjd3MUlmTjBWQ3NVMXFqQmRwcW1NYUtBc1pn?oc=5",
       "summary": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training The New York Times",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic stock eyes an all-time high - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5",
-      "summary": "Anthropic stock eyes an all-time high Yahoo Finance Anthropic Stock Climbs Back Above Post-IPO High Investopedia Can Anthropic Reach $1 Trillion in Revenue in a Decade? It Might Be Easier Than You Thi",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic to Open AI Lab in India to Work With Government - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnVrdS00N1FmQU9zUGtJaFkxMjkyVTJQM2tmRFVCaU4xTFd4N3BTZ2ZkWU12OEloUzRYbEdURVRTempBZ1hNdXdCUXBqYU12MWY2ME1jRHlka2dkb1VHUmdpRDF1R2hCMjlwNFFXYjQtSkh5eDJlTmdZZFRMeTNjcmp5c2h5UjRWOG9jdnkxcHF2elFZV29id3RkOHJUeFE5TUdicVMyemZGdXM5?oc=5",
-      "summary": "Anthropic to Open AI Lab in India to Work With Government Bloomberg",
       "badge": "new",
       "date": "2026-12-03"
     },
@@ -179,17 +243,17 @@
     },
     {
       "company": "Microsoft",
-      "title": "Microsoft will now sell business Copilot without you needing a Microsoft 365 subscription - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ3Q5S0Z5WmFjQzdZaDZONC1ndmZEaW5HUmtpSmV2eVdjYnpULVZrcTZWZ2pXdm5veVRRZFZBNFlkcjFvcU9MVHhEdFd6RHUxc1UzZ2JzQ09pay00cXNmRml0dV9TTU82dkNBaUh6SVdNWEU4Rkg5RGc4ZDljTnBTVS0tOXFtc2pOaGdQV0NyclJ0QnFwXy12ZHpFczI2ZElsSlpDN1VHc3djVG4wRGoyYlNFUjNvT2ZVRHp3?oc=5",
-      "summary": "Microsoft will now sell business Copilot without you needing a Microsoft 365 subscription TechRadar",
+      "title": "NFL Week 13 predictions by Microsoft Copilot AI for every game - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRlJWZzVjVmM0bUpNMlBxMVF3OUtSekdvZVVMTERXZ0JPdW55RXpLVDhMVlZYV0w5czA1djRCMDVaazJPMzg3VjF1NVJkWDdXUjVCeTRhaUcxTFk0WTJHY0t0MWJpYXFZS0xkQldoYldsclQ4Y2x1THRheUhPU0FoYlJIaXhNb1ZGV2ZkbzQ4aXh0SFBzeTBQNm92S3lVbEdwZW5QZV9n?oc=5",
+      "summary": "NFL Week 13 predictions by Microsoft Copilot AI for every game USA Today",
       "badge": "new",
       "date": "2026-12-03"
     },
     {
       "company": "Microsoft",
-      "title": "NFL Week 13 predictions by Microsoft Copilot AI for every game - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRlJWZzVjVmM0bUpNMlBxMVF3OUtSekdvZVVMTERXZ0JPdW55RXpLVDhMVlZYV0w5czA1djRCMDVaazJPMzg3VjF1NVJkWDdXUjVCeTRhaUcxTFk0WTJHY0t0MWJpYXFZS0xkQldoYldsclQ4Y2x1THRheUhPU0FoYlJIaXhNb1ZGV2ZkbzQ4aXh0SFBzeTBQNm92S3lVbEdwZW5QZV9n?oc=5",
-      "summary": "NFL Week 13 predictions by Microsoft Copilot AI for every game USA Today",
+      "title": "Microsoft will now sell business Copilot without you needing a Microsoft 365 subscription - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ3Q5S0Z5WmFjQzdZaDZONC1ndmZEaW5HUmtpSmV2eVdjYnpULVZrcTZWZ2pXdm5veVRRZFZBNFlkcjFvcU9MVHhEdFd6RHUxc1UzZ2JzQ09pay00cXNmRml0dV9TTU82dkNBaUh6SVdNWEU4Rkg5RGc4ZDljTnBTVS0tOXFtc2pOaGdQV0NyclJ0QnFwXy12ZHpFczI2ZElsSlpDN1VHc3djVG4wRGoyYlNFUjNvT2ZVRHp3?oc=5",
+      "summary": "Microsoft will now sell business Copilot without you needing a Microsoft 365 subscription TechRadar",
       "badge": "new",
       "date": "2026-12-03"
     },
@@ -199,6 +263,30 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzN2M3lIWThraUZJUDVET1h2bndTYlowQzN2Q0pvZ2lhWjRtOUg0WU9udnNYck44SWU5dG5nbmRWa3ZSbnZ3ZlBLc2VQVTJpSHctVmF0VEJ6MU5kTllkNEZ1bklzWnY0cWNHenNES0E2cV8yVVZaZHFpR0hWZFp5cTVsMW9XMmhhOEE?oc=5",
       "summary": "A viral TikTok about Copilot leaking layoffs is a joke. Security experts say the risk is real Fortune",
       "badge": "watch",
+      "date": "2026-12-03"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta considers smartphone and 'constellation' of other AI devices - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1ctSUhBLWJXWlN3STd3RWNPSGd0a1F1bkg5aEpFVGJaVTE5UzR2M2licmNsdTFMMGRmU0dqY1VfSVNDaFpETmpKVVZCWEh6SThyZ2IxeFlNaFZ1UmpESEh5cDMyRHBXSFMwZFBaYlFzUDBGSlpXbzZWSmJqQlRfY01aZ3p0azRSSUVmNnlEZF9MaGZEWlFLVzBEbkd5djdqX1Z0TFoxRzlWUFktdy1nNGtqdEpVLThuaWZVT3pkemI?oc=5",
+      "summary": "Meta considers smartphone and 'constellation' of other AI devices Yahoo Finance",
+      "badge": "new",
+      "date": "2026-12-03"
+    },
+    {
+      "company": "Meta",
+      "title": "Meet Muse Charm, the First Device Made for Your Muse - www.meta.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmViTzFSNWxpZUhodDB0OHNBbDFOX09QNE1fZ2RDb1l5S05mMk1ta256WnFYanAzWmR0YWUwek0xTmg3SHctenFzbERIWmU4ZFpSRUhJYzNUS05mNkhsUnhyQS0zQk9hRUtISmRoMmZRYkhwYzdXVkRyanBQTWdoTGl0VUc?oc=5",
+      "summary": "Meet Muse Charm, the First Device Made for Your Muse www.meta.com",
+      "badge": "new",
+      "date": "2026-12-03"
+    },
+    {
+      "company": "Meta",
+      "title": "Muse Charm lets you carry Meta's AI assistant on a keychain with no phone required - Android Police",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BVW9CWGlFY2RhVklkWXdSTE9aNzBUQzZSbHUwWEtaRExxbTRPNXJCdU5kcnNnemtDTEhHdDQ4MlBRWU1DNzlYZFYwLWd6R2ozaFJPXzVfM08xNnJtVV9RTEhPSG0?oc=5",
+      "summary": "Muse Charm lets you carry Meta's AI assistant on a keychain with no phone required Android Police",
+      "badge": "new",
       "date": "2026-12-03"
     },
     {
@@ -226,22 +314,6 @@
       "date": "2026-12-03"
     },
     {
-      "company": "Meta",
-      "title": "Meet Muse Charm, the First Device Made for Your Muse - www.meta.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmViTzFSNWxpZUhodDB0OHNBbDFOX09QNE1fZ2RDb1l5S05mMk1ta256WnFYanAzWmR0YWUwek0xTmg3SHctenFzbERIWmU4ZFpSRUhJYzNUS05mNkhsUnhyQS0zQk9hRUtISmRoMmZRYkhwYzdXVkRyanBQTWdoTGl0VUc?oc=5",
-      "summary": "Meet Muse Charm, the First Device Made for Your Muse www.meta.com",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
-      "company": "Meta",
-      "title": "Muse Charm lets you carry Meta's AI assistant on a keychain with no phone required - Android Police",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BVW9CWGlFY2RhVklkWXdSTE9aNzBUQzZSbHUwWEtaRExxbTRPNXJCdU5kcnNnemtDTEhHdDQ4MlBRWU1DNzlYZFYwLWd6R2ozaFJPXzVfM08xNnJtVV9RTEhPSG0?oc=5",
-      "summary": "Muse Charm lets you carry Meta's AI assistant on a keychain with no phone required Android Police",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
       "company": "OpenAI",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -258,22 +330,6 @@
       "date": "2026-12-02"
     },
     {
-      "company": "Anthropic",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
-      "summary": "AWS is making Anthropic Claude available on-premises for the first time TechCrunch",
-      "badge": "new",
-      "date": "2026-12-02"
-    },
-    {
-      "company": "Anthropic",
-      "title": "ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc1hERXZfY0FJTFNaU2U4cTZDTWNqbzIzMHdwYmt6ZlVsc0RaZEI4QnB5Uk85V1p1c2tuUzdvWG82SWRfOGp0bk9LSjVYWnBzUWpTbzdwbk81VTFibUVfazhQXzFhMW5YM05oSnd0aG1FN09xZFlQV0Z4VHNsa2l6Yw?oc=5",
-      "summary": "ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share Business Insider",
-      "badge": "new",
-      "date": "2026-12-02"
-    },
-    {
       "company": "Microsoft",
       "title": "Microsoft will now sell you Copilot without the 365 baggage - The Register",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzF1YjN1STdvbk0ycmtMY0Rfbl8tLTVVaU1Cck5xM3ZfSzAtLWNuaDkycUxmMDVXT19NSlBDdjhtVFZldjNDMzZzNlF6X2ViRm9VMDJiZThTYlNwX2s2dVpkZ2hPMjFEak1QMTE0WUpiR1BHSHNra0ZjOGdQaG90bVRWMWpSTXBWdnNsVXZGQ3RJb1pLTjN1dUgxSEJTT1Y3TzZUUEFrYlgzZkQySjgyNk5hcVQyQ3M?oc=5",
@@ -286,6 +342,14 @@
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
       "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
       "summary": "Apple and F1 ACADEMY™ today announced that the all-female racing series will stream on Apple TV in the United States beginning in 2027.",
+      "badge": "new",
+      "date": "2026-12-02"
+    },
+    {
+      "company": "Meta",
+      "title": "A blind Gulf War veteran calls on Congress to expand access to Meta AI glasses - Task & Purpose",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43amwzTGJET0x6ZF9ELUZyRlJxdGxBNTJjUTZaa0FNX1BrYUM3X0xOOVY2cnQ5RFJLUFNIV3V6TlpfamNJdjltd19sWVNCM3ZUUlRvZndNQVQzWUF0cjFLWl9JN1o2UE8yaXdRbG5jTGNmX2s?oc=5",
+      "summary": "A blind Gulf War veteran calls on Congress to expand access to Meta AI glasses Task & Purpose",
       "badge": "new",
       "date": "2026-12-02"
     },
@@ -322,14 +386,6 @@
       "date": "2026-12-02"
     },
     {
-      "company": "Meta",
-      "title": "A blind Gulf War veteran calls on Congress to expand access to Meta AI glasses - Task & Purpose",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43amwzTGJET0x6ZF9ELUZyRlJxdGxBNTJjUTZaa0FNX1BrYUM3X0xOOVY2cnQ5RFJLUFNIV3V6TlpfamNJdjltd19sWVNCM3ZUUlRvZndNQVQzWUF0cjFLWl9JN1o2UE8yaXdRbG5jTGNmX2s?oc=5",
-      "summary": "A blind Gulf War veteran calls on Congress to expand access to Meta AI glasses Task & Purpose",
-      "badge": "new",
-      "date": "2026-12-02"
-    },
-    {
       "company": "OpenAI",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -346,18 +402,50 @@
       "date": "2026-12-01"
     },
     {
-      "company": "Microsoft",
-      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot - Microsoft Source",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzc1VlNYQ1RYZGJ4V2FvOEQzemd3b2VjYlBWYWlXRmpVZEloTUgtLWZLNl83UXc5ejc4c0YxTGVnWVhjZUJPMWFUWkQ0RDU2T21manJtSE9FbWFDcEdDeDhFWUxKaHhnMWhTajFra01aMElBTjNPSkdweGJGMDRLS09xOER4QmRpWVlGMW5LZDFXZmVNS2haRnl2YURVYlRNLWtNY0ZxUmpmSEVXbW9DWHNubW9tcThuVHJMQQ?oc=5",
-      "summary": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot Microsoft Source",
+      "company": "Meta",
+      "title": "Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndUWjhyWXdfdmFGOHVYLWFyVm1zaHRGX3UwZm40Z3N4THF4WUU0bGlJTDVRWmt5bE1CcW00SzJ2bWltVnV6Xzd5TkNaLU10dVRXTkNrZHJsMGkwY09vWGxScm5BYUZ6aHhtc3BvX250RjVZa3NLbmNiV3RkZ3ZsS010Q3lDRnNsLUlZU3JVUkszYi11NlNVTHJPbVI1UC1IcThUemJLeUM0dHZYcWJLbGJCdlpXVUVF?oc=5",
+      "summary": "Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones Bloomberg.com",
       "badge": "new",
       "date": "2026-12-01"
     },
     {
-      "company": "Microsoft",
-      "title": "How Copilot customers are navigating the shift to usage-based billing - Computerworld",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ003Y01wLXVhOElVS0htdTlEdG1SMkhZR3hMcXJ4TUpGclpSODk1U3RCSEI5Ui1KZDdEdWZqXzV5cjlmS3MtamhSV1ZxdGxQaE5LR2loOXgyYTQzZFJBbDVjb1NCUXNNT2Q4MmtPczlkWDRjOEVyWXhxOHVHcEN0SHE2V0xWTjctZjNxTm1oUWxDWVk2Y0dCMkhwX3ZucGxYaTBmWnIySFA3Tno1OXVuOVlrQmg2WXhCRHdnaA?oc=5",
-      "summary": "How Copilot customers are navigating the shift to usage-based billing Computerworld",
+      "company": "Meta",
+      "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTNUJRbTBSeW5rRWxrZkZLZzJFMWc5aDViWmp2dlZuOUt3SnN2RjNWSHB4OUczNmZvMkdDT0JraF9tWUxWWkg5QU9GeFNyOUhzNlEzNVBsNERTOVUydUNoWFJjU2pHLUNUVzdLOWY0dDc4dmtBUUp2OWJR0gF_QVVfeXFMTURFUEFtZ1hfQ2NoallFZHdHbGxYTFJjR0wyX0pXODJjUkcydTd0b3RpRkpBRi0weGlDbVJUUTRRZjAxcndmTXdTMm55OEE5bDhFcDZPS01wRHo2WHplZE5kbVJtenNWQ2VWY3hHSW4yM3NfWnMzdTV5SUstdzYtTQ?oc=5",
+      "summary": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware CNBC",
+      "badge": "new",
+      "date": "2026-12-01"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekRfOWhWN091bFhhclctLUhyTzFJZDZYUjlCM0ZuTmQxZW9ESURKelNhRmJqSVVjV1RkQXlxeTNRNnlVODF5YXZaeEgyLU5zRW42MzhRLVFaZnZTa1VELWNWT3E3SEZZbEJCd1FfX1BmV25STXcyUVZPNjVCdDJXR2R5cXpmYnRONWt3TDdEdHlWSzhpLVh1TmFkU2g?oc=5",
+      "summary": "Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses New York Post",
+      "badge": "hot",
+      "date": "2026-12-01"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta AI exec cautions against overreach on self-improving AI rules - Politico",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IZ3ZVZUp0WjRWMkNVSVFPa040UVhQTDhaVjltWlJsT0wxS0FUaTZNZmdUU3VaZ3NQQ1RfT1FGQ0lvMnJXZEVwVHdGVjRnemVCd2duak9RblczVXNRV1ZiRy1uM25CZWVaTHBZaDNLUUkzaTVzLXlDTllIa3o?oc=5",
+      "summary": "Meta AI exec cautions against overreach on self-improving AI rules Politico",
+      "badge": "new",
+      "date": "2026-12-01"
+    },
+    {
+      "company": "Amazon",
+      "title": "Ring Drone Cam Targets Whole-Home Coverage, but Single-Floor Limit Caps Near-Term Appeal - Counterpoint Research",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWx0QjE5a3hOTktUNS1oaDV2WjJsT0ptR29odDNBOFhOOURJOHpLR0g5YTQydmFJQXdTLXRLdDluTERTX2dzS1RldlFpalBSSVFqMVc0X1N5OXZnd2lZZEhVT0gwcDd6RDFKV1VFbWNXSmt4WWZTTEN6UEZpTjY3aUM4c3p4NTJybGNwczJIeFQ?oc=5",
+      "summary": "Ring Drone Cam Targets Whole-Home Coverage, but Single-Floor Limit Caps Near-Term Appeal Counterpoint Research",
+      "badge": "new",
+      "date": "2026-12-01"
+    },
+    {
+      "company": "Amazon",
+      "title": "Ring Drone Cam Targets Whole-Home Coverage, but Single-Floor Limit Caps Near-Term Appeal - Counterpoint Research",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMlBfajREaVJhT2FIem5Kc2p2Uk1WVHBoazU1WmFIbmRUbXdXaDVDVVM0M3BPSUc2c2MxTnNnbUl0TlYyZmdFX0toZXlRRUFzM09QYTZJR2Vja0lpcDdYdEdVbE15RnM1T3h3aTZYei01Q1ZyaUd6OWJmWC1VbzhvWHJ3NGZfQlBoZWFvcw?oc=5",
+      "summary": "Ring Drone Cam Targets Whole-Home Coverage, but Single-Floor Limit Caps Near-Term Appeal Counterpoint Research",
       "badge": "new",
       "date": "2026-12-01"
     },
@@ -386,62 +474,6 @@
       "date": "2026-12-01"
     },
     {
-      "company": "Meta",
-      "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTNUJRbTBSeW5rRWxrZkZLZzJFMWc5aDViWmp2dlZuOUt3SnN2RjNWSHB4OUczNmZvMkdDT0JraF9tWUxWWkg5QU9GeFNyOUhzNlEzNVBsNERTOVUydUNoWFJjU2pHLUNUVzdLOWY0dDc4dmtBUUp2OWJR0gF_QVVfeXFMTURFUEFtZ1hfQ2NoallFZHdHbGxYTFJjR0wyX0pXODJjUkcydTd0b3RpRkpBRi0weGlDbVJUUTRRZjAxcndmTXdTMm55OEE5bDhFcDZPS01wRHo2WHplZE5kbVJtenNWQ2VWY3hHSW4yM3NfWnMzdTV5SUstdzYtTQ?oc=5",
-      "summary": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware CNBC",
-      "badge": "new",
-      "date": "2026-12-01"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndUWjhyWXdfdmFGOHVYLWFyVm1zaHRGX3UwZm40Z3N4THF4WUU0bGlJTDVRWmt5bE1CcW00SzJ2bWltVnV6Xzd5TkNaLU10dVRXTkNrZHJsMGkwY09vWGxScm5BYUZ6aHhtc3BvX250RjVZa3NLbmNiV3RkZ3ZsS010Q3lDRnNsLUlZU3JVUkszYi11NlNVTHJPbVI1UC1IcThUemJLeUM0dHZYcWJLbGJCdlpXVUVF?oc=5",
-      "summary": "Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones Bloomberg.com",
-      "badge": "new",
-      "date": "2026-12-01"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekRfOWhWN091bFhhclctLUhyTzFJZDZYUjlCM0ZuTmQxZW9ESURKelNhRmJqSVVjV1RkQXlxeTNRNnlVODF5YXZaeEgyLU5zRW42MzhRLVFaZnZTa1VELWNWT3E3SEZZbEJCd1FfX1BmV25STXcyUVZPNjVCdDJXR2R5cXpmYnRONWt3TDdEdHlWSzhpLVh1TmFkU2g?oc=5",
-      "summary": "Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses New York Post",
-      "badge": "hot",
-      "date": "2026-12-01"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta AI exec cautions against overreach on self-improving AI rules - Politico",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IZ3ZVZUp0WjRWMkNVSVFPa040UVhQTDhaVjltWlJsT0wxS0FUaTZNZmdUU3VaZ3NQQ1RfT1FGQ0lvMnJXZEVwVHdGVjRnemVCd2duak9RblczVXNRV1ZiRy1uM25CZWVaTHBZaDNLUUkzaTVzLXlDTllIa3o?oc=5",
-      "summary": "Meta AI exec cautions against overreach on self-improving AI rules Politico",
-      "badge": "new",
-      "date": "2026-12-01"
-    },
-    {
-      "company": "Meta",
-      "title": "Mercedes-Benz Has Found a Surprisingly Useful Job for AI Glasses - Autoweek",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa2lROHR3MURwV2xYdk5tVXhUSk1NQzRPNjJCNkdkbS02NHlfVUNPZllzQW5fYkpsUWIyOHZPc1dfMUY0MkE4Tjl0bndVcDRud2U3c19pTC1ncFpVWmRmRGVMal9OdXVJSEVwTWpVejlmb1hZX1Q0TjdmOFg5Nl9xMVBYR2dERHl2ZFE?oc=5",
-      "summary": "Mercedes-Benz Has Found a Surprisingly Useful Job for AI Glasses Autoweek",
-      "badge": "new",
-      "date": "2026-12-01"
-    },
-    {
-      "company": "Meta",
-      "title": "As rival Anthropic's researcher claims that Claude has solved world's most difficult Maths problem yet; M - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOMUFtc2dKdzlZT21zaVFGd3NJdS1DU0Zza3NWQWtTMFhYQ3dHTnpEckh0T3pVY0x3anhyMFVBT05qU2RaZ01RTS1EVjBXOVJ4cDgtZk5aZGtPLS1kbk1pLUFhemg1QkozNGlOQW9UWjcteklNMGdRVG1LTENyYjl6M3pKU0JFTm1BcWlCcHQ5Vlh6RkVRNXM0YVB5WXNsX2dGRExnVUtFc2pVS0lJZ0pvUjBEaUFjUHl3em00YnJLRmRpT3c3VFZZcjd3MGxXNm1ha2pLTVVVVXlmSVhBRG9wUVQyWlVPQ2xkd290OER0cTZRb2RKa1RiTmkzTEZZNWNnbmQzQ1ptSTdHeTNFMXpZS3B5Y0lmQlV4SGVZTUxWaW9vcDVoRVk4V0UxZnEwSkJIOUhVNUFtRU1PS2liZDdjY3o3am9TV2xBZjF2VUFVZGl1Z2hTZnRGekRTSXFGbG5UYkRwa2pEQzhzRE5OclpCSjc1MnJzS3ZDYl9aa2ljRDVJRl9Jb0NST25kY9IBkANBVV95cUxNS0tISFc2dnY3M2VSV3VJb29FRElQN0JseGhKdUNNazhmNFZoczB1RHluMWlzbDZZeUVqRlZ3YjVGbjVDbTQzdG91QTlDNENCOW5jUklWa3dNY0NKaUl0YWVoTHZWeDhtNmtrQVFFS19iQXRJZDBXSGoxSGNUU0tkVXlDOE43blBqUXZla0psNXhaLXdsV0ZRTklrNkhSZkg4OFJZTXpiNzRaZWZHZy1EOVVYdmhjVTdfNHFWZHJER012azFiUmhUOC1KcFQ0a0V2YjItcGRuWGdiLVlrRjlRMVR4RVY5VzV1OC1oaUlRdE5YRlJvY2JCNThaMG9iaU1BVUs1NEt0ZmhqUVo3SzNya05LWlJYTlJkU3lKTVVxNGYtRklDZUoyMmNDb29fN2F2OXFVTGFBaFExMUZLWlN2bGVZSGpLQVk1U3A0cEdGUzljclN3REdnTExfOXdqUmZWSUY0MWQzUko3QTdpQnBNdUtIeEhwam1fZHhKZDdqMTB1SXlNMm4tTHpsNkJCUldN?oc=5",
-      "summary": "As rival Anthropic's researcher claims that Claude has solved world's most difficult Maths problem yet; M The Times of India",
-      "badge": "new",
-      "date": "2026-12-01"
-    },
-    {
-      "company": "Amazon",
-      "title": "Ring Drone Cam Targets Whole-Home Coverage, but Single-Floor Limit Caps Near-Term Appeal - Counterpoint Research",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMlBfajREaVJhT2FIem5Kc2p2Uk1WVHBoazU1WmFIbmRUbXdXaDVDVVM0M3BPSUc2c2MxTnNnbUl0TlYyZmdFX0toZXlRRUFzM09QYTZJR2Vja0lpcDdYdEdVbE15RnM1T3h3aTZYei01Q1ZyaUd6OWJmWC1VbzhvWHJ3NGZfQlBoZWFvcw?oc=5",
-      "summary": "Ring Drone Cam Targets Whole-Home Coverage, but Single-Floor Limit Caps Near-Term Appeal Counterpoint Research",
-      "badge": "new",
-      "date": "2026-12-01"
-    },
-    {
       "company": "OpenAI",
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
@@ -454,14 +486,6 @@
       "title": "People must remain in control of the future",
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "badge": "new",
-      "date": "2026-11-30"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "badge": "new",
       "date": "2026-11-30"
     },
@@ -512,22 +536,6 @@
       "summary": "Apple today announced the launch of the Apple Health AI Usage Study in the United States, which includes a virtual research study and associated app.",
       "badge": "hot",
       "date": "2026-11-30"
-    },
-    {
-      "company": "Meta",
-      "title": "How Meta’s AI Boss Alexandr Wang Became One Of The World’s Youngest Self-Made Billionaires - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHlvV2t4ak81MzhVa29xMWhSOUt3X0h0MXdQM3U4WjdDSGFBMTgya05VZEFlMjJfcFdhRmYtUm0wRkdXX2Y4UExWdEJ4dVNhWnh3WXVXeFlQeGF1eFRsUUd1aGE4MVgxUlVIM2lQWGk5WS1KTEdMZzJEQzJoNll6UWdRcFRCMTNqWnlVZ25yWmNUVE9sWXRReUNIM1luSkhxUzhXTGxUZG10NVpHYVYxZjQxUQ?oc=5",
-      "summary": "How Meta’s AI Boss Alexandr Wang Became One Of The World’s Youngest Self-Made Billionaires Forbes",
-      "badge": "new",
-      "date": "2026-11-30"
-    },
-    {
-      "company": "OpenAI",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "badge": "new",
-      "date": "2026-11-24"
     },
     {
       "company": "Google",
@@ -631,14 +639,6 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa1dtdUwwb2pOMlRmVThaNUxEb0htNUFkWV9jOTFMWVNkbGttM3R6NDJrUFZhMkhpLUE2VWRmWE5QUTlXak5vcmJscTRUN2dtNXpsTVppd2h4VUd0Y1BBUGtFbEVCQTRDajdaYmt2Wkw2VFhlR2FXemRUVTVOTS1ZWnl0VWdORW8?oc=5",
       "summary": "Ring announces Ring Robotics, ushering in a new era of security About Amazon",
       "badge": "new",
-      "date": "2026-11-10"
-    },
-    {
-      "company": "Amazon",
-      "title": "Amazon's Ring unveils flying drone and robot to patrol homes and businesses - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0FNMW1oYXZhOVNlV2t2YWdWN3psSEk2SGw5dzg5dU0xa2JBRHNVVHN1dEhjeV9ubG8wQ3U3VFJTMUpCZ1lvNngyZktvMG9WaDRJMkx2ZnJ6eGJiZ0Q3R2NNeGJ2Zm1ZTXBzaHFqejVJek1QN1VjRkp0UmtIbi1td2U0WVVjb09PdzZaUGdIem8zcmNYNmNZYnJrbEVOd1NhaFdBeVpB0gGrAUFVX3lxTE5SRy12VkFNOXkzZTN6TGVMd2dLLXpHUGU1Qy1sbEpzbTdOV2hUb1A0bXgtN19IdnUtdnp0TzI1Q2JyX0lhNHpBNDVESm9RcmVmQ05UV2hwU0MxWWJ1a3BYcE5PQnZuZVRlMkd6bnJOQzJEOEpNelBBVE9lTlk0U2tOR05DaG5XY3Y4NW9vX19IcFNHZmZMOWVOZXAxT3dXbXhNVW1NOTFYUmE1aw?oc=5",
-      "summary": "Amazon's Ring unveils flying drone and robot to patrol homes and businesses CNBC",
-      "badge": "hot",
       "date": "2026-11-10"
     }
   ]
