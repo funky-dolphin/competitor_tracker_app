@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-05T23:44:18Z",
+  "updated": "2026-12-06T05:26:45Z",
   "signals": [
+    {
+      "company": "Apple",
+      "title": "Apple reveals the winners of the 2026 App Store Awards",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
+      "badge": "new",
+      "date": "2026-12-06"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+      "badge": "new",
+      "date": "2026-12-06"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
+      "badge": "hot",
+      "date": "2026-12-06"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple partnerships expand access to news content in Siri AI responses",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+      "badge": "watch",
+      "date": "2026-12-06"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple unveils all-new (RED) collection of products",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
+      "badge": "hot",
+      "date": "2026-12-06"
+    },
     {
       "company": "OpenAI",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -11,9 +51,9 @@
     },
     {
       "company": "Anthropic",
-      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
-      "summary": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards The Guardian OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ TechCrunch Anthro",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuSGVaOVdMQ1JabnRLU2xWUmNUWnprb0ZXV1E5XzBsSjktTHgxZ0MxRjhFZEpPUTl3QklUS25rNXhFMXF1MjZLNldUMTF0cXpzRGtKMjNRTlhWVlE?oc=5",
+      "summary": "OpenAI and Anthropic say their discovery prompted US encryption warning BBC Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI Opinion | The Fake A.I. Freakout We Fall",
       "badge": "new",
       "date": "2026-12-05"
     },
@@ -22,6 +62,22 @@
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
       "summary": "Keep AI under human control or risk extinction, Anthropic investor warns BBC",
+      "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
+      "summary": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards The Guardian",
+      "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Anthropic",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5",
+      "summary": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing The Hacker News",
       "badge": "new",
       "date": "2026-12-05"
     },
@@ -55,46 +111,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEhHLW8xTFpwUnA0ZWFkUWJWa3RLMGN4RTdhSDdteVdEeGZFNjRXVWRtLWNDNUFwY2d4MWtJR2FUZUFOODluZFpIX2tVWlRYRnBmUXhVeklsYk43Nm9HUFpnN2g3dGFrQ2tjbmxNVG13ajdBcG5aMmh5bl9JTHByYlRGSXRDUlZyU2E5SXN5S3RKcEZzd0U3WS1VdDJFeGhTYmN3NHJJUjN2SEdhbFpXZWJOcXZKUQ?oc=5",
       "summary": "After Google, Anthropic, OpenAI, Microsoft 365 subscribers get weekly Copilot usage limit [Update] Neowin",
       "badge": "new",
-      "date": "2026-12-05"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple reveals the winners of the 2026 App Store Awards",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
-      "badge": "new",
-      "date": "2026-12-05"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
-      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
-      "badge": "new",
-      "date": "2026-12-05"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
-      "badge": "hot",
-      "date": "2026-12-05"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple partnerships expand access to news content in Siri AI responses",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
-      "badge": "watch",
-      "date": "2026-12-05"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple unveils all-new (RED) collection of products",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
-      "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
-      "badge": "hot",
       "date": "2026-12-05"
     },
     {
@@ -142,22 +158,6 @@
       "title": "Daily Digest: S.F. AI startup Baseten raises $3 billion, Anthropic, OpenAI face EU probes - The Business Journals",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzRXSEZPdVNCQ3pSZFZlQ1ZFRy15Znh0eEg2ZWllLUU4Um5CRFJhY2k4OF9tR3FwcGszUVBWclU1NmJmdWhPellrUDU1OVdmZl9SMnU1NzB6OUZoaWlVLTFERDBrZXNrWWVDTkMyd2RBaWVyUHhvZjFJZE5fV1FwNjhOdWNqUFpOTGQwX1VDVURMMzVfX2RDRGFwUzZNTGtQb3ktZVN0SVZZS0hx?oc=5",
       "summary": "Daily Digest: S.F. AI startup Baseten raises $3 billion, Anthropic, OpenAI face EU probes The Business Journals",
-      "badge": "new",
-      "date": "2026-12-04"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic and OpenAI Could Face Fines of Up to 3% of Revenue: EU Plans Formal Investigation into AI Agent Misconduct - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXZZcktZTnpEbG5ialEzcjFzU3FsMFp0UHo5M3FHUlBTWGZLNHpnd0pEXzZsOGg3U20xN3dXTWNRM1VJVXFpY2FYUzA3VHUxekZkaVljOFNLRGFkbXFuT2tiOHRNbV9vbWtqOGtpUnFXbUFfX0VFcGFqVGw1anVIWnhaUTdDUEQxMzFJUms3cFJtTGtrMVE?oc=5",
-      "summary": "Anthropic and OpenAI Could Face Fines of Up to 3% of Revenue: EU Plans Formal Investigation into AI Agent Misconduct 富途牛牛",
-      "badge": "new",
-      "date": "2026-12-04"
-    },
-    {
-      "company": "Anthropic",
-      "title": "The Anthropic IPO turned AI into a two-horse race - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtVUg5NlpnOWtNdEJwdXlFc3Q1N3FWdE5OYXhhMmwyZmxEaXlBbGhDNFV2QmZqMGNXbURsUDRsR25ySEhheEhtNUxvMEc0b0xJRWJqNFo1WVc5M3VUZ2JzaHEwNzQtc0lLMlY3Sm1hQkVWZWNDX1VyNjhHd0xWSDA?oc=5",
-      "summary": "The Anthropic IPO turned AI into a two-horse race Fortune",
       "badge": "new",
       "date": "2026-12-04"
     },
