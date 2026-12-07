@@ -1,27 +1,59 @@
 {
-  "updated": "2026-12-06T23:50:08Z",
+  "updated": "2026-12-07T05:49:04Z",
   "signals": [
+    {
+      "company": "Apple",
+      "title": "Apple reveals the winners of the 2026 App Store Awards",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
+      "badge": "hot",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple partnerships expand access to news content in Siri AI responses",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+      "badge": "watch",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple unveils all-new (RED) collection of products",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
+      "badge": "hot",
+      "date": "2026-12-07"
+    },
     {
       "company": "Anthropic",
       "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5",
-      "summary": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks CNBC OpenAI and Anthropic say their discovery prompted US encryption warning BBC Joint statement from OpenAI and A",
+      "summary": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks CNBC OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ TechCrunch Joint ",
       "badge": "new",
       "date": "2026-12-06"
     },
     {
       "company": "Anthropic",
-      "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpWSnpKYmg3SlpKbzE5S0I5V2o0dlk0NVBaUHVFMFZNd2lSeG0zbkpKWXhnaUpiM0FKQTFJY3JjTHVQNmFBX3FTYWtwOF9fbmRBbzFWeEZFYzhNdVhDWWxRaXY4YXhIVHRibnBISFJEQUI3Q2Rvcl8tbXBDeTNDbTBXSVIxN1lhNmtuMDJqX0FzNjdjQTg0?oc=5",
-      "summary": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? Yahoo Finance",
-      "badge": "new",
-      "date": "2026-12-06"
-    },
-    {
-      "company": "Anthropic",
-      "title": "What the Anthropic IPO Really Means for the AI Trade - InvestorPlace",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVVNWlBqX25BN181YmUyQVROM2FDMFF6WjVtWjczaTB2cTdYcFFZTmNtOHRpQTEwTkE3NG5DQUIzWDFxOHJ5bEhpblhaZjc4aEhvYmFsZDBvckY0c2hZb1p0d1dNenpKcFJrci01TERiRGsybXVJYUUxc1R1NXU5c1Jwd3dKc1NDRUJ1d2djWTV3a0NEZ2owOUhTMWJScWFoRzVvZkN3aDNuWjNP?oc=5",
-      "summary": "What the Anthropic IPO Really Means for the AI Trade InvestorPlace",
+      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
+      "summary": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI The Information",
       "badge": "new",
       "date": "2026-12-06"
     },
@@ -42,43 +74,35 @@
       "date": "2026-12-06"
     },
     {
-      "company": "Apple",
-      "title": "Apple reveals the winners of the 2026 App Store Awards",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
+      "company": "Anthropic",
+      "title": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEJMR0JQRWh2SjBTcjVoVUJ5c0NlREVKWXlUSkpSM216Wm9yYTgxSUhHLTF3NUdDNlNjOWJMS0Y4bUNzX3FKT2ZDb0xuRFhRNVZvYjdNUnIwNFpsUWtBMERJUVgtVVZMWm52TkdDTU53UFg4MzdIOHdDYTdrQXBtMmowMm0tWEVPUG91OG9FYXdJUHB0T2hCNlZB?oc=5",
+      "summary": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. Yahoo Finance",
       "badge": "new",
       "date": "2026-12-06"
     },
     {
-      "company": "Apple",
-      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
-      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+      "company": "Anthropic",
+      "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpWSnpKYmg3SlpKbzE5S0I5V2o0dlk0NVBaUHVFMFZNd2lSeG0zbkpKWXhnaUpiM0FKQTFJY3JjTHVQNmFBX3FTYWtwOF9fbmRBbzFWeEZFYzhNdVhDWWxRaXY4YXhIVHRibnBISFJEQUI3Q2Rvcl8tbXBDeTNDbTBXSVIxN1lhNmtuMDJqX0FzNjdjQTg0?oc=5",
+      "summary": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? Yahoo Finance",
       "badge": "new",
       "date": "2026-12-06"
     },
     {
-      "company": "Apple",
-      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
-      "badge": "hot",
+      "company": "Anthropic",
+      "title": "What the Anthropic IPO Really Means for the AI Trade - InvestorPlace",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVVNWlBqX25BN181YmUyQVROM2FDMFF6WjVtWjczaTB2cTdYcFFZTmNtOHRpQTEwTkE3NG5DQUIzWDFxOHJ5bEhpblhaZjc4aEhvYmFsZDBvckY0c2hZb1p0d1dNenpKcFJrci01TERiRGsybXVJYUUxc1R1NXU5c1Jwd3dKc1NDRUJ1d2djWTV3a0NEZ2owOUhTMWJScWFoRzVvZkN3aDNuWjNP?oc=5",
+      "summary": "What the Anthropic IPO Really Means for the AI Trade InvestorPlace",
+      "badge": "new",
       "date": "2026-12-06"
     },
     {
-      "company": "Apple",
-      "title": "Apple partnerships expand access to news content in Siri AI responses",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
-      "badge": "watch",
-      "date": "2026-12-06"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple unveils all-new (RED) collection of products",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
-      "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
-      "badge": "hot",
+      "company": "Perplexity",
+      "title": "Perplexity AI XRP Prediction: $3.25 by End of 2027? - Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ3diUFlyUmdxWko5MGpSNUdXOEh3RkpmVkc0MVc1dVNhckItajhWUnFKQUdjZjNVRGVHQ1RJZkd6WTYzaVZFZzFNaWRqNDQzLXprQ3E4NFFZeExHM1BRMTBBeGpYeGtvdEZPSDM0TjRuT3RSYV9tamJidE54Mjh4SWV3?oc=5",
+      "summary": "Perplexity AI XRP Prediction: $3.25 by End of 2027? Cryptonews",
+      "badge": "new",
       "date": "2026-12-06"
     },
     {
@@ -138,27 +162,19 @@
       "date": "2026-12-05"
     },
     {
-      "company": "Anthropic",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
-      "summary": "Keep AI under human control or risk extinction, Anthropic investor warns BBC",
-      "badge": "new",
-      "date": "2026-12-05"
-    },
-    {
-      "company": "Anthropic",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5",
-      "summary": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing The Hacker News",
-      "badge": "new",
-      "date": "2026-12-05"
-    },
-    {
       "company": "Microsoft",
       "title": "“Only there when you want it”: Satya Nadella insists Copilot isn’t forced on you, but admits the AI industry has to “earn back the permission” after a massive backlash - Windows Latest",
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOUHV4MUIxQ2NLS3NJZkFBTU1TTVJBQzZVZEZJQ3RlREdsOWg3NTQwNkltM2hKLW9NOHJhWkJlcjRVd2I1R0VRYWhPejNQREU4Vm5JTFlKM0JqclkzVTF0Z05zcXZQeXJVejlYZHF1eDBMclp4aDB6cnRvRlZPZnhxNkU2eXBPN0dja3BtSklESXNWN19GbjNYQ05KZ2tRRjA2RkZCcTJnUlNFbFR0NVlEWHhkckE2c0NPeE94M2NqMk91NUxKNXludUVXOXdYQjByUzEzeHdfbklmS1pDNzFCcUU1SUhDOGtpUHhXODk1MHRTdUtrSEdJWWFTTW5uYnU3c05KSWREb0VxemtfNnRSNlJBZTZZSVFMaUlETjFrcEM?oc=5",
       "summary": "“Only there when you want it”: Satya Nadella insists Copilot isn’t forced on you, but admits the AI industry has to “earn back the permission” after a massive backlash Windows Latest",
       "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdG5NV1JVNUVrX196eEdNSkszLWpSNzJ5OUNmYl9RNjZYdFF5TWk5U2xPWjRZLWFIMXFRRVowV3pKX2dDY2dnd2lVWXBMNjUwVWJIV2tQalN1UXozRlVSZnpjRTBfcXdud0ZlZWRvRk5BZkpXazQyV2ROc2lsMVlSRmktZTlCYlM4NnRpSElJZFVoY2tkWjI2eUszcGdVRnhDN0ExZVNhczhkNHhUa0RIajVRYWE1WXQ0ZFp5cWZodHlId1JJcTRGZGhaYndueF9wWlY1Ym9MSWkxel95anc?oc=5",
+      "summary": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims TechRadar",
+      "badge": "watch",
       "date": "2026-12-05"
     },
     {
@@ -187,17 +203,17 @@
     },
     {
       "company": "Microsoft",
-      "title": "After Google, Anthropic, OpenAI, Microsoft 365 subscribers get weekly Copilot usage limit [Update] - Neowin",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEhHLW8xTFpwUnA0ZWFkUWJWa3RLMGN4RTdhSDdteVdEeGZFNjRXVWRtLWNDNUFwY2d4MWtJR2FUZUFOODluZFpIX2tVWlRYRnBmUXhVeklsYk43Nm9HUFpnN2g3dGFrQ2tjbmxNVG13ajdBcG5aMmh5bl9JTHByYlRGSXRDUlZyU2E5SXN5S3RKcEZzd0U3WS1VdDJFeGhTYmN3NHJJUjN2SEdhbFpXZWJOcXZKUQ?oc=5",
-      "summary": "After Google, Anthropic, OpenAI, Microsoft 365 subscribers get weekly Copilot usage limit [Update] Neowin",
+      "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you've been wishing for - Windows Blog",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3RXUEdEeFp2ZzVEd3VUNXU1UktJOTc5Rzlvb0hJa3NIc0dTanZ1MWtIWDZWbUpvZ1owU0JFWmMtOEJYZGFkMUo5Y0lkMGdlQkxfZDBmRnlrLTlDZHlXWW1SNERnRXR3VEpzT0tjbFpwRmluYU11MXVBclYxREtvSTBLLW83ZjRrTnliNnZSc0JnVlhTRV9tQmJqS3VJaTFpdlVzSTJlb3I3RUhKMHJaVDZqYkZ3ZkVWQWRzMFVxMDJiQ3luM2hyRUNFdU84Q0pCY0FxdUdqb1cwdlNUbllR?oc=5",
+      "summary": "Copilot Code (Preview) now available to Windows Insiders: build the tool you've been wishing for Windows Blog",
       "badge": "new",
       "date": "2026-12-04"
     },
     {
       "company": "Microsoft",
-      "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you've been wishing for - Windows Blog",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3RXUEdEeFp2ZzVEd3VUNXU1UktJOTc5Rzlvb0hJa3NIc0dTanZ1MWtIWDZWbUpvZ1owU0JFWmMtOEJYZGFkMUo5Y0lkMGdlQkxfZDBmRnlrLTlDZHlXWW1SNERnRXR3VEpzT0tjbFpwRmluYU11MXVBclYxREtvSTBLLW83ZjRrTnliNnZSc0JnVlhTRV9tQmJqS3VJaTFpdlVzSTJlb3I3RUhKMHJaVDZqYkZ3ZkVWQWRzMFVxMDJiQ3luM2hyRUNFdU84Q0pCY0FxdUdqb1cwdlNUbllR?oc=5",
-      "summary": "Copilot Code (Preview) now available to Windows Insiders: build the tool you've been wishing for Windows Blog",
+      "title": "After Google, Anthropic, OpenAI, Microsoft 365 subscribers get weekly Copilot usage limit [Update] - Neowin",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEhHLW8xTFpwUnA0ZWFkUWJWa3RLMGN4RTdhSDdteVdEeGZFNjRXVWRtLWNDNUFwY2d4MWtJR2FUZUFOODluZFpIX2tVWlRYRnBmUXhVeklsYk43Nm9HUFpnN2g3dGFrQ2tjbmxNVG13ajdBcG5aMmh5bl9JTHByYlRGSXRDUlZyU2E5SXN5S3RKcEZzd0U3WS1VdDJFeGhTYmN3NHJJUjN2SEdhbFpXZWJOcXZKUQ?oc=5",
+      "summary": "After Google, Anthropic, OpenAI, Microsoft 365 subscribers get weekly Copilot usage limit [Update] Neowin",
       "badge": "new",
       "date": "2026-12-04"
     },
@@ -291,18 +307,18 @@
     },
     {
       "company": "Microsoft",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft - BleepingComputer",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFJ1djliTGNIVGhsNF80RHZ5bWZBemMwelJvYkYxQlFnNmc3RFhmblF5QmpQaHRMWnVDLXBheUNZSjZFcFJhcTFSb0RrTk9Gc3JERzZHV0MzZmFOanVZY2FaQ0JBR243M1ExQ2xPZmVSdUxfNGk3TlZLa3ZkVmJyN2l1SlA2QTZLdDdsRC1IaEI3V3FIWHNlckRSQmc2dWZzQVNfbDNlcTRQdXNNUWVV?oc=5",
-      "summary": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft BleepingComputer",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
-      "company": "Microsoft",
       "title": "A viral TikTok about Copilot leaking layoffs is a joke. Security experts say the risk is real - Fortune",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWVyTHFUbnJpclRSdkhHRzJ5OFJCeER4cS1jOHloY2M4S1VjNnAxWDR2T0lRUmUxME9rd25yRzNXZkVtaWRHX0x2UGFoLVp2c21pTmt5M3BacU1ta0pwR2h0UHduclVoVmdpbjdzSGZ1ZFhrRFBiTGpsR1BYLUxLbHlVUDRyTlNSZDE0?oc=5",
       "summary": "A viral TikTok about Copilot leaking layoffs is a joke. Security experts say the risk is real Fortune",
       "badge": "watch",
+      "date": "2026-12-03"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft - BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFJ1djliTGNIVGhsNF80RHZ5bWZBemMwelJvYkYxQlFnNmc3RFhmblF5QmpQaHRMWnVDLXBheUNZSjZFcFJhcTFSb0RrTk9Gc3JERzZHV0MzZmFOanVZY2FaQ0JBR243M1ExQ2xPZmVSdUxfNGk3TlZLa3ZkVmJyN2l1SlA2QTZLdDdsRC1IaEI3V3FIWHNlckRSQmc2dWZzQVNfbDNlcTRQdXNNUWVV?oc=5",
+      "summary": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft BleepingComputer",
+      "badge": "new",
       "date": "2026-12-03"
     },
     {
@@ -410,14 +426,6 @@
       "date": "2026-12-02"
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft will now sell you Copilot without the 365 baggage - The Register",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzF1YjN1STdvbk0ycmtMY0Rfbl8tLTVVaU1Cck5xM3ZfSzAtLWNuaDkycUxmMDVXT19NSlBDdjhtVFZldjNDMzZzNlF6X2ViRm9VMDJiZThTYlNwX2s2dVpkZ2hPMjFEak1QMTE0WUpiR1BHSHNra0ZjOGdQaG90bVRWMWpSTXBWdnNsVXZGQ3RJb1pLTjN1dUgxSEJTT1Y3TzZUUEFrYlgzZkQySjgyNk5hcVQyQ3M?oc=5",
-      "summary": "Microsoft will now sell you Copilot without the 365 baggage The Register",
-      "badge": "new",
-      "date": "2026-12-02"
-    },
-    {
       "company": "Apple",
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
       "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
@@ -442,14 +450,6 @@
       "date": "2026-12-02"
     },
     {
-      "company": "Perplexity",
-      "title": "Perplexity browser sued for tracking users who opt out - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUxPT3NtMDhjR09XTGhkc1NEQldra2RacTRfQWh4cTFLOE1EX0lUOG5OZVJkZGsta0QyYl8xUTJJOFh5Q2ExUVBCWDNuMnhuYTZ4YURNNUhxeGVQRXAwc1pISHplM1RJZnFaSVNreHU2NXpvdG9sdGN2dVNQbEREeWdlQWxJbVhNcEdQb0tORUs1UzdmVEZfSVdrcjZLNmxuU0NyTw?oc=5",
-      "summary": "Perplexity browser sued for tracking users who opt out Yahoo Tech",
-      "badge": "new",
-      "date": "2026-12-02"
-    },
-    {
       "company": "Meta",
       "title": "A blind Gulf War veteran calls on Congress to expand access to Meta AI glasses - Task & Purpose",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43amwzTGJET0x6ZF9ELUZyRlJxdGxBNTJjUTZaa0FNX1BrYUM3X0xOOVY2cnQ5RFJLUFNIV3V6TlpfamNJdjltd19sWVNCM3ZUUlRvZndNQVQzWUF0cjFLWl9JN1o2UE8yaXdRbG5jTGNmX2s?oc=5",
@@ -463,6 +463,14 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "badge": "watch",
+      "date": "2026-12-01"
+    },
+    {
+      "company": "Amazon",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’ - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc19UQ005RE9oeHBEbWMweEFMUzdqbXZKQ0sxV09YbEFWbmdsLWotR2Z2NFFVSGFnRVBKQzUzMFBodUN2ckdUS0RiYkVzLUI1VjJCUnZJVkNjM0VBLVZoUllqNXRKanBDcFotbDlOdjRWemJPTkN4WHNLbW9zR1d1WWViNlBHLWwtVEphaTM0MEVXVC00MnF2U2xFY0pBZ29ZZFh3WGJPQ0YxcS1QaUM1Q0tsRQ?oc=5",
+      "summary": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’ TechCrunch",
+      "badge": "new",
       "date": "2026-12-01"
     },
     {
@@ -630,14 +638,6 @@
       "title": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot - Ars Technica",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVzMtUkZBdVhIWE41Rkx3b2RFOHlPZTlkeGtTNlFGRFhlVzREWnBNSFVMbldLZkVrSkwtaDN3amN5cl9CQUdLOVRUMXhTa040WkVvdFhqOWtOTENqNkN1RklNaDNlRi1udjA1OUJNZnpYc3VOQVlNSUYxQjZOaTlWYTJxcXhhN2hJeXo3MS1yLXV4ZmphQ1ZYeDNacHJfSkk0U01FOU1UNTQtb3o0ckF1Rw?oc=5",
       "summary": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot Ars Technica",
-      "badge": "new",
-      "date": "2026-11-10"
-    },
-    {
-      "company": "Amazon",
-      "title": "Ring announces Ring Robotics, ushering in a new era of security - About Amazon",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa1dtdUwwb2pOMlRmVThaNUxEb0htNUFkWV9jOTFMWVNkbGttM3R6NDJrUFZhMkhpLUE2VWRmWE5QUTlXak5vcmJscTRUN2dtNXpsTVppd2h4VUd0Y1BBUGtFbEVCQTRDajdaYmt2Wkw2VFhlR2FXemRUVTVOTS1ZWnl0VWdORW8?oc=5",
-      "summary": "Ring announces Ring Robotics, ushering in a new era of security About Amazon",
       "badge": "new",
       "date": "2026-11-10"
     }
