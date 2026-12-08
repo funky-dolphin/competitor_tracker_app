@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-07T18:13:02Z",
+  "updated": "2026-12-08T09:29:55Z",
   "signals": [
+    {
+      "company": "Anthropic",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing - WIRED",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjJaMGZHZDlIcDljN2E0TGRzakkyWHQyeEs5QXpZbzZXa2ZyakpzTEFtRm9UdkhjYmlRcmVzR1ByY3ZUS3Roc2RFQ0szRm9MQjRtU2pqaDZvNEFnSU1MaGc0S3duUzgyZUVxYVV4TTM5NHBtVFVmZE02bVRybWF6ZDVUUVpYTlJlWW9tejZqNEdtQXJqSi03dDdB?oc=5",
+      "summary": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing WIRED",
+      "badge": "new",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Will Anthropic and OpenAI be able to build a moat? : The Indicator from Planet Money - NPR",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLU12WjI2SG0tbFJGbEd3VWtqRGRCaG9RMGdNNVFNLUlvd1N2dVlDUlFGODFxam51VlB5a2UzN0F1X2lhVXF2WEVFZmJyM0hTZDdsN0NySTQyQ0p0N2pwd3lvaGc0QWx6RlQwZmg3T0ZXQ24wY3VVM1VzSDBOX1hoc0dtS29qZG5XOXhxSGJIYlJibW9za3MteGRn?oc=5",
+      "summary": "Will Anthropic and OpenAI be able to build a moat? : The Indicator from Planet Money NPR",
+      "badge": "new",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple reveals the winners of the 2026 App Store Awards",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
+      "badge": "new",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+      "badge": "new",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
+      "badge": "hot",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple partnerships expand access to news content in Siri AI responses",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+      "badge": "watch",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple unveils all-new (RED) collection of products",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
+      "badge": "hot",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Microsoft's AI ambitions have it lagging OpenAI and Anthropic 'deliberately,' Mustafa Suleyman says - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZV9aN2oxUWVlb0V5cFhnX1FDMDF3eU9lcDU5LVAweXNnOG5tMjRQOXdDQjBXLURfam9hNlR0V0RQaXBoMjRjT3pQT19JRWtJbVZrZXRBWUNUcV9SNXNINnJHal9sLU1pU3ZmLUlXTHUzYTlTa0U5U1NONnJheEtUZS1iSzZrSnNEYzJZS0ItUEVkeGk2VzhvYjN4SHZrNmZM?oc=5",
+      "summary": "Microsoft's AI ambitions have it lagging OpenAI and Anthropic 'deliberately,' Mustafa Suleyman says Business Insider",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Can coding agents accelerate social science? - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "summary": "Can coding agents accelerate social science? Anthropic",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
     {
       "company": "Anthropic",
       "title": "Anthropic CEO backs AI pause on one condition - Fox Business",
@@ -34,10 +106,34 @@
       "date": "2026-12-07"
     },
     {
+      "company": "Google",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "summary": "Abstract intersecting boxes",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Want an app that doesn’t exist? Microsoft says Copilot can now build it for you - Windows Central",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON1Z4SmhVS1dhUDAzdjBMUU5RdGJRcm9GOXVQNTFyaHZIaHV2R0pnWW5ERmpSeVlnMjlHbTQwSC1ZSC1QTnRmeEFENE12cGprVjY0MW5ZeUJDZGdSUFllcGhWODBCVUYzaFhtRFRmdW9aM3VIc3N2WnB4RUk5bGtwYWcyS25OTTFTZTRZbVVobnNGUU84S0kwYUY0VW5lM1k0TGt3NXF4bUVfdmpMQy1qdWFBUXBFS0dWQ1NtLTFIWkxZak9iQkE?oc=5",
+      "summary": "Want an app that doesn’t exist? Microsoft says Copilot can now build it for you Windows Central",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
+    {
       "company": "Microsoft",
       "title": "Migrate your Microsoft Copilot agents to AWS Quick - Amazon Web Services (AWS)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONnZhQ1ZDX1d6N0N0TzJycmdlVXdoZVdLNmpCMmlzRmY5Z3lYWEllSmdYOVlHM1gxS0t0Q2MwaFZVMmZlckxjNldqQmZ0dXg4d3BMS2IxS1pTMWxFRkc1MFBYbENpbnhaRTVOR09hdkJLN2tBS2xTMi1UZFNVOEkzRnB0Y2lIa2JaT0xoa3N4U0gwbndqVFR6c2JJMnY4QQ?oc=5",
       "summary": "Migrate your Microsoft Copilot agents to AWS Quick Amazon Web Services (AWS)",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft clarifies Copilot weekly usage limit for Microsoft 365 Premium and Pro subscribers after tellin - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNcG9GUE56LWJsZXFKZDVNdkRfaHJUUmNXNkNxTmFhekVXc0Z3WHY5SUJYMDJfcXdXa0RfdW5MVWE3MEtjcWp2aEp5RHlrOVF5SEJPMTJpWFpkNUdDUUhmRllSQ0xmaGtOQy1YREprVmhyUTFJLWtNVlRSR0FFWjFEUVQ1WlhkankzMUlKVUNMZkZZNjRNVGlqd3ctSkR0Rlc1MFFaUzFtU3hiQ0NSNGQ3RllUUng0VWxJS2JIOW11YmFtaUFvbTVVMzdyRjBaX0FNYWV2anVCdXkwLWpZS2lXR3VtNDFJa1lYUUpIaDJyOHRKVmNBekxtc01qTXlpVDF4dTNRMExMWl9SS2ljY3JJaGlPd3ZzeGFYUVNCYWY1c20yLU95SFBHckMxb1FmZ0lGZlZIeU1PWVRndkJ1UnNMMENrZS1hRFVIaEF2LTJoR05ZbzZydEh5ZktxdkpjeHozWVJPdzhTTWgxVElMMVo2R0JKckV1d9IB-wJBVV95cUxPOU51Y0JpcUo4VGtFTEVHeEY3T2tyVEtBLWRfN1Ryc3BUeTNvZzdiWDg1OGZ0YWxwMDNDQ1RCTF8zVElVODA3TWwxRklwNUxET1oteWlqd2daVldVWG91NkJBNHB2V3laZ0Rfb3IxZEstMGJWcXhlenlpeWxFN1hWTUhXTjlXeEhFY29CVk1nT2dYZ3VYOHpkN3AxQVQ2aG5tb2E3UlNHX1VpMmVpRjMxWmMwN0pQRnVrN002OTh0TkxTWlR6a1QxbmVFaUR0S0FBM3Mza3VMeW83dTgtM0RkTVJ3T1RrdDBOSURoLTRHMzc0enJIVG9PM0ttVWRnSDZsQjhmMzBnNmgxZlFqRmxaSGhabHYtOE5VMks0RVNLRkVuWElqX0NCT0k5NnlESl93QlY0LW5FQTBuNnlRX3p4SkxnLUhCd3BtX1lNR2VuOEsyVVU5QTY2WDRzNG9JUXZkS28xR3R1cng0bU9JRlFMcDJEd0RlWTQ3UDM4?oc=5",
+      "summary": "Microsoft clarifies Copilot weekly usage limit for Microsoft 365 Premium and Pro subscribers after tellin The Times of India",
       "badge": "new",
       "date": "2026-12-07"
     },
@@ -58,43 +154,19 @@
       "date": "2026-12-07"
     },
     {
-      "company": "Apple",
-      "title": "Apple reveals the winners of the 2026 App Store Awards",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
+      "company": "Perplexity",
+      "title": "Perplexity says AI agents handle nearly all its security operations - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FemRpVkUycnNlQk1VRmNxTlpYRWFlRlVsTDI2XzFOY3RxdGxZQ0lDUGdGWWVUbHdkb0hZMzZGSmtqQQ?oc=5",
+      "summary": "Perplexity says AI agents handle nearly all its security operations Digg",
       "badge": "new",
       "date": "2026-12-07"
     },
     {
-      "company": "Apple",
-      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
-      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+      "company": "Amazon",
+      "title": "Ring’s AI bushfire alert tool hits Australia after inventor’s California wildfire near-miss - The Australian",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbnhDZnN3TDMtZ24tSU1fVHZaOERsSFJKQmtfM0xZdDM5aENLTzQ0dWYyX2dMa1lRd1BaS1BFLWtFUUhyek9pN3FuamZZalZjckNwUm0xcE1aWUpqa0NPakZiRVNfejBPcmFUdE9SSXBFaTh3RmlzZVZib21QNUVNZXY2eWxJM182bE5sc3pld3g0NC1zZDEtbEgxOVg5WkN6M1dTSGwtVWRER0VkSG5QekNfN2ZJYkRFSTc1LUV2c0FKMVVSR2pUREc1VXU0QWdrRmhJbXJDVmsySGpnTGpnNnZ2enZZTFJsYkh1VEp1dng1dw?oc=5",
+      "summary": "Ring’s AI bushfire alert tool hits Australia after inventor’s California wildfire near-miss The Australian",
       "badge": "new",
-      "date": "2026-12-07"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
-      "badge": "hot",
-      "date": "2026-12-07"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple partnerships expand access to news content in Siri AI responses",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
-      "badge": "watch",
-      "date": "2026-12-07"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple unveils all-new (RED) collection of products",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
-      "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
-      "badge": "hot",
       "date": "2026-12-07"
     },
     {
@@ -110,38 +182,6 @@
       "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
       "summary": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI The Information",
-      "badge": "new",
-      "date": "2026-12-06"
-    },
-    {
-      "company": "Anthropic",
-      "title": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMS1mUHZRYzNHc29TN29QSkpkSW5ncUFHS3NadkVHckNHSzdZQmxJUkQ1U1hBbDhVbkhJcEJWbzRLMC15Q1lQNmFscjhodktuVDllQnBfSEstdW51THJXdUlsSHNUUHh3ZHJWUTc5Ymsya0ZBRWlSeHU4eXNLQ3M?oc=5",
-      "summary": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet Barron's",
-      "badge": "new",
-      "date": "2026-12-06"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day. - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWU5cUwzbWpXX2ltOEpCSy1sOXQ5aUt3VVhMdzAxeDVWQ0VWeHVXYzMwZEQ3d3FxV3U1MFhuQXhHanltMW81elNJRF9YOGdyZ3BSVUhXQXRkNk9TNHBqLVlXQ3pmUE1iVFBUTFVBR0gyYzQ3Yl85MERCRzhDdlVuM25R?oc=5",
-      "summary": "Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day. Business Insider",
-      "badge": "new",
-      "date": "2026-12-06"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEJMR0JQRWh2SjBTcjVoVUJ5c0NlREVKWXlUSkpSM216Wm9yYTgxSUhHLTF3NUdDNlNjOWJMS0Y4bUNzX3FKT2ZDb0xuRFhRNVZvYjdNUnIwNFpsUWtBMERJUVgtVVZMWm52TkdDTU53UFg4MzdIOHdDYTdrQXBtMmowMm0tWEVPUG91OG9FYXdJUHB0T2hCNlZB?oc=5",
-      "summary": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. Yahoo Finance",
-      "badge": "new",
-      "date": "2026-12-06"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpWSnpKYmg3SlpKbzE5S0I5V2o0dlk0NVBaUHVFMFZNd2lSeG0zbkpKWXhnaUpiM0FKQTFJY3JjTHVQNmFBX3FTYWtwOF9fbmRBbzFWeEZFYzhNdVhDWWxRaXY4YXhIVHRibnBISFJEQUI3Q2Rvcl8tbXBDeTNDbTBXSVIxN1lhNmtuMDJqX0FzNjdjQTg0?oc=5",
-      "summary": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? Yahoo Finance",
       "badge": "new",
       "date": "2026-12-06"
     },
@@ -183,6 +223,14 @@
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "badge": "new",
+      "date": "2026-12-05"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2Y2cXE5UDFDOXFrNzhLY19XbGxaQVhmZVpDYzZqYU9fZXlseFA3QkswYlNvNDJrTjBIblVhV2ItWDFGeFRBYV9tQjlvLTJjNERzVGhLVzYxNnhmMnRLN2xJWVhmWDVCMXZVOHctZWNKV3R0bHdQWTZyMnFzNGt0M3FheUxab3RIVG9VZWdpYUNYNVQ3?oc=5",
+      "summary": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims Yahoo Tech",
+      "badge": "watch",
       "date": "2026-12-05"
     },
     {
@@ -238,14 +286,6 @@
       "title": "After Google, Anthropic, OpenAI, Microsoft 365 subscribers get weekly Copilot usage limit [Update] - Neowin",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEhHLW8xTFpwUnA0ZWFkUWJWa3RLMGN4RTdhSDdteVdEeGZFNjRXVWRtLWNDNUFwY2d4MWtJR2FUZUFOODluZFpIX2tVWlRYRnBmUXhVeklsYk43Nm9HUFpnN2g3dGFrQ2tjbmxNVG13ajdBcG5aMmh5bl9JTHByYlRGSXRDUlZyU2E5SXN5S3RKcEZzd0U3WS1VdDJFeGhTYmN3NHJJUjN2SEdhbFpXZWJOcXZKUQ?oc=5",
       "summary": "After Google, Anthropic, OpenAI, Microsoft 365 subscribers get weekly Copilot usage limit [Update] Neowin",
-      "badge": "new",
-      "date": "2026-12-04"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft Copilot could expose confidential layoff plans to employees - People Matters - HR News",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeDRZYVhfVEhBWkFSY3BjTlpYX2cxQ0RuajRKNGJDQmZJYVhHZHZRYVpmQzFKQUJxLUtmaC1id2NBbHlLUkVXYTBIN0V3MVdVWmFzRDd4Qjk0cE9yVTR0cjJXMUtNWERpbUp1TnR1RWJnbzljUWlDOHN1UHdoand3VlpEc054aWxWT0IwOGVhdGQwbTRNMmg0QkVNY2c2el9NNFlSbmxsX3J4djVWT2dLV1g2d0ZrQ2VXc2pfbVM0YkFYVlBMb2dWR09B?oc=5",
-      "summary": "Microsoft Copilot could expose confidential layoff plans to employees People Matters - HR News",
       "badge": "new",
       "date": "2026-12-04"
     },
@@ -326,22 +366,6 @@
       "title": "3 Gemini holiday trends — and prompts to try",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
-      "company": "Microsoft",
-      "title": "A viral TikTok about Copilot leaking layoffs is a joke. Security experts say the risk is real - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWVyTHFUbnJpclRSdkhHRzJ5OFJCeER4cS1jOHloY2M4S1VjNnAxWDR2T0lRUmUxME9rd25yRzNXZkVtaWRHX0x2UGFoLVp2c21pTmt5M3BacU1ta0pwR2h0UHduclVoVmdpbjdzSGZ1ZFhrRFBiTGpsR1BYLUxLbHlVUDRyTlNSZDE0?oc=5",
-      "summary": "A viral TikTok about Copilot leaking layoffs is a joke. Security experts say the risk is real Fortune",
-      "badge": "watch",
-      "date": "2026-12-03"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft - BleepingComputer",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFJ1djliTGNIVGhsNF80RHZ5bWZBemMwelJvYkYxQlFnNmc3RFhmblF5QmpQaHRMWnVDLXBheUNZSjZFcFJhcTFSb0RrTk9Gc3JERzZHV0MzZmFOanVZY2FaQ0JBR243M1ExQ2xPZmVSdUxfNGk3TlZLa3ZkVmJyN2l1SlA2QTZLdDdsRC1IaEI3V3FIWHNlckRSQmc2dWZzQVNfbDNlcTRQdXNNUWVV?oc=5",
-      "summary": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft BleepingComputer",
       "badge": "new",
       "date": "2026-12-03"
     },
@@ -430,14 +454,6 @@
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
       "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
       "summary": "Apple and F1 ACADEMY™ today announced that the all-female racing series will stream on Apple TV in the United States beginning in 2027.",
-      "badge": "new",
-      "date": "2026-12-02"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcHdaV0tfQW0za3BTMnludXJMaUJWTnpETjhENlJGNVQ4SlpxTDU0SUZrS3FLTW9rWjdhUnBDRFlHdnZEanJ4MFBFWEpiWlkwRk9LWmQ0Nl8yUXZPVjZ1TF9GZGVNS2JBU0o0S1YwSEpUYVp2Y3lRQ0R6VjM5X1VveVQwMTkycXQyVGVtQUsxRTJ0eXRHVnk5MUs5Y2J2aVZ5?oc=5",
-      "summary": "Perplexity caught an autonomous AI hacker trying to steal tokens TechCrunch",
       "badge": "new",
       "date": "2026-12-02"
     },
@@ -578,14 +594,6 @@
       "date": "2026-11-19"
     },
     {
-      "company": "Google",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "badge": "new",
-      "date": "2026-11-18"
-    },
-    {
       "company": "Amazon",
       "title": "Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy - Electronic Frontier Foundation",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVhhSGt1Vll3YlVLRGY0UFpMcmozdXFQbGtqM3pUejhGMjZraXQxaTBrSW9hZXhOZklhSDNBQ1VESGNiLV8yOTZHLUxZcjYtUVc2cWl3YWRXQy1qdVIydlg5QzRGUUJKYUw5bWw4RXNnem5hdXA4Y2ltQXktX2EtUGpRLWJBbVNKcmpEc2J0Ml9TdHFQS0lXTmZSa2Z2OF9JNjJRNUd3?oc=5",
@@ -632,14 +640,6 @@
       "summary": "Amazon's Ring introduces security drone and robot Axios",
       "badge": "new",
       "date": "2026-11-11"
-    },
-    {
-      "company": "Amazon",
-      "title": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVzMtUkZBdVhIWE41Rkx3b2RFOHlPZTlkeGtTNlFGRFhlVzREWnBNSFVMbldLZkVrSkwtaDN3amN5cl9CQUdLOVRUMXhTa040WkVvdFhqOWtOTENqNkN1RklNaDNlRi1udjA1OUJNZnpYc3VOQVlNSUYxQjZOaTlWYTJxcXhhN2hJeXo3MS1yLXV4ZmphQ1ZYeDNacHJfSkk0U01FOU1UNTQtb3o0ckF1Rw?oc=5",
-      "summary": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot Ars Technica",
-      "badge": "new",
-      "date": "2026-11-10"
     }
   ]
 }
