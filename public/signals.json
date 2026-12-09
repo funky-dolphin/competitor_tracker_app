@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-08T22:57:27Z",
+  "updated": "2026-12-09T09:08:52Z",
   "signals": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
+      "summary": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow BBC",
+      "badge": "new",
+      "date": "2026-12-09"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+      "summary": "Apple Arcade is unwrapping a festive holiday update for Sneaky Sasquatch on December 15.",
+      "badge": "new",
+      "date": "2026-12-09"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple reveals the winners of the 2026 App Store Awards",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
+      "badge": "new",
+      "date": "2026-12-09"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+      "badge": "new",
+      "date": "2026-12-09"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
+      "badge": "hot",
+      "date": "2026-12-09"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple partnerships expand access to news content in Siri AI responses",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+      "badge": "watch",
+      "date": "2026-12-09"
+    },
+    {
+      "company": "Meta",
+      "title": "After Zuckerberg’s team wore Meta AI glasses into courtroom, judge bans AI spectacles - The Mercury News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0VTaWZjSWFlUlVwX1ZiQVZKYVg3UGVwa3NKcXZ3RFFsYVM5bTMtdGMxVFFSc0cwV05ZTm10VnFhWWdaWnp1OGhRRWtROW1rQmlEVGFmdzFUVGR1UUJFekEzMi1kVzlSR0Q1R0pCVkRzVHloOEdXaG4ydW01bzFhUVNJVDFSeFg0Zmt1U2tWSmxWNHZoMmZPSWNzS0ItTDVOa1E4?oc=5",
+      "summary": "After Zuckerberg’s team wore Meta AI glasses into courtroom, judge bans AI spectacles The Mercury News",
+      "badge": "new",
+      "date": "2026-12-09"
+    },
+    {
+      "company": "Meta",
+      "title": "A second set of eyes: Meta glasses for blind veterans - NBC 7 San Diego",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0FTY2ZSbEt6TXpWNi1BRzR3RURSZDVIdllvVlczZXRYVjc3MUp1RkFRbzIwdDE4QTJGZzVvZnRoWkJBelFVSjhZU2lXSFFZckpiQXhLQmptQldHZDRyTXlKZWR4TU9uMXRkYlJlR3M4QkpScFZTeHF0YVl0eWMwTFlsM2Rpa18wNks4OXFwam1weGlUanA1MHpOTEh3RzlsbUJjVtIBrAFBVV95cUxOdndnbjkwYUNLeFJFQ0hMWkVzNkVzYUhNMDRicEVSUlpFRURxQzEzWU14YkM0YWpGaWRqTXBfaGY1ekFiMDdSZnJ3b05TeW9kUXJXeW90cE1rbnFMWmxEVG9lWF9JS2Y1X3NQSkRucURqaTRCcC1JN2diNWxTcVRaOGpyNE1tRHVfSUp5Uy1YcFRWSldDOTZEeUo3bFBaVG91NHVuUXgtMjJiaWtx?oc=5",
+      "summary": "A second set of eyes: Meta glasses for blind veterans NBC 7 San Diego",
+      "badge": "new",
+      "date": "2026-12-09"
+    },
     {
       "company": "OpenAI",
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -22,6 +86,22 @@
       "title": "Millennium expands access to OpenAI models and expertise",
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "badge": "new",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+      "summary": "Using Claude to find a new dwarf planet candidate in public telescope data Anthropic",
+      "badge": "new",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2l5QVBfSnlYSE9qdWpJVGhscllCMTN6UUxvU2lRTzhJeTQ0Y1JqbGxNSU1kZFFsNzNBaDYxNEZEZTEzQVRrNGphVDNRWGlTS29ZeE9MUG9JOGV6dEdqN003d2tjVmRtRFFhTDhja2FidFpGYThGT3B0dlZ1eGY5UzNldGxOU3B0?oc=5",
+      "summary": "Anthropic bans using Claude chatbot to crack encryption systems The Guardian",
       "badge": "new",
       "date": "2026-12-08"
     },
@@ -75,6 +155,14 @@
     },
     {
       "company": "Microsoft",
+      "title": "Microsoft doesn't follow the AI safety rules it just pitched to Congress - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSGY2VEtDanVXUk9mQ2x4T045VzY3dVYzdjY0TlB0SzZzUWFDbTZQU25zaHJwblJXbkx1WjZmVTRabEFJM3piaTliMkQwUHVWdG8tcEd3SE9zQ3VpdUc0WXB2NHNwUFVaZzNXR3VnRmhVUHhIN29MQkQtcjZQejdUVlozN0ljOUVfQmxLRWhLTGN6X3lU?oc=5",
+      "summary": "Microsoft doesn't follow the AI safety rules it just pitched to Congress Yahoo Tech",
+      "badge": "new",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Microsoft",
       "title": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents - The Detroit News",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQb2VYY3dxQkJ5ZDRaeVZwU1ctV3VlclBINmVMNzJpNE4yb2tiTzZpTmRERURoOUZGdWRBRlNIMWRabi1nTmtXYlYxdmFlWFdsUlBpZmxtOXV4U1JQZWtPVlRYczhsTElkeDZ2ZG9BYi1UYTRVNXY0Q2k5LUd5RmlXanZvWE1EVC1LVXluT284QUNYekVOcmNVeXJYdHYwendkNGwtWUpnenBsTTRLUy1TNE84UjE4bVJPUmVVVEUydnJ0MnduTFRUOU5DRzliVGw2dktxWFRlczh0cHFUcVNnM2dZZUNmV3NEOUhpeTVWd3h5NG1McmMtTHhSX1FjZFZhRVNRamZn?oc=5",
       "summary": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents The Detroit News",
@@ -83,50 +171,18 @@
     },
     {
       "company": "Apple",
-      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-      "summary": "Apple Arcade is unwrapping a festive holiday update for Sneaky Sasquatch on December 15.",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple reveals the winners of the 2026 App Store Awards",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
-      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
-      "badge": "hot",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple partnerships expand access to news content in Siri AI responses",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
-      "badge": "watch",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Apple",
       "title": "Apple unveils all-new (RED) collection of products",
       "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
       "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
       "badge": "hot",
+      "date": "2026-12-08"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5",
+      "summary": "Perplexity builds and secures AI search with Codex and Daybreak OpenAI",
+      "badge": "new",
       "date": "2026-12-08"
     },
     {
@@ -147,49 +203,25 @@
     },
     {
       "company": "Anthropic",
+      "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+      "summary": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears The New York Times Anthropic restricts Claude AI models from being used to break cryptography CNBC Anthropic to stop users from developi",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Anthropic",
+      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+      "summary": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work Reuters",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Anthropic",
       "title": "Microsoft's AI ambitions have it lagging OpenAI and Anthropic 'deliberately,' Mustafa Suleyman says - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZV9aN2oxUWVlb0V5cFhnX1FDMDF3eU9lcDU5LVAweXNnOG5tMjRQOXdDQjBXLURfam9hNlR0V0RQaXBoMjRjT3pQT19JRWtJbVZrZXRBWUNUcV9SNXNINnJHal9sLU1pU3ZmLUlXTHUzYTlTa0U5U1NONnJheEtUZS1iSzZrSnNEYzJZS0ItUEVkeGk2VzhvYjN4SHZrNmZM?oc=5",
       "summary": "Microsoft's AI ambitions have it lagging OpenAI and Anthropic 'deliberately,' Mustafa Suleyman says Business Insider",
-      "badge": "new",
-      "date": "2026-12-07"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Can coding agents accelerate social science? - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
-      "summary": "Can coding agents accelerate social science? Anthropic",
-      "badge": "new",
-      "date": "2026-12-07"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic CEO backs AI pause on one condition - Fox Business",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
-      "summary": "Anthropic CEO backs AI pause on one condition Fox Business Anthropic CEO Says US Shouldn’t Pause AI Unless China Joins Bloomberg Anthropic CEO Dario Amodei warns US shouldn’t pause AI development unle",
-      "badge": "new",
-      "date": "2026-12-07"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Prediction: This Is What $15,000 Split Between Nvidia, SpaceX, and Anthropic Will Be Worth in 2028 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObFZBTFVkVlp3SWFKTExnMk5Fc3pFNlRsSlRqUHJlYXNJekQ1UjBEU013dTJxSWJwcWJqXzJYODM0cHZKRGRQSC1uOXVXdDFvM25MYlp0U19TQlJyU1lwSTFSX0JfQ1htSHNZb2RhZDVrOEFQbi1RRWZiUlY1UFdELUR2dXBVTEVIcmtXenhUT1Z3cW9NTkhQY1JMejl1ci05OXZvamkwWHc4bTZpSXUyMGIwMC1WbDZzeHlmWllZSGM1VDh6WDNkZWpvLVJ2Z2JUTEpyMnYzYw?oc=5",
-      "summary": "Prediction: This Is What $15,000 Split Between Nvidia, SpaceX, and Anthropic Will Be Worth in 2028 The Motley Fool",
-      "badge": "new",
-      "date": "2026-12-07"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Retail traders dumped the most stock since 2017 last month, but piled into 2 tech darlings - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXkwak5qTENTNVFYR3VLSmE2NWlNTGhfZnc5R3JLdUMzZU1KZWVYN2hmTEpBTkI2TTZ0bEhnaHlWT0lnYTktWmtqcUdGczc1QVZBX3NQZG5pQXNraHFTc29UZTZmZnNFWDRJdXlUZFhweWc3ZkpYQmh6RVBEYmlsRU80ak82MlRyZEdJN3dpZ0lZWHBlYWpQUjE0SQ?oc=5",
-      "summary": "Retail traders dumped the most stock since 2017 last month, but piled into 2 tech darlings Business Insider",
-      "badge": "new",
-      "date": "2026-12-07"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Retail investors just cut their Nvidia buying in half, Anthropic by 70% - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWExQlcxMVBkZnFmWHZNUTlVZXVCc3BCdkhaQ0c4bkpFTXh2R3MxWHk1TXU2LUwweGk5WUp5cXZoUTdpZ2xkcXpKZE5sNTNHRDBKS0JhMTgtUENfb2xKazVBTW1qc1F5R2VWTWFDN2dzUHFoaHIyYnI4emNyeG5Dc0Q2VFNabXJ3aGdNLUN2andpeE92bnBRaWYyb01qdS1TcDQ5UVBkQXpxM08xYW5GR3VHWjhLZEp5RkFaNmt0UFFlbUx3?oc=5",
-      "summary": "Retail investors just cut their Nvidia buying in half, Anthropic by 70% Yahoo Finance",
       "badge": "new",
       "date": "2026-12-07"
     },
@@ -211,17 +243,25 @@
     },
     {
       "company": "Microsoft",
-      "title": "Windows 10 prompts push users toward Copilot+ PCs - Cybernews",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTTUs1N3JRcE9wZ2JCZXlhVEhqMTZGNndobC01SXJEZUdjLTRxZGV2U2JVVjdhdmZ1UTdta0p0WE5XTHpxN3dPZnh0aUU1Y181emJiREhoZzd5cTFHWEtrUGx0LWxzNW1KRjQ4ak5SaXppczZp?oc=5",
-      "summary": "Windows 10 prompts push users toward Copilot+ PCs Cybernews",
+      "title": "Microsoft clarifies Copilot weekly usage limit for Microsoft 365 Premium and Pro subscribers after tellin - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNcG9GUE56LWJsZXFKZDVNdkRfaHJUUmNXNkNxTmFhekVXc0Z3WHY5SUJYMDJfcXdXa0RfdW5MVWE3MEtjcWp2aEp5RHlrOVF5SEJPMTJpWFpkNUdDUUhmRllSQ0xmaGtOQy1YREprVmhyUTFJLWtNVlRSR0FFWjFEUVQ1WlhkankzMUlKVUNMZkZZNjRNVGlqd3ctSkR0Rlc1MFFaUzFtU3hiQ0NSNGQ3RllUUng0VWxJS2JIOW11YmFtaUFvbTVVMzdyRjBaX0FNYWV2anVCdXkwLWpZS2lXR3VtNDFJa1lYUUpIaDJyOHRKVmNBekxtc01qTXlpVDF4dTNRMExMWl9SS2ljY3JJaGlPd3ZzeGFYUVNCYWY1c20yLU95SFBHckMxb1FmZ0lGZlZIeU1PWVRndkJ1UnNMMENrZS1hRFVIaEF2LTJoR05ZbzZydEh5ZktxdkpjeHozWVJPdzhTTWgxVElMMVo2R0JKckV1d9IB-wJBVV95cUxPOU51Y0JpcUo4VGtFTEVHeEY3T2tyVEtBLWRfN1Ryc3BUeTNvZzdiWDg1OGZ0YWxwMDNDQ1RCTF8zVElVODA3TWwxRklwNUxET1oteWlqd2daVldVWG91NkJBNHB2V3laZ0Rfb3IxZEstMGJWcXhlenlpeWxFN1hWTUhXTjlXeEhFY29CVk1nT2dYZ3VYOHpkN3AxQVQ2aG5tb2E3UlNHX1VpMmVpRjMxWmMwN0pQRnVrN002OTh0TkxTWlR6a1QxbmVFaUR0S0FBM3Mza3VMeW83dTgtM0RkTVJ3T1RrdDBOSURoLTRHMzc0enJIVG9PM0ttVWRnSDZsQjhmMzBnNmgxZlFqRmxaSGhabHYtOE5VMks0RVNLRkVuWElqX0NCT0k5NnlESl93QlY0LW5FQTBuNnlRX3p4SkxnLUhCd3BtX1lNR2VuOEsyVVU5QTY2WDRzNG9JUXZkS28xR3R1cng0bU9JRlFMcDJEd0RlWTQ3UDM4?oc=5",
+      "summary": "Microsoft clarifies Copilot weekly usage limit for Microsoft 365 Premium and Pro subscribers after tellin The Times of India",
       "badge": "new",
       "date": "2026-12-07"
     },
     {
       "company": "Microsoft",
-      "title": "Microsoft clarifies Copilot weekly usage limit for Microsoft 365 Premium and Pro subscribers after tellin - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNcG9GUE56LWJsZXFKZDVNdkRfaHJUUmNXNkNxTmFhekVXc0Z3WHY5SUJYMDJfcXdXa0RfdW5MVWE3MEtjcWp2aEp5RHlrOVF5SEJPMTJpWFpkNUdDUUhmRllSQ0xmaGtOQy1YREprVmhyUTFJLWtNVlRSR0FFWjFEUVQ1WlhkankzMUlKVUNMZkZZNjRNVGlqd3ctSkR0Rlc1MFFaUzFtU3hiQ0NSNGQ3RllUUng0VWxJS2JIOW11YmFtaUFvbTVVMzdyRjBaX0FNYWV2anVCdXkwLWpZS2lXR3VtNDFJa1lYUUpIaDJyOHRKVmNBekxtc01qTXlpVDF4dTNRMExMWl9SS2ljY3JJaGlPd3ZzeGFYUVNCYWY1c20yLU95SFBHckMxb1FmZ0lGZlZIeU1PWVRndkJ1UnNMMENrZS1hRFVIaEF2LTJoR05ZbzZydEh5ZktxdkpjeHozWVJPdzhTTWgxVElMMVo2R0JKckV1d9IB-wJBVV95cUxPOU51Y0JpcUo4VGtFTEVHeEY3T2tyVEtBLWRfN1Ryc3BUeTNvZzdiWDg1OGZ0YWxwMDNDQ1RCTF8zVElVODA3TWwxRklwNUxET1oteWlqd2daVldVWG91NkJBNHB2V3laZ0Rfb3IxZEstMGJWcXhlenlpeWxFN1hWTUhXTjlXeEhFY29CVk1nT2dYZ3VYOHpkN3AxQVQ2aG5tb2E3UlNHX1VpMmVpRjMxWmMwN0pQRnVrN002OTh0TkxTWlR6a1QxbmVFaUR0S0FBM3Mza3VMeW83dTgtM0RkTVJ3T1RrdDBOSURoLTRHMzc0enJIVG9PM0ttVWRnSDZsQjhmMzBnNmgxZlFqRmxaSGhabHYtOE5VMks0RVNLRkVuWElqX0NCT0k5NnlESl93QlY0LW5FQTBuNnlRX3p4SkxnLUhCd3BtX1lNR2VuOEsyVVU5QTY2WDRzNG9JUXZkS28xR3R1cng0bU9JRlFMcDJEd0RlWTQ3UDM4?oc=5",
-      "summary": "Microsoft clarifies Copilot weekly usage limit for Microsoft 365 Premium and Pro subscribers after tellin The Times of India",
+      "title": "Microsoft’s top executives seemingly 'quite hurt’ with Amazon Web Service CEO Matt Garman’s remarks on Co - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOTXB1bUNNMWVpUTE5TkR2QnZxT1c2bjBaemV0VUpNdGFtV1JCbkFIWV9JNlYxclZkdmlMQXVUaDRTSjlQekE1MTc1bzBhWW9NOTdnNkVPZUVOaGM1WUQzTjBuWXZacEpHVklJVFdLanpsQmVBa2RXbXBGdkxEN0U4VHdKY1kxemJ1N0Q4b25XSEpMd0Q2Y3BqdW4yVm1YakxRWGczSlBaV0lyU3N5RDVSbTdLdi1EemF6b1RoU1Iyc01kenh0Q2FRNDZQM1VwT0ZhYk1aWTg5QVhlQUxNVzZzNnVSb001UHhZV3FCdlBweVdsSVdlTlR4dFNUbHo2UUYwd1ZHOEJodHBUMFl6RFFzYkVURUxIOExFUDZORVJFZ090V2tfNnM4b3dIa29zN0dtWnFxYUtZSVhmbzVUd3VkQUtVSVM1QVBXSFl4dldkVHRtamg10gHaAkFVX3lxTE1VOE4wellhZl9yRHgtTWxFZnAxYkpWek1sRjMwNzY0UTl3dlNxeXZzNHFxSTk1RURfNFphN2xkNkE1OENiNjV1TlVTdFVvMlFrMWJmV3RXSjNnclFmZ0hTLTRoZGUzQzNwNjU2eWY1blNoeEJUWE5hYk9aU1lEenNCS3QwWUlHS3JsR1dzZ1BvYzJ1TXBOTm5RVVR4YnljNlAxd1NSZGdQVGZKZEpTQ1Q1SlJiUGZ0clVLNWZ1ZndBaTMya21kNFRpa2JLNGFBWkFVLUtSODNmdjl2ODJFTDFqLVdoakRPOE00aFgtZThMQkRwTWNqa1hWTjZPN0xfNzdFREFBcVhSX3BieFpDb3ZDOWpkcUprMklCTzRXRVg5dWUzZlZhc3ZweGtLelRoZXZlOG5rVW5nTUZVbFBGV1dmMjV4TTVoZGYxQzdOMEtPMHk3RktTejRqQ1E?oc=5",
+      "summary": "Microsoft’s top executives seemingly 'quite hurt’ with Amazon Web Service CEO Matt Garman’s remarks on Co The Times of India",
+      "badge": "new",
+      "date": "2026-12-07"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Windows 10 prompts push users toward Copilot+ PCs - Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTTUs1N3JRcE9wZ2JCZXlhVEhqMTZGNndobC01SXJEZUdjLTRxZGV2U2JVVjdhdmZ1UTdta0p0WE5XTHpxN3dPZnh0aUU1Y181emJiREhoZzd5cTFHWEtrUGx0LWxzNW1KRjQ4ak5SaXppczZp?oc=5",
+      "summary": "Windows 10 prompts push users toward Copilot+ PCs Cybernews",
       "badge": "new",
       "date": "2026-12-07"
     },
@@ -238,14 +278,6 @@
       "title": "Microsoft Copilot: Sign in by December 31 to keep your old chats - Notebookcheck",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZzMyZUZOQmNfckNHaHpKYWwyeTZBcDRnOVRuTThUMnBPdVlkX2wyVUVTTVg4U3hHV2dnVGJwRTRKSTZ3TFg1di02UVF2MGR5c3praGpmRVZLdzlQUW03aEdkeXktRDVudDMzVWptdjJ4MnRxaS05SzBCODNCZFpjNk9QNU43aUpQam00Vks1WHpuLWdNVENZTVNtQjRVLV9wUkJEYzd1bHFsdEUw?oc=5",
       "summary": "Microsoft Copilot: Sign in by December 31 to keep your old chats Notebookcheck",
-      "badge": "new",
-      "date": "2026-12-07"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft’s top executives seemingly 'quite hurt’ with Amazon Web Service CEO Matt Garman’s remarks on Co - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOTXB1bUNNMWVpUTE5TkR2QnZxT1c2bjBaemV0VUpNdGFtV1JCbkFIWV9JNlYxclZkdmlMQXVUaDRTSjlQekE1MTc1bzBhWW9NOTdnNkVPZUVOaGM1WUQzTjBuWXZacEpHVklJVFdLanpsQmVBa2RXbXBGdkxEN0U4VHdKY1kxemJ1N0Q4b25XSEpMd0Q2Y3BqdW4yVm1YakxRWGczSlBaV0lyU3N5RDVSbTdLdi1EemF6b1RoU1Iyc01kenh0Q2FRNDZQM1VwT0ZhYk1aWTg5QVhlQUxNVzZzNnVSb001UHhZV3FCdlBweVdsSVdlTlR4dFNUbHo2UUYwd1ZHOEJodHBUMFl6RFFzYkVURUxIOExFUDZORVJFZ090V2tfNnM4b3dIa29zN0dtWnFxYUtZSVhmbzVUd3VkQUtVSVM1QVBXSFl4dldkVHRtamg10gHaAkFVX3lxTE1VOE4wellhZl9yRHgtTWxFZnAxYkpWek1sRjMwNzY0UTl3dlNxeXZzNHFxSTk1RURfNFphN2xkNkE1OENiNjV1TlVTdFVvMlFrMWJmV3RXSjNnclFmZ0hTLTRoZGUzQzNwNjU2eWY1blNoeEJUWE5hYk9aU1lEenNCS3QwWUlHS3JsR1dzZ1BvYzJ1TXBOTm5RVVR4YnljNlAxd1NSZGdQVGZKZEpTQ1Q1SlJiUGZ0clVLNWZ1ZndBaTMya21kNFRpa2JLNGFBWkFVLUtSODNmdjl2ODJFTDFqLVdoakRPOE00aFgtZThMQkRwTWNqa1hWTjZPN0xfNzdFREFBcVhSX3BieFpDb3ZDOWpkcUprMklCTzRXRVg5dWUzZlZhc3ZweGtLelRoZXZlOG5rVW5nTUZVbFBGV1dmMjV4TTVoZGYxQzdOMEtPMHk3RktTejRqQ1E?oc=5",
-      "summary": "Microsoft’s top executives seemingly 'quite hurt’ with Amazon Web Service CEO Matt Garman’s remarks on Co The Times of India",
       "badge": "new",
       "date": "2026-12-07"
     },
@@ -319,14 +351,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdG5NV1JVNUVrX196eEdNSkszLWpSNzJ5OUNmYl9RNjZYdFF5TWk5U2xPWjRZLWFIMXFRRVowV3pKX2dDY2dnd2lVWXBMNjUwVWJIV2tQalN1UXozRlVSZnpjRTBfcXdud0ZlZWRvRk5BZkpXazQyV2ROc2lsMVlSRmktZTlCYlM4NnRpSElJZFVoY2tkWjI2eUszcGdVRnhDN0ExZVNhczhkNHhUa0RIajVRYWE1WXQ0ZFp5cWZodHlId1JJcTRGZGhaYndueF9wWlY1Ym9MSWkxel95anc?oc=5",
       "summary": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims TechRadar",
       "badge": "watch",
-      "date": "2026-12-05"
-    },
-    {
-      "company": "Microsoft",
-      "title": "“Only there when you want it”: Satya Nadella insists Copilot isn’t forced on you, but admits the AI industry has to “earn back the permission” after a massive backlash - Windows Latest",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOUHV4MUIxQ2NLS3NJZkFBTU1TTVJBQzZVZEZJQ3RlREdsOWg3NTQwNkltM2hKLW9NOHJhWkJlcjRVd2I1R0VRYWhPejNQREU4Vm5JTFlKM0JqclkzVTF0Z05zcXZQeXJVejlYZHF1eDBMclp4aDB6cnRvRlZPZnhxNkU2eXBPN0dja3BtSklESXNWN19GbjNYQ05KZ2tRRjA2RkZCcTJnUlNFbFR0NVlEWHhkckE2c0NPeE94M2NqMk91NUxKNXludUVXOXdYQjByUzEzeHdfbklmS1pDNzFCcUU1SUhDOGtpUHhXODk1MHRTdUtrSEdJWWFTTW5uYnU3c05KSWREb0VxemtfNnRSNlJBZTZZSVFMaUlETjFrcEM?oc=5",
-      "summary": "“Only there when you want it”: Satya Nadella insists Copilot isn’t forced on you, but admits the AI industry has to “earn back the permission” after a massive backlash Windows Latest",
-      "badge": "new",
       "date": "2026-12-05"
     },
     {
@@ -450,14 +474,6 @@
       "date": "2026-12-03"
     },
     {
-      "company": "Perplexity",
-      "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes - Infosecurity Magazine",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFFYdnhRTHYzdktwNDJVb1A3bWc3YUMtV3FIbHlwd0FnVkhzVjlfQjZPenRpMEZJV21POHZmWlZTc3ZKT2dJSmxldUI3QkM3YzExcDVTRHhONWZkNE9CVmtVX0VZdkFNSEJDM1hwVWNjczVnSGl4SlplLURQVDlxUA?oc=5",
-      "summary": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes Infosecurity Magazine",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
       "company": "Meta",
       "title": "Meet Muse Charm, the First Device Made for Your Muse - www.meta.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmViTzFSNWxpZUhodDB0OHNBbDFOX09QNE1fZ2RDb1l5S05mMk1ta256WnFYanAzWmR0YWUwek0xTmg3SHctenFzbERIWmU4ZFpSRUhJYzNUS05mNkhsUnhyQS0zQk9hRUtISmRoMmZRYkhwYzdXVkRyanBQTWdoTGl0VUc?oc=5",
@@ -482,14 +498,6 @@
       "date": "2026-12-03"
     },
     {
-      "company": "Meta",
-      "title": "Meta considers smartphone and 'constellation' of other AI devices - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1ctSUhBLWJXWlN3STd3RWNPSGd0a1F1bkg5aEpFVGJaVTE5UzR2M2licmNsdTFMMGRmU0dqY1VfSVNDaFpETmpKVVZCWEh6SThyZ2IxeFlNaFZ1UmpESEh5cDMyRHBXSFMwZFBaYlFzUDBGSlpXbzZWSmJqQlRfY01aZ3p0azRSSUVmNnlEZF9MaGZEWlFLVzBEbkd5djdqX1Z0TFoxRzlWUFktdy1nNGtqdEpVLThuaWZVT3pkemI?oc=5",
-      "summary": "Meta considers smartphone and 'constellation' of other AI devices Yahoo Finance",
-      "badge": "new",
-      "date": "2026-12-03"
-    },
-    {
       "company": "OpenAI",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -502,14 +510,6 @@
       "title": "Apple TV becomes the new U.S. home of F1 ACADEMY™, the all-female racing series",
       "url": "https://www.apple.com/newsroom/2026/11/apple-tv-becomes-the-new-us-home-of-f1-academy-the-all-female-racing-series/",
       "summary": "Apple and F1 ACADEMY™ today announced that the all-female racing series will stream on Apple TV in the United States beginning in 2027.",
-      "badge": "new",
-      "date": "2026-12-02"
-    },
-    {
-      "company": "Meta",
-      "title": "A blind Gulf War veteran calls on Congress to expand access to Meta AI glasses - Task & Purpose",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43amwzTGJET0x6ZF9ELUZyRlJxdGxBNTJjUTZaa0FNX1BrYUM3X0xOOVY2cnQ5RFJLUFNIV3V6TlpfamNJdjltd19sWVNCM3ZUUlRvZndNQVQzWUF0cjFLWl9JN1o2UE8yaXdRbG5jTGNmX2s?oc=5",
-      "summary": "A blind Gulf War veteran calls on Congress to expand access to Meta AI glasses Task & Purpose",
       "badge": "new",
       "date": "2026-12-02"
     },
