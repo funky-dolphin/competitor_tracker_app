@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-11T13:17:20Z",
+  "updated": "2026-12-12T09:03:52Z",
   "signals": [
+    {
+      "company": "Apple",
+      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+      "summary": "Apple Arcade is unwrapping a festive holiday update for Sneaky Sasquatch on December 15.",
+      "badge": "new",
+      "date": "2026-12-12"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple reveals the winners of the 2026 App Store Awards",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
+      "badge": "new",
+      "date": "2026-12-12"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
+      "badge": "new",
+      "date": "2026-12-12"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
+      "badge": "hot",
+      "date": "2026-12-12"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple partnerships expand access to news content in Siri AI responses",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+      "badge": "watch",
+      "date": "2026-12-12"
+    },
+    {
+      "company": "Perplexity",
+      "title": "How to Organize Research With Perplexity Spaces - Online Tech Tips",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44QkpfSkc4eFRaU05OcTljd3VRWnN0TkoxblZDVVZTU3hYMmZlWTMydHBFcmc1VkRIZk1xa1hfbUl0V21RbndjdjRyYXBfRUdnMTBuNVhkMXR3akJJc0FJUFJwQ2FmMjJmbjlkOVVLZHpST1JVZUw1NQ?oc=5",
+      "summary": "How to Organize Research With Perplexity Spaces Online Tech Tips",
+      "badge": "new",
+      "date": "2026-12-12"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "badge": "hot",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "OpenAI",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "badge": "new",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders Reuters Anthropic says ‘catastrophic’ AI risks have grown since last assessment Al Jazeera Updating the alignment and AI R",
+      "badge": "new",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic pauses some AI work and warns its technology has gotten riskier - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
+      "summary": "Anthropic pauses some AI work and warns its technology has gotten riskier The Washington Post",
+      "badge": "new",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "Anthropic",
+      "title": "'Anthropic's Dario Amodei Reacts To 'SNL' Impersonation: \"You're Fair Game\" - Deadline",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmc0THUwSDRRcjc0QURoRUVzYTJnQVZNZU5Pc19KMGxHak5ySTdrZ2VTMUQ5OEVoWmFlbkkzQmk3U3VsNVFFd0lWZE5BeEVTb2syR1dfMWdjMTdvODRVT185ZzBtRnEwUDk0cHZsMlQ2cXdNYzBqSVV6SWFPcHQzUHNaVlg0Ym9MMFVyUXZ6MXktWVNCeUw2dWxSYw?oc=5",
+      "summary": "'Anthropic's Dario Amodei Reacts To 'SNL' Impersonation: \"You're Fair Game\" Deadline",
+      "badge": "new",
+      "date": "2026-12-11"
+    },
     {
       "company": "Anthropic",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
@@ -34,46 +122,6 @@
       "date": "2026-12-11"
     },
     {
-      "company": "Apple",
-      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-      "summary": "Apple Arcade is unwrapping a festive holiday update for Sneaky Sasquatch on December 15.",
-      "badge": "new",
-      "date": "2026-12-11"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple reveals the winners of the 2026 App Store Awards",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
-      "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
-      "badge": "new",
-      "date": "2026-12-11"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Podcasts reveals the top shows of 2026 and introduces Replay",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
-      "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
-      "badge": "new",
-      "date": "2026-12-11"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-      "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
-      "badge": "hot",
-      "date": "2026-12-11"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple partnerships expand access to news content in Siri AI responses",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
-      "badge": "watch",
-      "date": "2026-12-11"
-    },
-    {
       "company": "Perplexity",
       "title": "Perplexity Adds Browser to Agent API, Closing the Web Interaction Gap - The Futurum Group",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTByS1ktRWFqYXRlcW5PdGZUUW5OcE5zakEycmdRaVlZMzBHQkgzTkVoY2hMd3NkUjBqQWlFYTNLblN4MHdIV1lGS2lPc2dDNm9qeWQ0OEtScmR6M180bW9NQkJmRE1tU1NsV3hYbHpRcU1HcFdaSElHblAwekRCWHZrX0xTc3R0Z0x6bjYyUlBuNE9IZGctOWxHQXUteElOWHZuQ1JB?oc=5",
@@ -83,9 +131,9 @@
     },
     {
       "company": "Meta",
-      "title": "Meta’s Muse Charm is a little too cute - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44aDAyR3RKdF9JczVzaGtVMzAtc3poZllTVFZodkJabVJnSXMwcDY5Z0xxb1VFQjVYNVFrcUNDc0RrSnJnUm5fSGdUV3BDSnk5TldBeTZLQWc1eUxfdWxvWlZCRFNvN3BHN08yVDNDX1Q?oc=5",
-      "summary": "Meta’s Muse Charm is a little too cute The Verge",
+      "title": "Meta to block Instinct from WhatsApp in US on December 14 - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa2hrOElXa0otOEZoVV9JY29Na0dNdG5rdlZGMXBzT2RUZlZQSGxUcXNHcm4yc3RIZkxCRHlIam91ZjVBMmhqTTByVlVCV21lSE0teDFTaE8zNnV6V0tZNEtsbTlmRF9ZQzd6VVIySUhiSEJmbUthY1JwVXd5YTRNMG1vNnoyMll3U0ViYjcwcFN1WFE?oc=5",
+      "summary": "Meta to block Instinct from WhatsApp in US on December 14 Yahoo Tech",
       "badge": "new",
       "date": "2026-12-11"
     },
@@ -94,6 +142,14 @@
       "title": "Save up to 25% on Meta AI glasses and get 3 months of Amazon Music Unlimited FREE - TechRadar",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHVGRlhaMEJIZklsY3N3cVU3bWpzN2xabnZPcDQ5TEM0UkVlX0VLRmE5NTFGX3JjbTRKbWNZTWtTeUtadEg1UzIzd293M2xmdElfdGtpMFdQcXgzRUZWSnBvQzM4YTE0NTc0QVVIdWt4bDhkZXFUOG1GR2VRLVIxT3NScWwtNnowVXpyNUdYbTZjVEljQ3M1RXNiTlBIUlI2TnQxNkFvZXMzNVoteHBwMkJpS3FwUVJsSXYwcFZieks5QjFSdWYwSw?oc=5",
       "summary": "Save up to 25% on Meta AI glasses and get 3 months of Amazon Music Unlimited FREE TechRadar",
+      "badge": "new",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta’s Muse Charm is a little too cute - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44aDAyR3RKdF9JczVzaGtVMzAtc3poZllTVFZodkJabVJnSXMwcDY5Z0xxb1VFQjVYNVFrcUNDc0RrSnJnUm5fSGdUV3BDSnk5TldBeTZLQWc1eUxfdWxvWlZCRFNvN3BHN08yVDNDX1Q?oc=5",
+      "summary": "Meta’s Muse Charm is a little too cute The Verge",
       "badge": "new",
       "date": "2026-12-11"
     },
@@ -131,49 +187,25 @@
     },
     {
       "company": "Anthropic",
+      "title": "Dario Amodei: Person of the Year 2026 - Time Magazine",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5",
+      "summary": "Dario Amodei: Person of the Year 2026 Time Magazine",
+      "badge": "new",
+      "date": "2026-12-10"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
+      "summary": "Anthropic CEO Dario Amodei named Time's 'Person of the Year' Reuters",
+      "badge": "new",
+      "date": "2026-12-10"
+    },
+    {
+      "company": "Anthropic",
       "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlqbFFQay1VSVY4eWtuY1NNdlZNVkFnV2o2YXpjR2Z2cldXeXFMOWM0RENUbnlXSW55ekZsOXNGX3phOXZWY0ZGZlEydzlPeGNiTkpZM1B2MDNSVk45V3JDajhqR1lYRzZPTnlwRWdWcDZLOWRyanQ5QTRRVTFGSkNzV0FvQXlLR0ZfSEdMMVFKTFBLNFVIZ043QmhFZw?oc=5",
       "summary": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ The Guardian Dario Amodei: AI is \"more complex and unpredictable\" than other tech CBS News Anthropic Raises AI Risk Assessments and ",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
-      "summary": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup WSJ",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-      "summary": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch Reuters",
-      "badge": "watch",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdldlNTNxOWV2MEZJanBmNnJ6el91cE5Cc0pIS2xRTjJxMEhpRmhocmRCd0JPSDVNRl9WekptTnFqQVI5cGxfZXd1UExwWUJEODJSSWJPWl8zY0RnVHM3UEZidVh0Tm1QN2lmcVNJcFF4bWJJS1FQXzZyRUhFclItVmphaGgtYXhNc1lKWWtuaTJHUUJtX1F3ZFZKaTBKZmJodkVuYk1tbkE4TnNRdVFEcThuTVNyZE5JOWxsaW1ibUNxbkZSc0F0dTRsQ2xDVm5PTEE?oc=5",
-      "summary": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward Yahoo Finance",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Open-Source Models Went “From 10% of Tokens to 80% of Tokens,” per a Top Investor. Bad News for Anthropic - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWtSY2JTRU5ldWwwUGNYUjFXMXlLcmtGb3FmQXpkY08yMnNBcV9hR1pVMkRvdmVEUlRpeDdpdHBGWWVMcXIza29wVkRkZUd1azZjWXhiaFY0NVREWTdkM1h6T3ZUUUNpM0JYM2pORWxra0JMU0hscW8xZHhJZUhHcFNENjZIck9oVkxlNHl4SU1mQURM?oc=5",
-      "summary": "Open-Source Models Went “From 10% of Tokens to 80% of Tokens,” per a Top Investor. Bad News for Anthropic Yahoo Finance",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
-      "summary": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch Bloomberg.com",
       "badge": "new",
       "date": "2026-12-10"
     },
@@ -211,17 +243,17 @@
     },
     {
       "company": "Microsoft",
-      "title": "NFL Week 14 predictions by Microsoft Copilot AI for every game - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGVqZTFydUhBclJuS2dNSUlRQ0Nsdkt2N1pRWDhHZS1kVV9NZGxxajloMzZkRkdFdWZyWHFLcmE0VDY1T0YwdlY5cklIcmx6ZGdOdDZ4ZEFoV1Q0dHo0bjBGUlVENm5NYVhYX1FlQ25iQllQNDNfaW9rUFVqanBaeVU0T2hMcDV6QTNCODZ1ZW5LQWdrYVFtMVZDQWJRT29LU1J3TV9B?oc=5",
-      "summary": "NFL Week 14 predictions by Microsoft Copilot AI for every game USA Today",
+      "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVlGd1RBWjVOQ1lPUURhZURvbUc3cmlkTVNkQUt6bTRKamluQ1Nydk0xa0k5WWVjaF9vVnZVcTg5cmJ2ckVVdG9sRTd6MWs2ay1WdFA5RF91TWZLRU5HcjcxNGlrc3JCNU1Td0xwWWZ1SFFlWEhwamhSM09MRGFBakJkbkZsM29HVE44YkktTmZLMEZMUmdNMDlhUnczZ0ZZblZRc2tjdw?oc=5",
+      "summary": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI Yahoo Finance",
       "badge": "new",
       "date": "2026-12-10"
     },
     {
       "company": "Microsoft",
-      "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVlGd1RBWjVOQ1lPUURhZURvbUc3cmlkTVNkQUt6bTRKamluQ1Nydk0xa0k5WWVjaF9vVnZVcTg5cmJ2ckVVdG9sRTd6MWs2ay1WdFA5RF91TWZLRU5HcjcxNGlrc3JCNU1Td0xwWWZ1SFFlWEhwamhSM09MRGFBakJkbkZsM29HVE44YkktTmZLMEZMUmdNMDlhUnczZ0ZZblZRc2tjdw?oc=5",
-      "summary": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI Yahoo Finance",
+      "title": "NFL Week 14 predictions by Microsoft Copilot AI for every game - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGVqZTFydUhBclJuS2dNSUlRQ0Nsdkt2N1pRWDhHZS1kVV9NZGxxajloMzZkRkdFdWZyWHFLcmE0VDY1T0YwdlY5cklIcmx6ZGdOdDZ4ZEFoV1Q0dHo0bjBGUlVENm5NYVhYX1FlQ25iQllQNDNfaW9rUFVqanBaeVU0T2hMcDV6QTNCODZ1ZW5LQWdrYVFtMVZDQWJRT29LU1J3TV9B?oc=5",
+      "summary": "NFL Week 14 predictions by Microsoft Copilot AI for every game USA Today",
       "badge": "new",
       "date": "2026-12-10"
     },
@@ -402,22 +434,6 @@
       "date": "2026-12-08"
     },
     {
-      "company": "OpenAI",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
       "company": "Google",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -506,28 +522,12 @@
       "date": "2026-12-07"
     },
     {
-      "company": "Perplexity",
-      "title": "Perplexity says AI agents handle nearly all its security operations - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FemRpVkUycnNlQk1VRmNxTlpYRWFlRlVsTDI2XzFOY3RxdGxZQ0lDUGdGWWVUbHdkb0hZMzZGSmtqQQ?oc=5",
-      "summary": "Perplexity says AI agents handle nearly all its security operations Digg",
-      "badge": "new",
-      "date": "2026-12-07"
-    },
-    {
       "company": "Amazon",
       "title": "Ring’s AI bushfire alert tool hits Australia after inventor’s California wildfire near-miss - The Australian",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbnhDZnN3TDMtZ24tSU1fVHZaOERsSFJKQmtfM0xZdDM5aENLTzQ0dWYyX2dMa1lRd1BaS1BFLWtFUUhyek9pN3FuamZZalZjckNwUm0xcE1aWUpqa0NPakZiRVNfejBPcmFUdE9SSXBFaTh3RmlzZVZib21QNUVNZXY2eWxJM182bE5sc3pld3g0NC1zZDEtbEgxOVg5WkN6M1dTSGwtVWRER0VkSG5QekNfN2ZJYkRFSTc1LUV2c0FKMVVSR2pUREc1VXU0QWdrRmhJbXJDVmsySGpnTGpnNnZ2enZZTFJsYkh1VEp1dng1dw?oc=5",
       "summary": "Ring’s AI bushfire alert tool hits Australia after inventor’s California wildfire near-miss The Australian",
       "badge": "new",
       "date": "2026-12-07"
-    },
-    {
-      "company": "Meta",
-      "title": "Bereaved mother 'sick to her stomach' after Meta AI used her son’s tribute photo to promote Muse app - LBC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSlFyWHQteVZ2RHlkQkxsMkNMSXF1d25zMVNkejMzYmNXRFFnak5rZURKckdHOXlVM0lvMWI3SGxqZUl5bnNRLWtZTGpmWlgtUUJWTXNhekFUSU5odld1ZXF3aEFlTTVpdVBjVklQazFpc2xBdTE3SktXTmZMQlVVRDdmbw?oc=5",
-      "summary": "Bereaved mother 'sick to her stomach' after Meta AI used her son’s tribute photo to promote Muse app LBC",
-      "badge": "new",
-      "date": "2026-12-06"
     },
     {
       "company": "Google",
