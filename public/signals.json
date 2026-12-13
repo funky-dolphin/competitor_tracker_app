@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-12T09:03:52Z",
+  "updated": "2026-12-13T03:45:41Z",
   "signals": [
+    {
+      "company": "Anthropic",
+      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims - Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
+      "summary": "Math war erupts as OpenAI undercuts Anthropic proof claims Scientific American",
+      "badge": "new",
+      "date": "2026-12-13"
+    },
     {
       "company": "Apple",
       "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
       "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
       "summary": "Apple Arcade is unwrapping a festive holiday update for Sneaky Sasquatch on December 15.",
       "badge": "new",
-      "date": "2026-12-12"
+      "date": "2026-12-13"
     },
     {
       "company": "Apple",
@@ -15,7 +23,7 @@
       "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
       "summary": "Apple today announced the winners of the 2026 App Store Awards, recognizing 17 exceptional apps and games that elevated the user experience.",
       "badge": "new",
-      "date": "2026-12-12"
+      "date": "2026-12-13"
     },
     {
       "company": "Apple",
@@ -23,7 +31,7 @@
       "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
       "summary": "Today, Apple shared the most popular podcasts of 2026 with year-end charts.",
       "badge": "new",
-      "date": "2026-12-12"
+      "date": "2026-12-13"
     },
     {
       "company": "Apple",
@@ -31,7 +39,7 @@
       "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
       "summary": "Today, Apple Music debuted Replay ’26, introduced Replay All Time, and released its 2026 year-end charts.",
       "badge": "hot",
-      "date": "2026-12-12"
+      "date": "2026-12-13"
     },
     {
       "company": "Apple",
@@ -39,6 +47,30 @@
       "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
       "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
       "badge": "watch",
+      "date": "2026-12-13"
+    },
+    {
+      "company": "Meta",
+      "title": "Ray-Ban Meta AI Glasses Distribution and Training in Columbus, OH - WV News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQWZrR1BsNFZFWVhuUDVKY19yTDhKT2RWeXpXV3RncE9IeWlWU0MwRlVfTTl5TXFhajgtTklvOXVTZ2dneVAyQU5VWWpEbFRpcXhJN1ZTeHlrY28yeW5ITHRlNDNtM05ORTBBMGFfQV9JZGEyTTdCemZmUmF0SndYYVRLZXR3bzBjOTNKeWV5dkg0bFJUTHhEN201a2tvcUVmTnYyVko2RUZxMlJoQUFYSmZIMHZtUGN6SlQ3NnFsaGtXYmpMVGg4S0I5eDBZSmptcHZULTgxUGRZMTlETDRVUg?oc=5",
+      "summary": "Ray-Ban Meta AI Glasses Distribution and Training in Columbus, OH WV News",
+      "badge": "new",
+      "date": "2026-12-13"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5",
+      "summary": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" CBS News",
+      "badge": "new",
+      "date": "2026-12-12"
+    },
+    {
+      "company": "Perplexity",
+      "title": "GPT-6.3 Astra in Perplexity: WANDR Score and Price - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lMlcydm5oSUNtSHNEVy11Wnk0ZmxGdl9sb1VqMG9GLVo3cnFNNVhTdHBOd3ZLQnRkVWFYV0hBVDQwckttUlBiNWlZcExNU1Q5RmRSYUtQRk9hdEhabVFMdHAxell0OVh2NVRHRk0tcnBJYUlT?oc=5",
+      "summary": "GPT-6.3 Astra in Perplexity: WANDR Score and Price OrcaRouter",
+      "badge": "new",
       "date": "2026-12-12"
     },
     {
@@ -67,9 +99,17 @@
     },
     {
       "company": "Anthropic",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report Anthropic",
+      "badge": "new",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "Anthropic",
       "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders Reuters Anthropic says ‘catastrophic’ AI risks have grown since last assessment Al Jazeera Updating the alignment and AI R",
+      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders Reuters",
       "badge": "new",
       "date": "2026-12-11"
     },
@@ -86,14 +126,6 @@
       "title": "'Anthropic's Dario Amodei Reacts To 'SNL' Impersonation: \"You're Fair Game\" - Deadline",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmc0THUwSDRRcjc0QURoRUVzYTJnQVZNZU5Pc19KMGxHak5ySTdrZ2VTMUQ5OEVoWmFlbkkzQmk3U3VsNVFFd0lWZE5BeEVTb2syR1dfMWdjMTdvODRVT185ZzBtRnEwUDk0cHZsMlQ2cXdNYzBqSVV6SWFPcHQzUHNaVlg0Ym9MMFVyUXZ6MXktWVNCeUw2dWxSYw?oc=5",
       "summary": "'Anthropic's Dario Amodei Reacts To 'SNL' Impersonation: \"You're Fair Game\" Deadline",
-      "badge": "new",
-      "date": "2026-12-11"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
-      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report Anthropic",
       "badge": "new",
       "date": "2026-12-11"
     },
@@ -122,10 +154,34 @@
       "date": "2026-12-11"
     },
     {
+      "company": "Microsoft",
+      "title": "ProjectTeam, Inc. Extends AI-Powered Construction Management to Microsoft 365 Copilot - Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWTB6VGg1cmM0alZ2UXhnaVNNeVpUZ1Jzc0dla2V3R0o4UFRseGRJSWxLREUwQ3FiMzhkX1prUGJUWlNNREN0OGV3QXRiMlRLZDMwSG9TX1FzeHJDcDBYdlBKOHpJb3dBcXljSWlBa2ZXOEE2RDRlclZQWkRydVZPQWpBRmpKbjhHanJHZEdINVc3T3AtV1U4ZFpsS2V3UEdVYmJZMEhGNGJZWVYzMjNBQkIzdkhZQmtyRUxnLVhTSUhIRDRxTFlldUVqUUs1aV9XVHpz?oc=5",
+      "summary": "ProjectTeam, Inc. Extends AI-Powered Construction Management to Microsoft 365 Copilot Kitsap Sun",
+      "badge": "new",
+      "date": "2026-12-11"
+    },
+    {
       "company": "Perplexity",
       "title": "Perplexity Adds Browser to Agent API, Closing the Web Interaction Gap - The Futurum Group",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTByS1ktRWFqYXRlcW5PdGZUUW5OcE5zakEycmdRaVlZMzBHQkgzTkVoY2hMd3NkUjBqQWlFYTNLblN4MHdIV1lGS2lPc2dDNm9qeWQ0OEtScmR6M180bW9NQkJmRE1tU1NsV3hYbHpRcU1HcFdaSElHblAwekRCWHZrX0xTc3R0Z0x6bjYyUlBuNE9IZGctOWxHQXUteElOWHZuQ1JB?oc=5",
       "summary": "Perplexity Adds Browser to Agent API, Closing the Web Interaction Gap The Futurum Group",
+      "badge": "new",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta Unveils AI That Reconstructs Video and Dialogue From Brain Scans - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTFjbGJyYl8xRGg4RUNmQThBTkN4MHBBQ1ZUUzl1YmRtZ0RmeC1FaFpob0dTbXVsU05UV2FZNS1XaUttNmxXcW9XQ3hhbHR5d29LVy1IYVJxaDBFWlJENlNmalE3ek5iNHk0cjlPYjFPc3o5Qkc3UVA2Y2RQSGVqeUFKLV9ZWXc?oc=5",
+      "summary": "Meta Unveils AI That Reconstructs Video and Dialogue From Brain Scans Barron's",
+      "badge": "hot",
+      "date": "2026-12-11"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta’s Muse Charm is a little too cute - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44aDAyR3RKdF9JczVzaGtVMzAtc3poZllTVFZodkJabVJnSXMwcDY5Z0xxb1VFQjVYNVFrcUNDc0RrSnJnUm5fSGdUV3BDSnk5TldBeTZLQWc1eUxfdWxvWlZCRFNvN3BHN08yVDNDX1Q?oc=5",
+      "summary": "Meta’s Muse Charm is a little too cute The Verge",
       "badge": "new",
       "date": "2026-12-11"
     },
@@ -142,14 +198,6 @@
       "title": "Save up to 25% on Meta AI glasses and get 3 months of Amazon Music Unlimited FREE - TechRadar",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHVGRlhaMEJIZklsY3N3cVU3bWpzN2xabnZPcDQ5TEM0UkVlX0VLRmE5NTFGX3JjbTRKbWNZTWtTeUtadEg1UzIzd293M2xmdElfdGtpMFdQcXgzRUZWSnBvQzM4YTE0NTc0QVVIdWt4bDhkZXFUOG1GR2VRLVIxT3NScWwtNnowVXpyNUdYbTZjVEljQ3M1RXNiTlBIUlI2TnQxNkFvZXMzNVoteHBwMkJpS3FwUVJsSXYwcFZieks5QjFSdWYwSw?oc=5",
       "summary": "Save up to 25% on Meta AI glasses and get 3 months of Amazon Music Unlimited FREE TechRadar",
-      "badge": "new",
-      "date": "2026-12-11"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta’s Muse Charm is a little too cute - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44aDAyR3RKdF9JczVzaGtVMzAtc3poZllTVFZodkJabVJnSXMwcDY5Z0xxb1VFQjVYNVFrcUNDc0RrSnJnUm5fSGdUV3BDSnk5TldBeTZLQWc1eUxfdWxvWlZCRFNvN3BHN08yVDNDX1Q?oc=5",
-      "summary": "Meta’s Muse Charm is a little too cute The Verge",
       "badge": "new",
       "date": "2026-12-11"
     },
@@ -187,25 +235,9 @@
     },
     {
       "company": "Anthropic",
-      "title": "Dario Amodei: Person of the Year 2026 - Time Magazine",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5",
-      "summary": "Dario Amodei: Person of the Year 2026 Time Magazine",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
-      "summary": "Anthropic CEO Dario Amodei named Time's 'Person of the Year' Reuters",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlqbFFQay1VSVY4eWtuY1NNdlZNVkFnV2o2YXpjR2Z2cldXeXFMOWM0RENUbnlXSW55ekZsOXNGX3phOXZWY0ZGZlEydzlPeGNiTkpZM1B2MDNSVk45V3JDajhqR1lYRzZPTnlwRWdWcDZLOWRyanQ5QTRRVTFGSkNzV0FvQXlLR0ZfSEdMMVFKTFBLNFVIZ043QmhFZw?oc=5",
-      "summary": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ The Guardian Dario Amodei: AI is \"more complex and unpredictable\" than other tech CBS News Anthropic Raises AI Risk Assessments and ",
+      "title": "Dario Amodei: AI is \"more complex and unpredictable\" than other tech - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HS1E0QmlIbDktSC1CV3pOU3UweThEdEU0MHVBeTRvVHNQVFdLSFdwTjNsMXVNaHo2dXR4NHMyMnFacHB2T2NKTDIySnZralNGQmo2ZUZ0VmR3TVJfSUtWYTJzNmp1OUZRTHE3LQ?oc=5",
+      "summary": "Dario Amodei: AI is \"more complex and unpredictable\" than other tech CBS News",
       "badge": "new",
       "date": "2026-12-10"
     },
@@ -251,9 +283,9 @@
     },
     {
       "company": "Microsoft",
-      "title": "NFL Week 14 predictions by Microsoft Copilot AI for every game - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGVqZTFydUhBclJuS2dNSUlRQ0Nsdkt2N1pRWDhHZS1kVV9NZGxxajloMzZkRkdFdWZyWHFLcmE0VDY1T0YwdlY5cklIcmx6ZGdOdDZ4ZEFoV1Q0dHo0bjBGUlVENm5NYVhYX1FlQ25iQllQNDNfaW9rUFVqanBaeVU0T2hMcDV6QTNCODZ1ZW5LQWdrYVFtMVZDQWJRT29LU1J3TV9B?oc=5",
-      "summary": "NFL Week 14 predictions by Microsoft Copilot AI for every game USA Today",
+      "title": "Microsoft Copilot in Dynamics 365 ERP apps now in public preview: Chat with Copilot in the apps you use every day - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPS3lLeXNvUXg3RmVsNjFXQ2RranNFQU1ybFliTXQ3bXZGaGNhaEY3d2R1Z1JXT295NDBzMGZsVnJ4dmNoWFRqLUNwNFFpM2VxbTZPSHJzMm9sNHZxenZ6NHpQNlJqWVZVWXg3Z2NfRW9FNnNscWI4Unc2WkxnYUR1allqb2NQMkRneWJXTEdGU3BIc3hRQjZVU0JMZGhIaS0xRXZEbG1UaUV4dWFhSnc4RWFlODRHSkt0OGJ2ZU5FemEwdV9FRDZaQjlVTVROQ2l2bmZEanF1X2p5VlNmTWhwcjFkTExsUTFPTnFwZ3p4d3NDWjhBZUlnd1JvR3BqcEkzcTJoWEs1a2JiWmd3aFBhVnlFWUJzTGp2R0E?oc=5",
+      "summary": "Microsoft Copilot in Dynamics 365 ERP apps now in public preview: Chat with Copilot in the apps you use every day Microsoft",
       "badge": "new",
       "date": "2026-12-10"
     },
@@ -266,18 +298,18 @@
       "date": "2026-12-10"
     },
     {
-      "company": "Perplexity",
-      "title": "Perplexity Adds Chromium Browser Control to Its Agent API - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTA5WXdOS1NQNjJWQUtoelQ4TFBSRGhrdWEzSFJDZ3VjRk5EM2hUT0oxMjB2YjFnT3o0bTFzUlVQNnE2eE1tUTY5Uy1JbVZ5ZE9oekJFLWZNclp1R2RLbUdOVU9GWUZxaGxGdHRMTWJYaWs3T3VOekF2bXpQTGI0RFAwQXBZUQ?oc=5",
-      "summary": "Perplexity Adds Chromium Browser Control to Its Agent API Unite.AI",
+      "company": "Microsoft",
+      "title": "NFL Week 14 predictions by Microsoft Copilot AI for every game - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGVqZTFydUhBclJuS2dNSUlRQ0Nsdkt2N1pRWDhHZS1kVV9NZGxxajloMzZkRkdFdWZyWHFLcmE0VDY1T0YwdlY5cklIcmx6ZGdOdDZ4ZEFoV1Q0dHo0bjBGUlVENm5NYVhYX1FlQ25iQllQNDNfaW9rUFVqanBaeVU0T2hMcDV6QTNCODZ1ZW5LQWdrYVFtMVZDQWJRT29LU1J3TV9B?oc=5",
+      "summary": "NFL Week 14 predictions by Microsoft Copilot AI for every game USA Today",
       "badge": "new",
       "date": "2026-12-10"
     },
     {
-      "company": "Meta",
-      "title": "AI-generated antisemitic imagery surges 23-fold in four years, study finds - Ynetnews",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10RzNGbE5EbEhKaHlKMnBUeEZSU1ZEOTJqV1hMQjVOWVJidWxhdDNNMmZBUU4yNmhzQlR0MXpOZGdwZzJIR1lZaUJKRk9QMlVJaWN5b2lVMGxWa3RhaXpObEZfZVZLUGc?oc=5",
-      "summary": "AI-generated antisemitic imagery surges 23-fold in four years, study finds Ynetnews",
+      "company": "Perplexity",
+      "title": "Perplexity Adds Chromium Browser Control to Its Agent API - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTA5WXdOS1NQNjJWQUtoelQ4TFBSRGhrdWEzSFJDZ3VjRk5EM2hUT0oxMjB2YjFnT3o0bTFzUlVQNnE2eE1tUTY5Uy1JbVZ5ZE9oekJFLWZNclp1R2RLbUdOVU9GWUZxaGxGdHRMTWJYaWs3T3VOekF2bXpQTGI0RFAwQXBZUQ?oc=5",
+      "summary": "Perplexity Adds Chromium Browser Control to Its Agent API Unite.AI",
       "badge": "new",
       "date": "2026-12-10"
     },
@@ -339,17 +371,17 @@
     },
     {
       "company": "Microsoft",
-      "title": "Agent memory, MCP apps, and more | What's new in Copilot Studio | Microsoft Copilot Blog - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWWt5bnhmM28zVHlMY2JjdVd6SkwtUWtKTEoybWVPQmlrRVBrWjFHMW1PYXYyMGR3SXgtOEJGdG1yZFREa09SRWxmRTQyYUwxSHl0b0lORi1NcllDVXlLWnpnTTk1T3E2dFZCbExPd0dnb2tGZTJ3T01hVVV4RWdhWVhuR3cwajhkTkRHdm5HWlR3dnRPNDB2V29XTWZFVTZxb2dUSWNjc0hKdEdOZVkwZE5Cb1dTVXo3b0ozRGlaZ1hwUlhoS1FKVXR2aC11MWF4dzIzVTEwVGFfNjdqWlVNNW1yNmxtcFYwQ0llODNJNE92S0hPX0Iw?oc=5",
-      "summary": "Agent memory, MCP apps, and more | What's new in Copilot Studio | Microsoft Copilot Blog Microsoft",
+      "title": "Microsoft’s 33-year-old Copilot chief says building AI takes people who are ‘1,000% all in’—and the 60,000-person buyout gave everyone else a way out - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGtRbnJxVDNsUjJqTTNPRDRTcnRqTHZBd0l3X050QXo4czZYRUJoVUZkOGhJVzZtM1EwZURGT0x4WWNVTzBLNWVKX0FNQUptTUFxUXF1Ym94TVF1OUlsNzdBV0FMS0dGNmhSNlN1emNjYkxWdEZrQTJoeDFsOG1qMFQ1bGllcjYtV0VNdGJXaHRJQ1Y0ZFE?oc=5",
+      "summary": "Microsoft’s 33-year-old Copilot chief says building AI takes people who are ‘1,000% all in’—and the 60,000-person buyout gave everyone else a way out Fortune",
       "badge": "new",
       "date": "2026-12-09"
     },
     {
       "company": "Microsoft",
-      "title": "Microsoft’s 33-year-old Copilot chief says building AI takes people who are ‘1,000% all in’—and the 60,000-person buyout gave everyone else a way out - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGtRbnJxVDNsUjJqTTNPRDRTcnRqTHZBd0l3X050QXo4czZYRUJoVUZkOGhJVzZtM1EwZURGT0x4WWNVTzBLNWVKX0FNQUptTUFxUXF1Ym94TVF1OUlsNzdBV0FMS0dGNmhSNlN1emNjYkxWdEZrQTJoeDFsOG1qMFQ1bGllcjYtV0VNdGJXaHRJQ1Y0ZFE?oc=5",
-      "summary": "Microsoft’s 33-year-old Copilot chief says building AI takes people who are ‘1,000% all in’—and the 60,000-person buyout gave everyone else a way out Fortune",
+      "title": "Agent memory, MCP apps, and more | What's new in Copilot Studio | Microsoft Copilot Blog - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWWt5bnhmM28zVHlMY2JjdVd6SkwtUWtKTEoybWVPQmlrRVBrWjFHMW1PYXYyMGR3SXgtOEJGdG1yZFREa09SRWxmRTQyYUwxSHl0b0lORi1NcllDVXlLWnpnTTk1T3E2dFZCbExPd0dnb2tGZTJ3T01hVVV4RWdhWVhuR3cwajhkTkRHdm5HWlR3dnRPNDB2V29XTWZFVTZxb2dUSWNjc0hKdEdOZVkwZE5Cb1dTVXo3b0ozRGlaZ1hwUlhoS1FKVXR2aC11MWF4dzIzVTEwVGFfNjdqWlVNNW1yNmxtcFYwQ0llODNJNE92S0hPX0Iw?oc=5",
+      "summary": "Agent memory, MCP apps, and more | What's new in Copilot Studio | Microsoft Copilot Blog Microsoft",
       "badge": "new",
       "date": "2026-12-09"
     },
@@ -450,22 +482,6 @@
       "date": "2026-12-08"
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft doesn't follow the AI safety rules it just pitched to Congress - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSGY2VEtDanVXUk9mQ2x4T045VzY3dVYzdjY0TlB0SzZzUWFDbTZQU25zaHJwblJXbkx1WjZmVTRabEFJM3piaTliMkQwUHVWdG8tcEd3SE9zQ3VpdUc0WXB2NHNwUFVaZzNXR3VnRmhVUHhIN29MQkQtcjZQejdUVlozN0ljOUVfQmxLRWhLTGN6X3lU?oc=5",
-      "summary": "Microsoft doesn't follow the AI safety rules it just pitched to Congress Yahoo Tech",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQb2VYY3dxQkJ5ZDRaeVZwU1ctV3VlclBINmVMNzJpNE4yb2tiTzZpTmRERURoOUZGdWRBRlNIMWRabi1nTmtXYlYxdmFlWFdsUlBpZmxtOXV4U1JQZWtPVlRYczhsTElkeDZ2ZG9BYi1UYTRVNXY0Q2k5LUd5RmlXanZvWE1EVC1LVXluT284QUNYekVOcmNVeXJYdHYwendkNGwtWUpnenBsTTRLUy1TNE84UjE4bVJPUmVVVEUydnJ0MnduTFRUOU5DRzliVGw2dktxWFRlczh0cHFUcVNnM2dZZUNmV3NEOUhpeTVWd3h5NG1McmMtTHhSX1FjZFZhRVNRamZn?oc=5",
-      "summary": "Unify Dots achieves Microsoft Copilot Specialization, Reinforcing Its Leadership in Enterprise AI and Intelligent Agents The Detroit News",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
       "company": "Apple",
       "title": "Apple unveils all-new (RED) collection of products",
       "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
@@ -494,22 +510,6 @@
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA - NVIDIA Blog",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlc3UGpvel84aGF1VU0zS2NUVllackh4LVFmN2N2SmNxdk42NzJzQlF6cEw5N2Q3bkFUcXVnZnFXb2otQ1ZvaVpyZVM1b2w1UXVxaUQ1XzFsdU5icmQxcVUxWE81N2NLeUVPaEgzZC1kTkdVcG9MYzk2Z1hMTXJCS3dqNVpNMVU0T2ktT3J3?oc=5",
       "summary": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA NVIDIA Blog",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Nvidia gives its staff Perplexity’s AI agent after a 2M-session pilot - The Next Web",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3LXJSWHAybFg4RUFYZG94UURHWGNCNXJUbE9Yc3p5cFptdjhiOU9FMGktRFRVRl9UQnl0dFc5RGxtOGJGbEFEcDdSRlF5VDRNTFpBdnJabmE5dm50bTd0UkZpRUh5UnMwc005d045aHZzbGJSZzV6NUtBYmM?oc=5",
-      "summary": "Nvidia gives its staff Perplexity’s AI agent after a 2M-session pilot The Next Web",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta’s New Muse Ember Model Is for Token-Strained AI Developers - CNET",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42ZlF4SWtHNk9vS040MFAwV2t0cDhoZnNjb2tsc0NlRWdjdGRsX0Y3MHZZNFZjcFBjZ2dnOEV1RzZlaUI0QXhteXUwVUJDN2k4dFJidEVZR0FjcUNBeldILVRKLS1ZMXpFRnhhcjQ0WW8taFdLRzh4WVA0SWRsUQ?oc=5",
-      "summary": "Meta’s New Muse Ember Model Is for Token-Strained AI Developers CNET",
       "badge": "new",
       "date": "2026-12-08"
     },
