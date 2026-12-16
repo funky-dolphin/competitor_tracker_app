@@ -1,11 +1,115 @@
 {
-  "updated": "2026-12-15T13:37:31Z",
+  "updated": "2026-12-16T08:18:33Z",
   "signals": [
+    {
+      "company": "Microsoft",
+      "title": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa05QSzhXQ2pzM2YtcHNpYXhfQi02dU5LNGt6N0ZCYlVlbE1DVmVqYnlSejJTZ3VjXzVxeDBuSWxnR2ZoWWotUlVWMXVMLXZ2djlMQW1semlHRG1WTjRfcU15SG1UeG1Nemp3STU4QUtvQW03RUtsN19fVUdzZ3VQWHgzdmJPNlRfc1AxOWlRRzZiLXVQVDNzUUpmT2oyZDduZ2NtWHdHZUh6cFRDNVNIU2N6Z3pYc3dPS0xFUTBLRVV3MVM0cV9xYVRETXQzdw?oc=5",
+      "summary": "Microsoft Doubles Commercial Copilot Users as Enterprise AI Battle Heats Up PYMNTS.com",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music introduces Selfie Sing",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+      "badge": "hot",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "summary": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Apple",
+      "title": "10 things to try with Siri AI",
+      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+      "summary": "With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products.",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Apple",
+      "title": "The redesigned Apple Health app is now available",
+      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+      "summary": "New health and fitness features and experiences are available today with iOS 27.3 and iPadOS 27.3 to support users throughout 2027 and beyond.",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "OpenAI",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "badge": "new",
+      "date": "2026-12-15"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "badge": "new",
+      "date": "2026-12-15"
+    },
+    {
+      "company": "OpenAI",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "badge": "new",
+      "date": "2026-12-15"
+    },
+    {
+      "company": "OpenAI",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "badge": "new",
+      "date": "2026-12-15"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic says 97% of messages in its public channels are written by AI agents - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDdUWXlDeEJNXzR5SFNudnF3a3BXSmgxX1VYY2J5d2pJTkZkeERNMjJJd1dteHBIVzVVYm9sY1NlNnBQQUM5NmRRUm9WRFh4ektqeGxma3p4TTZkNUp5WnM5MkkyLWFoZUR0dmxVQ1NLUkV3ODRNREwyeFVMZjR1MFVKVDZmUkJhalNDa2FqUEJKay03bXdvNGRiVm0?oc=5",
+      "summary": "Anthropic says 97% of messages in its public channels are written by AI agents Business Insider",
+      "badge": "new",
+      "date": "2026-12-15"
+    },
     {
       "company": "Anthropic",
       "title": "Evidence from scaling agents at Anthropic - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
       "summary": "Evidence from scaling agents at Anthropic Anthropic",
+      "badge": "new",
+      "date": "2026-12-15"
+    },
+    {
+      "company": "Anthropic",
+      "title": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQVzVpWXJDb1VPbTVmLUZfU0V3WWxZNXJEN0ZSTGdSNm9VTHBDcVNzb0lHWVREZ2xpd2JJZDB0WmthY2w1ZU0tZjRxRWozUFpZb3JZakRnbnJoalRFeEpvaDZCaDI2S05pR2QwUnlhWjdFejhqZ1MtSlBOZm1LRWNxWURrYWxLS2VZeE8weXh0VjQ0VnhnV1gyQzhHbHpuYklCWEJyc0N1TXE4elRoRWFLc3RYRHN4SlJDUlM1TU1CYlBKdUM3Sm5KX2NGN2psaHVJRVd0ZmEtTm5YdnJoZHFnM0JtMnFETVpGSzYyX19Sa2c1aEtIeE5rNm1OVElzOC1zamFwTjdic2t3dzRmUHk1MHNkU05oanE0STVNZFJzUWZOZTJ5ZkZVX0hGNHI4MEtoczkzdTZ6dXpYWEZJbEJ4RmxtNjFqbHE4WUN0UUIzVjZRV2lBVFBQNw?oc=5",
+      "summary": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages Tom's Hardware",
+      "badge": "new",
+      "date": "2026-12-15"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51TWFscjRZVVAxQlB0V1ZYTGZGRUZKbHROZFJ4VlVtVmZydWlJRmhFS0tFNUFneDdxaXZiWFJYRDdyanpYVE9kMUVkbG9hbjBQd3RJZVB5RVdFRVU?oc=5",
+      "summary": "Point at which humans can no longer keep pace with AI has begun, Anthropic says BBC",
       "badge": "new",
       "date": "2026-12-15"
     },
@@ -18,34 +122,58 @@
       "date": "2026-12-15"
     },
     {
-      "company": "Apple",
-      "title": "Apple begins Mac mini final assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "company": "Google",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "summary": "a video showing the flow launch film",
+      "badge": "hot",
+      "date": "2026-12-15"
+    },
+    {
+      "company": "Google",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedest",
       "badge": "new",
       "date": "2026-12-15"
     },
     {
-      "company": "Apple",
-      "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-      "summary": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
+      "company": "Google",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
       "badge": "new",
       "date": "2026-12-15"
     },
     {
-      "company": "Apple",
-      "title": "10 things to try with Siri AI",
-      "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
-      "summary": "With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products.",
+      "company": "Google",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
       "badge": "new",
       "date": "2026-12-15"
     },
     {
-      "company": "Apple",
-      "title": "The redesigned Apple Health app is now available",
-      "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
-      "summary": "New health and fitness features and experiences are available today with iOS 27.3 and iPadOS 27.3 to support users throughout 2027 and beyond.",
+      "company": "Microsoft",
+      "title": "Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5",
+      "summary": "Microsoft’s AI Copilot Passes 80 Million Active Weekly Users Bloomberg",
+      "badge": "new",
+      "date": "2026-12-15"
+    },
+    {
+      "company": "Microsoft",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks - The GitHub Blog",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXlUcFF4N1dNM1hwTlZpVXBfN3M1dmhsbzVuUjF5bG5FWEdfRUVxWlhtNXBEV2pBVmlSalMyTnF5ZEVvb0IzXzR1V0EzUU92bVNPS2lQVkowRkZLSnJLOGxvSzYyQWhZNlVBc0VXNktMMHpzN1djeVY4ejBMUXpoNE5LbUY5SFpfOUg2elNpUlRRLXhnZE96V0VTMDJkamZ5R2hIMUNPWnZMSHpXVU4xZ1g5RQ?oc=5",
+      "summary": "How GitHub Copilot Fusion can save energy on coding agent tasks The GitHub Blog",
+      "badge": "new",
+      "date": "2026-12-15"
+    },
+    {
+      "company": "Microsoft",
+      "title": "\"We'll… laugh at the idea of prompts\": A top Microsoft exec wants AI to do 10 hours of work for every 10 minutes you spend with it - Windows Latest",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZFB2TE9IU0ZCY1V4Q1MzMThYM0c4WVhPT2k0MFZUWF9qanMwVUV1MHl1ZG9NcDFNaGQ3SjBOZUtIZl9udzZRUEZ6REpVNFRQMUxuS1dZeFhiQ0hTdzVZdlA4Y0JXbXVJcEIzVVcyUkR5R3dzcWFGWEthVm5LakFvUEFaTjc3SXgtR29WN2pwMnRqYnJOcG9qM1pRUHJCTEEyaExXcGd5UUwtcFZ4eXVCeFpGSk96VDB1SENtaGNRX0FWZXhjR3l4ZmFjd2c2a3N6RXlTWEs2WnN4cmkycTI5MmxrM3lnMG54bl9RNXBHM05wSmxjRS1IRUdBQQ?oc=5",
+      "summary": "\"We'll… laugh at the idea of prompts\": A top Microsoft exec wants AI to do 10 hours of work for every 10 minutes you spend with it Windows Latest",
       "badge": "new",
       "date": "2026-12-15"
     },
@@ -163,17 +291,17 @@
     },
     {
       "company": "Perplexity",
-      "title": "Perplexity Valued at $35 Billion in New Funding Round, CEO Says - Bloomberg.com",
+      "title": "Perplexity Valued at $35 Billion in New Funding Round, CEO Says - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd19ZZmpDMnVZeXU5c1VYdW5wNWtvSFBEZ2Nuc2Y3MXRZaGlBdThxOEZjTW9xR2FYenRoaHd5YjBvcFpxaXlkUDVSdlVrVXRyZ1Z0NFk2SURDVFgxUnhOZlk3SDVCVEVtdElGTHFDZWlCMjloN2JZbU1ldUtuNGNzcEprM25fbDYtTjlVOFJQRkRoNUtjc095OEE2eUJVcE1LbVNjZG1XVEhneTNDZ21GTk5R?oc=5",
-      "summary": "Perplexity Valued at $35 Billion in New Funding Round, CEO Says Bloomberg.com",
+      "summary": "Perplexity Valued at $35 Billion in New Funding Round, CEO Says Bloomberg",
       "badge": "watch",
       "date": "2026-12-14"
     },
     {
       "company": "Perplexity",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkRhSVY4a0hhZFlQQzA4UzJ5c19jWFd1ZlBOQ3V5M1JGX1AzeERsQ0xQcXFxU2doWDAwNV9kbTVSWXYxa080Z0IxbHVrcjM0NWxyMVl0V2lReVNkUS1tUDdwaTJmbDBrSGZqaHVFcndIUEp5NlRPaC1oLVB6TnhTYy1mSGhCaDRKcjlOMGg2R0doWmVBRXQ0THhuTERMNjA0bkhDUHNNbVFkOXM?oc=5",
-      "summary": "Perplexity raises at $35B valuation with participation from Nvidia TechCrunch",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcV9BbWkxc1BCT20wcU5MWHNuWmpfb1NDWE9DQlNUZTNHTm5OQTdqSFNXSUw1R0NEYXpVR1kwM0F2Qzd5OTNoWHJWT2JVNlQ3Z3U5Y0RMTGRpZ3VCS3VVMG9jQmV4NEQ5eF9aakhnVmRmaVpqM0lXRnliakhYT1FtQmo4XzYtd0JLbDlWZGdlQUtzNkp5LTkxaDFHRzBlNHVEaVB3aw?oc=5",
+      "summary": "Perplexity raises at $35B valuation with participation from Nvidia Yahoo Finance",
       "badge": "new",
       "date": "2026-12-14"
     },
@@ -182,6 +310,22 @@
       "title": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHlfOFBBYUZwV09hWk1EYUVmbXpUeVlfYUU1NEtjLUxGLXdsRDRxMDZpLTEzeDZ2cVNBZzJrWnVMRXpRT0JuVTVfTVFoeG51TlBocEh1bGJva1VMeXRTeU5hYVlhM1JBVUZSY2Z0TXVUVUVLYjE3RUoyV3BUWTVfQU5yZHBpSzZsNGlFU1ZQMTdzUHBDMTl6OFhQX3NZWTdLV2RCbFBsRzRwZFJfWUhka2Vvbk1TSm8tNFE4?oc=5",
       "summary": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) Seeking Alpha",
+      "badge": "new",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Perplexity and Other Software Buyers Demand Security Fixes Within Hours - The Information",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONk9TaEtzMF9ZYWMzRDExM1QyNDNtNTc0b1RYb2VKV29WRm9QYlJlNVEwMTdSX2dQOVlBcTNfQXQtRXBPTnpEN21LZ0lSeWVkYV9vVk5zbEM2WDQxX1RGSDZWMVY1R1M5Xy1Hb2t0eVJaWWhleVMwMzQ4cWFaX1Rmb3g0Q2FyVzhaV2lpMmROdVhvWm9VUEd4Q1BEOWVOcUJXSUg0?oc=5",
+      "summary": "Perplexity and Other Software Buyers Demand Security Fixes Within Hours The Information",
+      "badge": "new",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkRhSVY4a0hhZFlQQzA4UzJ5c19jWFd1ZlBOQ3V5M1JGX1AzeERsQ0xQcXFxU2doWDAwNV9kbTVSWXYxa080Z0IxbHVrcjM0NWxyMVl0V2lReVNkUS1tUDdwaTJmbDBrSGZqaHVFcndIUEp5NlRPaC1oLVB6TnhTYy1mSGhCaDRKcjlOMGg2R0doWmVBRXQ0THhuTERMNjA0bkhDUHNNbVFkOXM?oc=5",
+      "summary": "Perplexity raises at $35B valuation with participation from Nvidia TechCrunch",
       "badge": "new",
       "date": "2026-12-14"
     },
@@ -203,17 +347,17 @@
     },
     {
       "company": "Meta",
-      "title": "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMUk2QWhWbzFuM0JLVXRBak1qckhrSDBsdWxsRm5YR3hPWGRJWWNGUXg0blFoQ3NpZHgtVG1DYVc0SkozSWlfRTc3ZklvMVlHQ19maTJMdDF4eE4xSzBsR1J3ODhNQ3ZWcU44SUlhamJidFg5ZnJxdl9WUmQycmYyaW83aEtxUQ?oc=5",
-      "summary": "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down Mashable",
+      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI - 404 Media",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1NTTHhuTUpQV2ZtNmIwVkhhYy1JNl91S2EzNUhFZGhyY2d0WXk1TkhRaTNzSFVIVXc4d2RDVGZOWVp3MThsSjd5X05Lc0R4THItblVNWV9WSG4zamF5cHczU09YS2duUGI0TUQ3NjVJZEM2M1o1b2w5S2FvZC1melpCX25BemNqX2lRT2lmdHVBLTNCSHMyTVA3cFo0anc?oc=5",
+      "summary": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI 404 Media",
       "badge": "new",
       "date": "2026-12-14"
     },
     {
       "company": "Meta",
-      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI - 404 Media",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1NTTHhuTUpQV2ZtNmIwVkhhYy1JNl91S2EzNUhFZGhyY2d0WXk1TkhRaTNzSFVIVXc4d2RDVGZOWVp3MThsSjd5X05Lc0R4THItblVNWV9WSG4zamF5cHczU09YS2duUGI0TUQ3NjVJZEM2M1o1b2w5S2FvZC1melpCX25BemNqX2lRT2lmdHVBLTNCSHMyTVA3cFo0anc?oc=5",
-      "summary": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI 404 Media",
+      "title": "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down - Mashable",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMUk2QWhWbzFuM0JLVXRBak1qckhrSDBsdWxsRm5YR3hPWGRJWWNGUXg0blFoQ3NpZHgtVG1DYVc0SkozSWlfRTc3ZklvMVlHQ19maTJMdDF4eE4xSzBsR1J3ODhNQ3ZWcU44SUlhamJidFg5ZnJxdl9WUmQycmYyaW83aEtxUQ?oc=5",
+      "summary": "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down Mashable",
       "badge": "new",
       "date": "2026-12-14"
     },
@@ -266,14 +410,6 @@
       "date": "2026-12-13"
     },
     {
-      "company": "Anthropic",
-      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
-      "summary": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned CNBC Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders Reuters U",
-      "badge": "new",
-      "date": "2026-12-13"
-    },
-    {
       "company": "Microsoft",
       "title": "Microsoft Copilot chief defends intense AI work culture as voluntary buyouts offer employees an exit - ETHRWorld",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnl4cnE4LUV6N1piZVJsbnhkalpqR2Y2U3doUjJHYnZlUzZsbXNvSVhydDNhMDN0UVJPSzljSERBQ3RuV1RFM245bG9hX3ZyM2ZIMWROS3JKSDAwa2dESVV0SThGb052ZUtWT0cxZjluMmZEV3lGZmF2c3ZraGlUZExaRTlrbmNJVWs1b09SaS03RnhmbkRHM3Z3b1NYMVRZTEtQalF2QmRUdzdDUnpha2tRZXN6eXZQa3F4VkJrQ2lmVmtvTlFIS25yWVRTX1hoRjZnM25QSFd5X0lqRXRzblYwcm1DZ1JuMEtvdmdGUERZR3V0akF30gH8AUFVX3lxTFBFSjNxQkZ1VER1ZWF6S085R1VsdnhpSXhfSzBMYnNHRUwwUVhONVdMdDZpTHF1c3R1TjhpV0dxaDI5a3pxRWVubUFuZVV3blRzUkxlVnhIeXFxX25vNkdERGNNLTB6MERhYzFXX3VwZEF6WUJpaElUSlYyVG05RVJjeDJIVlc5U3NDdm5Hb0RuTzBqWUdYY3FwSVlzSGhDODJVeXJsRDhValUtVkszcFpWcWdpUW94eU1ZRTFrMHJzSmdEbGxITGowdHNQYklhVHVBd3lYVy1qSTN6VGxHZzdLUFlGbERUVVkyZDUxRFZkUUFleUx3cTVFelktMg?oc=5",
@@ -322,34 +458,10 @@
       "date": "2026-12-13"
     },
     {
-      "company": "Anthropic",
-      "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5",
-      "summary": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\" CBS News",
-      "badge": "new",
-      "date": "2026-12-12"
-    },
-    {
       "company": "Microsoft",
       "title": "Microsoft buyout to 60,000 employees: Speaking onstage at an event in San Francisco, Microsoft’s executiv - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOS1lZOG5jeXZBdmRNM3pGaTFiUHIxU2pLTnpza2g4RW4yRG1tSjhxbnZBN0tGd0NxejVyRGZ5ZlhfTXJpbU16THQxR2M2czBzY0t4RWJweFZFVmh4dGRmU2hXWFQtd3BxbGpNQThOd19xbExWUXpvcmZ4NnpEX2tJYkVpY2dDYXlaNUdEM1A3NGdIM05oMlB1Nlc5bXkxcjBoWDFFMkcyVGUzQ1dHbUJVV0JuOWdDWlBHVVFybFItSUdJRURJMmItWFBTNFdzZDBZY1ZCMWhQZ1F5OGZySXJpcmZkbmw2dzNLTGJFSW9yejA4V3hTeDV6ek16bXFJT05BeV81RkhlRnduR0JiTWM2T2xmd3FNcktOb3JzUnpmOHRSYkMzbjhaa2pFRUdHM3Z6QkIyWHJDbjVZRFlDMVNiU1AwMUtxT0lMQzNZNmlQSndHWFh0ZFFoeVNnMWM1SlFtM3BON1R4aWdtSDk2bklHZHk2SjEyUXpTNjFEOFJfazd0TEhSdFHSAYsDQVVfeXFMTmh6WEpZZGtyVmhpNkkxU01UcV9EeG1Da1hjbHE0VWhRUjRtTUNQdUpEM2w0VWcwelhic19MUEdyUnoydnhvUGluWFJTZ2ppTy1XWEFyMlhBZ1JPNG5SbnY3ekhCTzVGVTZEVFJIdFpPRk1jNEFRTnNBcXQyb1FIUWM1cmduRGl4VmNFRjFrdU1KTFlfeTE2TC1mdUpaVWItajE4NmFNVG56MmdkczlwN003RHZWbVBTdVF6U0ZiWXlUd2tvVzI2MHRiUFVFdlZXRTJTOVA5NnpEaXJoNno2encwTzF0UzhZX3g1OXFhLXNuVi1YMWMwaVQ1bnFCcEtqcERhQTJuNXp4M0xOZGpPNlpjX3JUTEVHTkEta2E2cUo3WC1KQjRPNkpPQ0FaMFJ3bHVfSU81eFZMSFlyZUdmSktjLW9KXzFWdXhtbkVLQ1NwWlNrV0JRbHYxM2NGUHVQRnBsckZzOG9CVUNVRGlaRDAzeVd4U1M3WkVHSTlPd3FOdnBJMW1LcDlnMDQ?oc=5",
       "summary": "Microsoft buyout to 60,000 employees: Speaking onstage at an event in San Francisco, Microsoft’s executiv The Times of India",
-      "badge": "new",
-      "date": "2026-12-12"
-    },
-    {
-      "company": "Perplexity",
-      "title": "GPT-6.3 Astra in Perplexity: WANDR Score and Price - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lMlcydm5oSUNtSHNEVy11Wnk0ZmxGdl9sb1VqMG9GLVo3cnFNNVhTdHBOd3ZLQnRkVWFYV0hBVDQwckttUlBiNWlZcExNU1Q5RmRSYUtQRk9hdEhabVFMdHAxell0OVh2NVRHRk0tcnBJYUlT?oc=5",
-      "summary": "GPT-6.3 Astra in Perplexity: WANDR Score and Price OrcaRouter",
-      "badge": "new",
-      "date": "2026-12-12"
-    },
-    {
-      "company": "Perplexity",
-      "title": "How to Organize Research With Perplexity Spaces - Online Tech Tips",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44QkpfSkc4eFRaU05OcTljd3VRWnN0TkoxblZDVVZTU3hYMmZlWTMydHBFcmc1VkRIZk1xa1hfbUl0V21RbndjdjRyYXBfRUdnMTBuNVhkMXR3akJJc0FJUFJwQ2FmMjJmbjlkOVVLZHpST1JVZUw1NQ?oc=5",
-      "summary": "How to Organize Research With Perplexity Spaces Online Tech Tips",
       "badge": "new",
       "date": "2026-12-12"
     },
@@ -359,22 +471,6 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "badge": "hot",
-      "date": "2026-12-11"
-    },
-    {
-      "company": "OpenAI",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "badge": "new",
-      "date": "2026-12-11"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
-      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report Anthropic",
-      "badge": "new",
       "date": "2026-12-11"
     },
     {
@@ -408,30 +504,6 @@
       "summary": "Meta Unveils AI That Reconstructs Video and Dialogue From Brain Scans Barron's",
       "badge": "hot",
       "date": "2026-12-11"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "badge": "new",
-      "date": "2026-12-10"
     },
     {
       "company": "Google",
@@ -482,30 +554,6 @@
       "date": "2026-12-10"
     },
     {
-      "company": "Microsoft",
-      "title": "NFL Week 14 predictions by Microsoft Copilot AI for every game - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGVqZTFydUhBclJuS2dNSUlRQ0Nsdkt2N1pRWDhHZS1kVV9NZGxxajloMzZkRkdFdWZyWHFLcmE0VDY1T0YwdlY5cklIcmx6ZGdOdDZ4ZEFoV1Q0dHo0bjBGUlVENm5NYVhYX1FlQ25iQllQNDNfaW9rUFVqanBaeVU0T2hMcDV6QTNCODZ1ZW5LQWdrYVFtMVZDQWJRT29LU1J3TV9B?oc=5",
-      "summary": "NFL Week 14 predictions by Microsoft Copilot AI for every game USA Today",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Microsoft",
-      "title": "'I don't need Copilot to be a billion consumer user product': A top Microsoft exec says it's for your taxes, not ordering food, after Microsoft put Copilot everywhere from Notepad to your keyboard - Windows Latest",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQNWNCTWtjbGVaZXEyVS1ucGhGdkJoMThadHBLc21tOUFrNnJfWFNQYUVkYV92NXNxa0pOMWlXaFlRcVpIcmxvRlpqbjlYS2twNDk5UEkzYUU4M05fa01IaXdMaURzVGpQQ3RfZjdNcGpReFlZZlRQNktmSTN1b2JZNVVoNUJ6S0NsUGtRWkN0U20ySkRvWXUtQmNuZEFlUmZTVVJqMkpqc2JLWFNyU3J0WWtPd1FUZmRsbG1TZEtydHV4VWhnVklsTTJrLThaRWhFeFhrSFhrQzdBWTU3MWFyanJZeFVYSGtKM08wTEljX0pUellmT2RfUFZDdndmYXJUMTlFNWpwWnRod285bU96SVVfZkZRSV84WXV6STIwQ0NoSDlveWpINS1yME9KMTFwdmtaTGM1SF9LWTBzUWtaTEpoR0FpNjlXWHNjMU9LOUM?oc=5",
-      "summary": "'I don't need Copilot to be a billion consumer user product': A top Microsoft exec says it's for your taxes, not ordering food, after Microsoft put Copilot everywhere from Notepad to your keyboard Win",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVlGd1RBWjVOQ1lPUURhZURvbUc3cmlkTVNkQUt6bTRKamluQ1Nydk0xa0k5WWVjaF9vVnZVcTg5cmJ2ckVVdG9sRTd6MWs2ay1WdFA5RF91TWZLRU5HcjcxNGlrc3JCNU1Td0xwWWZ1SFFlWEhwamhSM09MRGFBakJkbkZsM29HVE44YkktTmZLMEZMUmdNMDlhUnczZ0ZZblZRc2tjdw?oc=5",
-      "summary": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI Yahoo Finance",
-      "badge": "new",
-      "date": "2026-12-10"
-    },
-    {
       "company": "Google",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -522,60 +570,12 @@
       "date": "2026-12-09"
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft’s 33-year-old Copilot chief says building AI takes people who are ‘1,000% all in’—and the 60,000-person buyout gave everyone else a way out - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGtRbnJxVDNsUjJqTTNPRDRTcnRqTHZBd0l3X050QXo4czZYRUJoVUZkOGhJVzZtM1EwZURGT0x4WWNVTzBLNWVKX0FNQUptTUFxUXF1Ym94TVF1OUlsNzdBV0FMS0dGNmhSNlN1emNjYkxWdEZrQTJoeDFsOG1qMFQ1bGllcjYtV0VNdGJXaHRJQ1Y0ZFE?oc=5",
-      "summary": "Microsoft’s 33-year-old Copilot chief says building AI takes people who are ‘1,000% all in’—and the 60,000-person buyout gave everyone else a way out Fortune",
-      "badge": "new",
-      "date": "2026-12-09"
-    },
-    {
-      "company": "Google",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Google",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "badge": "new",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple unveils all-new (RED) collection of products",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
-      "summary": "To mark World Aids Day and 20 years of partnership with (RED) in the fight to end AIDS, Apple unveiled an all-new (RED) collection.",
-      "badge": "hot",
-      "date": "2026-12-08"
-    },
-    {
-      "company": "Google",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "summary": "Abstract intersecting boxes",
-      "badge": "new",
-      "date": "2026-12-07"
-    },
-    {
       "company": "Amazon",
       "title": "Ring’s AI bushfire alert tool hits Australia after inventor’s California wildfire near-miss - The Australian",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbnhDZnN3TDMtZ24tSU1fVHZaOERsSFJKQmtfM0xZdDM5aENLTzQ0dWYyX2dMa1lRd1BaS1BFLWtFUUhyek9pN3FuamZZalZjckNwUm0xcE1aWUpqa0NPakZiRVNfejBPcmFUdE9SSXBFaTh3RmlzZVZib21QNUVNZXY2eWxJM182bE5sc3pld3g0NC1zZDEtbEgxOVg5WkN6M1dTSGwtVWRER0VkSG5QekNfN2ZJYkRFSTc1LUV2c0FKMVVSR2pUREc1VXU0QWdrRmhJbXJDVmsySGpnTGpnNnZ2enZZTFJsYkh1VEp1dng1dw?oc=5",
       "summary": "Ring’s AI bushfire alert tool hits Australia after inventor’s California wildfire near-miss The Australian",
       "badge": "new",
       "date": "2026-12-07"
-    },
-    {
-      "company": "Google",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "badge": "hot",
-      "date": "2026-12-03"
     },
     {
       "company": "Amazon",
