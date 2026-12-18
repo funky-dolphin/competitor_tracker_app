@@ -1,12 +1,36 @@
 {
-  "updated": "2026-12-18T17:16:28Z",
+  "updated": "2026-12-18T21:30:18Z",
   "signals": [
+    {
+      "company": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
     {
       "company": "OpenAI",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "badge": "hot",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "badge": "new",
       "date": "2026-12-18"
     },
     {
@@ -19,17 +43,33 @@
     },
     {
       "company": "Anthropic",
-      "title": "Anthropic's 7 co-founders hold roles from CEO to chief architect - qz.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0taDc4QU1RU3FkTXJ2cGhkeEd5OXRqQlV3bHhkLVEtc3Q3WXFkWXhFeTNKSEFWbXFyUHVKZzRMYTZHM256VGdtQUdXUnN0dGt4QVBlRDlDSmJvdWpLUGFBZkRJVG5Kcy1PZUVB?oc=5",
-      "summary": "Anthropic's 7 co-founders hold roles from CEO to chief architect qz.com",
+      "title": "With a $33 billion net worth, Anthropic president Daniela Amodei is America's richest self-made woman - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcHYtMDVoak1ySjVnc3RPMG1yMEtEd1hYTVBxcW0zb2RfZ0JoamdDN216UWpKRmN5eTUtSEUtdy02eF9GcXlqRUtESUpmaVRzc1NnRnpQVHU0bTRqMk5kNlcxZW9nbnZKc1pxVXA0R2xWNmdrNUgta19CMXMtaEloQmZTSVN5X0lSb01CVFJBR1JhbVlTT0QzR3k4WDZkVzBRUk5NTldvUHlWWVltOWttWnE2YUFVWUJHeVd3MlJtR05jM0VXSkMzdy1FX0F2QUIza2c?oc=5",
+      "summary": "With a $33 billion net worth, Anthropic president Daniela Amodei is America's richest self-made woman Fortune",
       "badge": "new",
       "date": "2026-12-18"
     },
     {
       "company": "Anthropic",
-      "title": "With a $33 billion net worth, Anthropic president Daniela Amodei is America's richest self-made woman - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcHYtMDVoak1ySjVnc3RPMG1yMEtEd1hYTVBxcW0zb2RfZ0JoamdDN216UWpKRmN5eTUtSEUtdy02eF9GcXlqRUtESUpmaVRzc1NnRnpQVHU0bTRqMk5kNlcxZW9nbnZKc1pxVXA0R2xWNmdrNUgta19CMXMtaEloQmZTSVN5X0lSb01CVFJBR1JhbVlTT0QzR3k4WDZkVzBRUk5NTldvUHlWWVltOWttWnE2YUFVWUJHeVd3MlJtR05jM0VXSkMzdy1FX0F2QUIza2c?oc=5",
-      "summary": "With a $33 billion net worth, Anthropic president Daniela Amodei is America's richest self-made woman Fortune",
+      "title": "FT People of the Year: Dario and Daniela Amodei - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDB5d3VjV0FKbkN1WlVvUEdzRGF4bWhEa3JMWmVpVW9jN0ZrTVJPSDhsM1ZMenRSR1ZmTDRSeHc4WThHbnJwOFZBZnRWeE03bGNOTFk5LW81c3hvUzBnSFVOakxlSmFCM0hpc29lUkZZQnkxYWJDMTRVa3ZPZVJIUnNvTEY?oc=5",
+      "summary": "FT People of the Year: Dario and Daniela Amodei Financial Times",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration. - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
+      "summary": "Anthropic wants to pace AI development. Wall Street is betting on acceleration. TechCrunch",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic's 7 co-founders hold roles from CEO to chief architect - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0taDc4QU1RU3FkTXJ2cGhkeEd5OXRqQlV3bHhkLVEtc3Q3WXFkWXhFeTNKSEFWbXFyUHVKZzRMYTZHM256VGdtQUdXUnN0dGt4QVBlRDlDSmJvdWpLUGFBZkRJVG5Kcy1PZUVB?oc=5",
+      "summary": "Anthropic's 7 co-founders hold roles from CEO to chief architect qz.com",
       "badge": "new",
       "date": "2026-12-18"
     },
@@ -55,6 +95,14 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUTR5Q3hhTDNVTHJVM01xMVVtQXpvWlQ1Q2hmaDNHX2x6WkNoOXJTcmM3UE8tbzI4R0pHRGp2S3ZsVUxDYnMwMEtta3BoUnRjMmw1SjdQYTN3Z1BzTFRYM3FCaXREeGpIWGkzQjRsckFsd2htSkZKdDRiM3NHelg0VXhlSF9CZUR4NWM3b2NMbFo4Q1JlNTA4X05oVlRjQUQ1TUJGeTR6T19tanM?oc=5",
       "summary": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay Bloomberg",
       "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Google",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "badge": "hot",
       "date": "2026-12-18"
     },
     {
@@ -115,6 +163,14 @@
     },
     {
       "company": "Perplexity",
+      "title": "Testing gaps in new AI security models - VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVl4bjZiTXBBMUVJbFo3TmtrclMwQ1ZpeWtkVElyRURQSjY1R0lBbVFuWXVUN3EyMUhvNDVyVnBSalJXWXB1Ny1IekhoQjIzMnM4SHBLSGp5d25PeHFsSmItQ000ZzdUTjBJSHlOcmUtM0JRNURTUDlkcF9ITU0zZkZWRElnRnpHV1lQSHN3YVVtckRkaS1xQ3BZalFPQnFsYU5FQ2E5aTJicHowTk5lWnFyS3lkODhXbHE1VHBNSE45SkpLTzJnRmlIeGtMOXJOd0d3bzBMYmJJMnJHMk0zZGpmWHNxSlQtMFdTSEZHdmV6eFRfcElQWQ?oc=5",
+      "summary": "Testing gaps in new AI security models VentureBeat",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Perplexity",
       "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor - SiliconANGLE",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTlRmZFJyNVFDUnRTbHBHZVpuTUlSVkFRM19QV2ZwYURoNnhPb0o2b1dveEdfTHpFNXhkMXplWk41Q1VSUlRKb0FIMDlnWllxNEh4THdNVmg1SmJiWlBmZ2tkY0RxMERHeFFZaW1hamloUTFndE94SEdzcTdnaEo3c1BMYllUWVNza05OVnJuaHp1aGEtU3ViN3F0NGl4SEVuRmNPTW5VQ0hlOUpSOGNhRQ?oc=5",
       "summary": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor SiliconANGLE",
@@ -149,7 +205,7 @@
       "company": "Anthropic",
       "title": "Introducing Claude Conjectures - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
-      "summary": "Introducing Claude Conjectures Anthropic Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. The New York Times Anthropic offers $100m in grants to test AI-generated biology BBC",
+      "summary": "Introducing Claude Conjectures Anthropic Anthropic offers $100m in grants to test AI-generated biology BBC Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. The New York Times",
       "badge": "hot",
       "date": "2026-12-17"
     },
@@ -158,22 +214,6 @@
       "title": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10-fold harder - Fortune",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
       "summary": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10-fold harder Fortune",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Anthropic",
-      "title": "2027 AI Forecast: Incoming Challenges Predicted By Anthropic Co-Founder - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSC1vREU1X0tIdzhIUjhWZ1JlVHNOUWNVSk1iVlpoU2tvR3ZqMVQ3dEpXbFl2dkdjR095TXN4VVdoUmNwNFB5SF9aSEhhMTV0Vjgwa0RVdU9WTklYdFZCWEZHT2lUb0p1U25SRXRDdlV2SUo0MWs3ZHllWVdIMDhOTVJ0NmlzaExKcDVpendPSFJ6bHgyNWdCVg?oc=5",
-      "summary": "2027 AI Forecast: Incoming Challenges Predicted By Anthropic Co-Founder Newsweek",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic cofounder Jack Clark tells people to ‘get some sleep over Christmas’ and warns 2027 will feel ‘10 times’ harder because AI is set to “revolutionize” science and robotics next year - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUFRlVndYdUNDRHp6SlB1OVc4SjdXX3VpVlgzaUxCSjNSRi1lTmNjZ2RJdkpIZlBMOXUzNnVMai1RWi15eVhVYzIyOC1QZUVlVGJiaWFYMzZfNFVjNldtRU9vaWlzZk5TVW1mTTF4WmZ1UFpINWJYSkVRQ3hWdmpReHJDdERibEVxWkYxU3FOdy1KX2Z1cHZ0Rg?oc=5",
-      "summary": "Anthropic cofounder Jack Clark tells people to ‘get some sleep over Christmas’ and warns 2027 will feel ‘10 times’ harder because AI is set to “revolutionize” science and robotics next year Yahoo Tech",
       "badge": "new",
       "date": "2026-12-17"
     },
@@ -299,6 +339,14 @@
     },
     {
       "company": "Meta",
+      "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5",
+      "summary": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device The New York Times",
+      "badge": "new",
+      "date": "2026-12-17"
+    },
+    {
+      "company": "Meta",
       "title": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion - Fortune",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFliXzdrZ0ltMXdRQ2Y2bnk1Sl9VNnFwemRqbDdyVEphRlhJMDY1SEJWekFWOF93czdZaE82SEdPSzFKT1IwZFJqNVBrSmdaZzdIQ2tpQ2RfSnlaSFFwUlptT3pBeWFFRmJRYlp3R1FCbWNBUE13OHVTV0RNVkhUTmZQR2duZWM?oc=5",
       "summary": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion Fortune",
@@ -379,14 +427,6 @@
     },
     {
       "company": "Meta",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZPQ3hSdXlWYk9acGpsdlFlZGM5VnJURWVHcFk1cjhpQ2c0N3JDdTlDQUFzRW82MEstY2JqYnR1SUFnYVFlWFp4WjhMMDJlQW91MG9WZDMzVlR5WWNBTmlqOEtNNVNhbDY5NS1xMkdoUDNLTEdPTnpaNDdfWjZZOXpyOU1Qc2lLVnVwc1I0TFNLdw?oc=5",
-      "summary": "You can talk to Muse on Meta’s AI smart glasses now The Verge",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "Meta",
       "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
       "summary": "Meta bringing AI token budgets in January to rein in costs, the Information reports Reuters",
@@ -395,9 +435,9 @@
     },
     {
       "company": "Meta",
-      "title": "ChatGPT, Claude And Meta AI Caught In Russian Recruitment Scandal As Fake Job Offers Allegedly Lured Men - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa284eTN5a0tSNUJvTFJmMExEMDZGajV3OHM4RkpzM0VhaS1oQ25ZU2xZUnM3ZWFIZkxEVGkxX2NfOWRqUFdkTnFCTmdwMUlQV1ZWd2lsRXE0dFAwOU5fWHdPSDVYXzlidVBJblcyRVZLYm5qblM3aFZSUlRQLXZuQjhRTkp1LVFzUWpOQnFGb2Jhdw?oc=5",
-      "summary": "ChatGPT, Claude And Meta AI Caught In Russian Recruitment Scandal As Fake Job Offers Allegedly Lured Men Benzinga",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZPQ3hSdXlWYk9acGpsdlFlZGM5VnJURWVHcFk1cjhpQ2c0N3JDdTlDQUFzRW82MEstY2JqYnR1SUFnYVFlWFp4WjhMMDJlQW91MG9WZDMzVlR5WWNBTmlqOEtNNVNhbDY5NS1xMkdoUDNLTEdPTnpaNDdfWjZZOXpyOU1Qc2lLVnVwc1I0TFNLdw?oc=5",
+      "summary": "You can talk to Muse on Meta’s AI smart glasses now The Verge",
       "badge": "new",
       "date": "2026-12-16"
     },
@@ -406,6 +446,14 @@
       "title": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can - Engadget",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEctYmtmUW1qLXV4WXEtYWpsM0hBaHh6Nm1FWUxUQlRMQm9tOFRFQ2VfODBzQk1ya2E5VnVxQ1JOR2RZWUdlcEdVMjJ5Q0Q4NmVyU3NFY0tERGVRQVFUeGtfTENFbjRyTUV4X2drbEdWUTNZcV9PSkhrVG94TTN6X1R2ekxkbURGUkJPWQ?oc=5",
       "summary": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can Engadget",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "ChatGPT, Claude And Meta AI Caught In Russian Recruitment Scandal As Fake Job Offers Allegedly Lured Men - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa284eTN5a0tSNUJvTFJmMExEMDZGajV3OHM4RkpzM0VhaS1oQ25ZU2xZUnM3ZWFIZkxEVGkxX2NfOWRqUFdkTnFCTmdwMUlQV1ZWd2lsRXE0dFAwOU5fWHdPSDVYXzlidVBJblcyRVZLYm5qblM3aFZSUlRQLXZuQjhRTkp1LVFzUWpOQnFGb2Jhdw?oc=5",
+      "summary": "ChatGPT, Claude And Meta AI Caught In Russian Recruitment Scandal As Fake Job Offers Allegedly Lured Men Benzinga",
       "badge": "new",
       "date": "2026-12-16"
     },
@@ -426,14 +474,6 @@
       "date": "2026-12-16"
     },
     {
-      "company": "Meta",
-      "title": "Tell Your Story With New Muse Image and Video Features - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyazM5UzFyLVZfbzJQTUZQaU5JUXRhTWhydW9fLVFGVFdMV2I3b21XME12UXA1Y01MWjJfWElucTJCTzljd09jaDF4ZWhuc1h5RWRBN3BZeGYyTzBmNzJpQkUwNzZRVkxxX01YMHpVSW1wVzB6QzFJXzE3RUZqMjRuUlpLUXRjZnpDUm9uYWJ4UdIBlwFBVV95cUxOakExWktXRUd1Wk5ORHhYMVUzSmgwNDRTUTVOeENleDZYdVlNMHNQbURnT0FRazE0TjNHcE5hMUZQTnh3NGFacnFid0FfMkhHazNJSGNIck1DZXd3ZVFaUkhaZlFEZU5IcV9SSnBydzUtUnpOU1JBb3RvcnR5RXktMW9hR1VFVVI0eE01RjFLbDkwUGVrRHZn?oc=5",
-      "summary": "Tell Your Story With New Muse Image and Video Features Facebook",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
       "company": "OpenAI",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
@@ -446,22 +486,6 @@
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "badge": "new",
-      "date": "2026-12-15"
-    },
-    {
-      "company": "OpenAI",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "badge": "new",
-      "date": "2026-12-15"
-    },
-    {
-      "company": "OpenAI",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "badge": "new",
       "date": "2026-12-15"
     },
@@ -499,9 +523,9 @@
     },
     {
       "company": "Microsoft",
-      "title": "Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5",
-      "summary": "Microsoft’s AI Copilot Passes 80 Million Active Weekly Users Bloomberg.com",
+      "title": "Microsoft Copilot Surpasses 80 Million Weekly Users - The Information",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU1VMZUxRZ0VkZFdnU1h5NjZ1Y3lKVzNHR1l2ck45OHMwcmxMM1QzdmgwZWR0NTJXanRwTHNRSXNVa1RKamk2MUt0em1ERFFfNWM1NmZZVXY1Q3ZVd3o0WUtWbkZndWRmMEN4UDdsaklqWjQwVWpfazFtUk9XT0czTU1vRkVXOUxhRW1oNmQ1SER0UHhXVmw4?oc=5",
+      "summary": "Microsoft Copilot Surpasses 80 Million Weekly Users The Information",
       "badge": "new",
       "date": "2026-12-15"
     },
@@ -520,22 +544,6 @@
       "summary": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation SiliconANGLE",
       "badge": "watch",
       "date": "2026-12-15"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Perplexity AI Predicts a Wild BNB vs Solana Showdown: Which Coin Wins by 2027? - Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc0oyR3lsYUlPZ1k2bXBpTmtKVVBQMjFpa1lwZzd1U0ZnYnVKLTRBakpVWDRrM0N4VlJScFY1dVQxWWp5cEtqTXRDWERERW1fc3ZrLVg4TWw3dm1xMXE0UzdwVU1yRTJWc09wX1JHRWw0MldUX1dmQ2pTNVF3bWVMeUNWYjQ1dw?oc=5",
-      "summary": "Perplexity AI Predicts a Wild BNB vs Solana Showdown: Which Coin Wins by 2027? Cryptonews",
-      "badge": "new",
-      "date": "2026-12-15"
-    },
-    {
-      "company": "OpenAI",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "badge": "new",
-      "date": "2026-12-14"
     },
     {
       "company": "Apple",
@@ -559,14 +567,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "badge": "hot",
-      "date": "2026-12-10"
-    },
-    {
-      "company": "Google",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "badge": "new",
       "date": "2026-12-10"
     },
     {
