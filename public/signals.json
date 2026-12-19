@@ -1,11 +1,35 @@
 {
-  "updated": "2026-12-19T16:25:41Z",
+  "updated": "2026-12-19T20:48:32Z",
   "signals": [
     {
       "company": "Anthropic",
       "title": "Expanding our safeguards on AI research - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "summary": "Expanding our safeguards on AI research Anthropic",
+      "summary": "Expanding our safeguards on AI research Anthropic Anthropic expands Claude safeguards on AI research Reuters Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? TechCrun",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+      "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety NPR",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic’s AI agents asked for permission 61,435 times in one day - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTAzQ0V6bU12ZkRuZUF2VGxpWmRaWjJ2cGkybFprOEM5djRjak04S0I3bnZOMUp2TWdDa084SWpZTTlEQk4zWWdDUUxOcEpHMlhITDNvRDR0RTRTZjVLZHZYUnJ4UFVyay1FLUNYQzlyV0dZd1pnaXMwLTgtclNUWHE4N2Jndw?oc=5",
+      "summary": "Anthropic’s AI agents asked for permission 61,435 times in one day The Jerusalem Post",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch - The New Stack",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VeG15ZnJqZHVJb2tQeF9SRndJUEFFR3BWVXZva2JGRXF0WUlicXN4QXJ4OHF4eVNpdld5RkRCM0tpTWptY3daYWJsaUEzMEloWWRLSVk0TjlRcE85a1hLbEtlU2ExX28yRVE?oc=5",
+      "summary": "Anthropic built a programming language to verify AI-generated code — but there’s a catch The New Stack",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -22,14 +46,6 @@
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk - Interconnects AI",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
       "summary": "Anthropic’s guardrails against open science will rapidly increase AI risk Interconnects AI",
-      "badge": "new",
-      "date": "2026-12-19"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
-      "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety NPR",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -86,6 +102,14 @@
       "title": "Apple begins Mac mini final assembly in Houston",
       "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
       "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Perplexity for Mac can now import your Codex and Claude Code setup - 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVlfMlZLRTFGbmZfd2NYS1JTZzlNZzBIM2gwVDJXcFZCWll1Z092WW9xN2RFUDM1ckE5MjJkalR3NHQxelRIaDlYUmJlbGxzaE1EYzlhSGE5c3pVaFNPLWtZeWVreXFfTUFYWW9KQjgyN25BMzhTUE9wVUp3bDFHQQ?oc=5",
+      "summary": "Perplexity for Mac can now import your Codex and Claude Code setup 9to5Mac",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -157,7 +181,7 @@
       "company": "Anthropic",
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time - CNBC",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
-      "summary": "Anthropic soars 12% to close above $2 trillion market cap for the first time CNBC Anthropic market cap tops $2 trillion as stock soars to record high Yahoo Finance Here's How Much Anthropic Stock Will",
+      "summary": "Anthropic soars 12% to close above $2 trillion market cap for the first time CNBC Anthropic market cap tops $2 trillion as stock soars to record high Yahoo Finance Here's What a $6,500 Investment in A",
       "badge": "new",
       "date": "2026-12-18"
     },
@@ -166,22 +190,6 @@
       "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They're Creating Hopeless Corporate Gridlock - Futurism",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVpybzRCQVRrOTRnQzExcEdWTUVrLS0tNHhrczhpTUJEeThQNEtMdVFXQUx6eVd3YWQxSVlJa01uSlhhSUJKV2N3UkppdmtLaDltX3RibzVoeHNIUVJGekY3UkZyR1FBZV9zYlpkNXpzUDdSaG9UWVN0NWtXVTJ1eEpZcDRJbUh0VVdrRTB3dDlZUXVS?oc=5",
       "summary": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They're Creating Hopeless Corporate Gridlock Futurism",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Harvard, Stanford Professors Seek $2.5 Billion Valuation For New AI Lab - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUEtpSmNrc0ZfRFFlajVIVlBxZWFHSHhkZDNVNGVDVnNPUHh3cERSdTVfZUhDWDJscFdCVEhUNHRJSW00SklGenBwcTV1eUZ1cGN6a1dRaDFLTS1halJla1dUQ1F2bm1feVZQSXl1UnpfZHZESmtjMkVpeHZLZWR0TTBFdGlBWDZ6eDEwSm1LbDVGTFh1dlZkUDJjb1B0Q0ZkWlM1WG1ZLUFMdGc4YjFUcUhIS0t2YzFPOHlNUg?oc=5",
-      "summary": "Harvard, Stanford Professors Seek $2.5 Billion Valuation For New AI Lab Forbes",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZndZMGpITFBwN21PMFgxd0h2NEtjVWZRLXY5Y2RNZmpLNGIydU5FT3F4aFRXcWVBeW9JZHF6U1ZZQ3pXRFcySG5OV2xSeEstcEhpemE3X2NfN2JMRDQ5ZDRnYWloTXhveHRfYkdoMlZaMU1JQnBjTUhZUG43aElQUDBDS0FMNzZFaElUektHUTZldw?oc=5",
-      "summary": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America CBS News",
       "badge": "new",
       "date": "2026-12-18"
     },
@@ -378,14 +386,6 @@
       "date": "2026-12-17"
     },
     {
-      "company": "Perplexity",
-      "title": "Perplexity wants its coding agents working after your laptop clocks out - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1lWnZSV2szZmhqUXZWakR2YjdIbGpEMkk2OXBxQVhpM0otMUdCZWdmZkRGbUlacGpQSlBORXZQaU44QQ?oc=5",
-      "summary": "Perplexity wants its coding agents working after your laptop clocks out Digg",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
       "company": "Meta",
       "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5",
@@ -443,17 +443,17 @@
     },
     {
       "company": "Microsoft",
-      "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5",
-      "summary": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up TipRanks",
+      "title": "ChatGPT just showed Microsoft what Copilot should have been - PCWorld",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZE5oeUZ6cTRuRDRYUEJmR25mQ0tfREQ0emV1ZXBwcVNPSkgyMHVHbF9YVkc1WGVia2MzY21vNlVEM1pTOW9kYlFJbUgtdm50Z3o1YnZnclN2M01GemtJR3NQY0pubkR4TGlGZkM1bmNqMy1WNEtQUTZWME0xTzZ0R3FRVS1FRGpRQlFlVGV5VlNNRldPelJocDJDT0gyMHJCWFZhcW9Scw?oc=5",
+      "summary": "ChatGPT just showed Microsoft what Copilot should have been PCWorld",
       "badge": "new",
       "date": "2026-12-16"
     },
     {
       "company": "Microsoft",
-      "title": "ChatGPT just showed Microsoft what Copilot should have been - PCWorld",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZE5oeUZ6cTRuRDRYUEJmR25mQ0tfREQ0emV1ZXBwcVNPSkgyMHVHbF9YVkc1WGVia2MzY21vNlVEM1pTOW9kYlFJbUgtdm50Z3o1YnZnclN2M01GemtJR3NQY0pubkR4TGlGZkM1bmNqMy1WNEtQUTZWME0xTzZ0R3FRVS1FRGpRQlFlVGV5VlNNRldPelJocDJDT0gyMHJCWFZhcW9Scw?oc=5",
-      "summary": "ChatGPT just showed Microsoft what Copilot should have been PCWorld",
+      "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5",
+      "summary": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up TipRanks",
       "badge": "new",
       "date": "2026-12-16"
     },
@@ -475,6 +475,22 @@
     },
     {
       "company": "Meta",
+      "title": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can - Engadget",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEctYmtmUW1qLXV4WXEtYWpsM0hBaHh6Nm1FWUxUQlRMQm9tOFRFQ2VfODBzQk1ya2E5VnVxQ1JOR2RZWUdlcEdVMjJ5Q0Q4NmVyU3NFY0tERGVRQVFUeGtfTENFbjRyTUV4X2drbEdWUTNZcV9PSkhrVG94TTN6X1R2ekxkbURGUkJPWQ?oc=5",
+      "summary": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can Engadget",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade - 9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHJiLWJuZ0VvMjg2WG92ZDg2T2lONE5LX0dsYlNwSzZMSG1ORkhfWTlSOFZYR2I1cXJTaHhHR1o2SlUzWV82MDc0SzhpdVF0MERvakJMZlludjVFRWZwdmJmaG5lQkM4NUtEWVh0VDZYeWkxNFg2dzhKNkk2NWc0RTlKcFJBU3lrd1F1MTFUeHMtaU5nYTF1UWRDbUFnb19ETDl1eFdFTHY4U3RnLWNFMEpwOTFQd1czdXc?oc=5",
+      "summary": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade 9to5Google",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Meta",
       "title": "Muse arrives on Meta AI glasses in the US - TechCrunch",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHZtVXVwS2NtaFpoWGJya2Q2T2hQYzdZbWlRT2FTaFVNSjBhamFnODcyZVNBRnNNUDJhek55b00xMnVzTktiUGxRa0VKbzdRNmZZQndqXzljYkpjWG9KdVc2RXdlLW14dUxLYWxia1VlMmRhZ0w2VmFQWTFrb3lrdUR3?oc=5",
       "summary": "Muse arrives on Meta AI glasses in the US TechCrunch",
@@ -486,22 +502,6 @@
       "title": "You can talk to Muse on Meta’s AI smart glasses now - The Verge",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZPQ3hSdXlWYk9acGpsdlFlZGM5VnJURWVHcFk1cjhpQ2c0N3JDdTlDQUFzRW82MEstY2JqYnR1SUFnYVFlWFp4WjhMMDJlQW91MG9WZDMzVlR5WWNBTmlqOEtNNVNhbDY5NS1xMkdoUDNLTEdPTnpaNDdfWjZZOXpyOU1Qc2lLVnVwc1I0TFNLdw?oc=5",
       "summary": "You can talk to Muse on Meta’s AI smart glasses now The Verge",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
-      "summary": "Meta bringing AI token budgets in January to rein in costs, the Information reports Reuters",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "Meta",
-      "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade - 9to5Google",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHJiLWJuZ0VvMjg2WG92ZDg2T2lONE5LX0dsYlNwSzZMSG1ORkhfWTlSOFZYR2I1cXJTaHhHR1o2SlUzWV82MDc0SzhpdVF0MERvakJMZlludjVFRWZwdmJmaG5lQkM4NUtEWVh0VDZYeWkxNFg2dzhKNkk2NWc0RTlKcFJBU3lrd1F1MTFUeHMtaU5nYTF1UWRDbUFnb19ETDl1eFdFTHY4U3RnLWNFMEpwOTFQd1czdXc?oc=5",
-      "summary": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade 9to5Google",
       "badge": "new",
       "date": "2026-12-16"
     },
