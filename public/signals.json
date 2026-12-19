@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-18T21:30:18Z",
+  "updated": "2026-12-19T03:36:36Z",
   "signals": [
+    {
+      "company": "Anthropic",
+      "title": "Expanding our safeguards on AI research - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "summary": "Expanding our safeguards on AI research Anthropic",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Apple",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Apple",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "badge": "watch",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Home Collection available starting today",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music introduces Selfie Sing",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+      "badge": "hot",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
     {
       "company": "OpenAI",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -27,9 +75,49 @@
     },
     {
       "company": "OpenAI",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "OpenAI",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
+      "summary": "Anthropic soars 12% to close above $2 trillion market cap for the first time CNBC Anthropic’s Furious Stock Rally Is Outrunning Wall Street’s Bulls Barron's Anthropic market cap tops $2 trillion as st",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They're Creating Hopeless Corporate Gridlock - Futurism",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVpybzRCQVRrOTRnQzExcEdWTUVrLS0tNHhrczhpTUJEeThQNEtMdVFXQUx6eVd3YWQxSVlJa01uSlhhSUJKV2N3UkppdmtLaDltX3RibzVoeHNIUVJGekY3UkZyR1FBZV9zYlpkNXpzUDdSaG9UWVN0NWtXVTJ1eEpZcDRJbUh0VVdrRTB3dDlZUXVS?oc=5",
+      "summary": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They're Creating Hopeless Corporate Gridlock Futurism",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Harvard, Stanford Professors Seek $2.5 Billion Valuation For New AI Lab - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUEtpSmNrc0ZfRFFlajVIVlBxZWFHSHhkZDNVNGVDVnNPUHh3cERSdTVfZUhDWDJscFdCVEhUNHRJSW00SklGenBwcTV1eUZ1cGN6a1dRaDFLTS1halJla1dUQ1F2bm1feVZQSXl1UnpfZHZESmtjMkVpeHZLZWR0TTBFdGlBWDZ6eDEwSm1LbDVGTFh1dlZkUDJjb1B0Q0ZkWlM1WG1ZLUFMdGc4YjFUcUhIS0t2YzFPOHlNUg?oc=5",
+      "summary": "Harvard, Stanford Professors Seek $2.5 Billion Valuation For New AI Lab Forbes",
       "badge": "new",
       "date": "2026-12-18"
     },
@@ -82,22 +170,6 @@
       "date": "2026-12-18"
     },
     {
-      "company": "Anthropic",
-      "title": "Anthropic offers $100m in grants to test AI-generated biology - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
-      "summary": "Anthropic offers $100m in grants to test AI-generated biology BBC Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. The New York Times Anthropic reveals trove of biological target",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUTR5Q3hhTDNVTHJVM01xMVVtQXpvWlQ1Q2hmaDNHX2x6WkNoOXJTcmM3UE8tbzI4R0pHRGp2S3ZsVUxDYnMwMEtta3BoUnRjMmw1SjdQYTN3Z1BzTFRYM3FCaXREeGpIWGkzQjRsckFsd2htSkZKdDRiM3NHelg0VXhlSF9CZUR4NWM3b2NMbFo4Q1JlNTA4X05oVlRjQUQ1TUJGeTR6T19tanM?oc=5",
-      "summary": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay Bloomberg",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
       "company": "Google",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -115,50 +187,18 @@
     },
     {
       "company": "Microsoft",
+      "title": "Microsoft Copilot Paid Seat Growth Hits Record Low - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2IzMWMwRGhDM3FNX2dUd255UHAtQlh3U3pfWmhfLWJucEFEMHVaNnZLbjYxUUU3UU12VVd4RlBXVnp5dDhRY3ZxeG1DNXZhal8weFQ4TTYtY0JhNFVoNllhWHJuYmo5WU84ZW5UMU1TNEVFb252WTZDbGhKZGxiOUVaZlBSUHljOE5BR29sQVRLT3pEY2hBYXZOQ083ZUtiR1JQWmNsWmZRc2hT?oc=5",
+      "summary": "Microsoft Copilot Paid Seat Growth Hits Record Low PYMNTS.com",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Microsoft",
       "title": "Imagine IT Launches Free 60-Minute Workshop to Get Businesses Ready for Microsoft 365 Copilot - The Detroit News",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdXZkU19VcU0wbTNsTHpTNDE1WVY0SE1OX2haV29LVkpyWXlaOEotdGxwNVdzcDNaTTJpMzh1LTczeV9Zdk9idnc4NGZNVXVFRVdOUGlqbEl1OUMwYmYzQTJhSy1MRDNXT1poOUQxQ2pSZEhTNFVpR0h1Q3ktYlhjcDZrSVBsQ3NPSHpxNEFqcWlFQkFmZVVBai1OTWZMUEFKZElFNWtWRjFtLU9kaWZwWGE1bUVjaHRweXNVaG40R2tSZHdGUmdQbE1YeU9aRDk0TXRkYWM4R0lZcmFING1HbVZ2RQ?oc=5",
       "summary": "Imagine IT Launches Free 60-Minute Workshop to Get Businesses Ready for Microsoft 365 Copilot The Detroit News",
       "badge": "hot",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Apple",
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Apple",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-      "badge": "watch",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Home Collection available starting today",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music introduces Selfie Sing",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
-      "badge": "hot",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple begins Mac mini final assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
-      "badge": "new",
       "date": "2026-12-18"
     },
     {
@@ -186,6 +226,14 @@
       "date": "2026-12-18"
     },
     {
+      "company": "Meta",
+      "title": "Meta's AI ambitions circle back to advertising - Axios",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5",
+      "summary": "Meta's AI ambitions circle back to advertising Axios",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
       "company": "OpenAI",
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
@@ -198,22 +246,6 @@
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Introducing Claude Conjectures - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
-      "summary": "Introducing Claude Conjectures Anthropic Anthropic offers $100m in grants to test AI-generated biology BBC Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. The New York Times",
-      "badge": "hot",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10-fold harder - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
-      "summary": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10-fold harder Fortune",
       "badge": "new",
       "date": "2026-12-17"
     },
@@ -283,17 +315,17 @@
     },
     {
       "company": "Perplexity",
-      "title": "Perplexity for Engineering brings AI coding to the Mac app - 9to5Mac",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb2NVNkMtNUVVV1ZRWnplUU1kZUFNZ1NPWXlWSkZEUnNCZWVJSHdERFo5S3JwWmk3eE1FWHo2Yk02UmU3eVhNTFBXemFMUEwwa1d4SWhzQURYYkUxZW9BalVjSkVfaDg1SFgzYzZjb2NLY05QLTlBZmxLOVdFSFhySG0tZlE?oc=5",
-      "summary": "Perplexity for Engineering brings AI coding to the Mac app 9to5Mac",
+      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model - MarkTechPost",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHNnNjRfVU1zQ2NodmdXMlA3anM1VW1sOTJvaksxWDlvVk5mVTJXZTZDcDNFUlpHUTZvNG1vYXpqanR5TE9XYnJlb0I0bVZWb2tYRU5laDdOUEJOWXpmcWdPZFk2S0JDWWkyYnl4YU96ZUNtR3pzQ3FIdmhZMGdYNXNDNkhOSkJCam5Lem9jM0RtcHg4QXhDSkdFb1RoNGcxZmwxZElQWXljNElX0gGsAUFVX3lxTE9wc2c2NF9VTXNDY2h2Z1cyUDdqczVVbWw5Mm9qSzFYOW9WTmZVMldlNkNwM0VSWkdRNm80bW9hempqdHlMT1dicmVvQjRtVlZva1hFTmVoN05QQk5ZemZxZ09kWTZLQkNZaTJieXhhT3plQ21HenNDcUh2aFkwZ1g1c0M2SE5KQkJqbkt6b2MzRG1weDhBeENKR0VvVGg0ZzFmbDFkSVBZeWM0SVc?oc=5",
+      "summary": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model MarkTechPost",
       "badge": "new",
       "date": "2026-12-17"
     },
     {
       "company": "Perplexity",
-      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model - MarkTechPost",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHNnNjRfVU1zQ2NodmdXMlA3anM1VW1sOTJvaksxWDlvVk5mVTJXZTZDcDNFUlpHUTZvNG1vYXpqanR5TE9XYnJlb0I0bVZWb2tYRU5laDdOUEJOWXpmcWdPZFk2S0JDWWkyYnl4YU96ZUNtR3pzQ3FIdmhZMGdYNXNDNkhOSkJCam5Lem9jM0RtcHg4QXhDSkdFb1RoNGcxZmwxZElQWXljNElX0gGsAUFVX3lxTE9wc2c2NF9VTXNDY2h2Z1cyUDdqczVVbWw5Mm9qSzFYOW9WTmZVMldlNkNwM0VSWkdRNm80bW9hempqdHlMT1dicmVvQjRtVlZva1hFTmVoN05QQk5ZemZxZ09kWTZLQkNZaTJieXhhT3plQ21HenNDcUh2aFkwZ1g1c0M2SE5KQkJqbkt6b2MzRG1weDhBeENKR0VvVGg0ZzFmbDFkSVBZeWM0SVc?oc=5",
-      "summary": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model MarkTechPost",
+      "title": "Perplexity for Engineering brings AI coding to the Mac app - 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb2NVNkMtNUVVV1ZRWnplUU1kZUFNZ1NPWXlWSkZEUnNCZWVJSHdERFo5S3JwWmk3eE1FWHo2Yk02UmU3eVhNTFBXemFMUEwwa1d4SWhzQURYYkUxZW9BalVjSkVfaDg1SFgzYzZjb2NLY05QLTlBZmxLOVdFSFhySG0tZlE?oc=5",
+      "summary": "Perplexity for Engineering brings AI coding to the Mac app 9to5Mac",
       "badge": "new",
       "date": "2026-12-17"
     },
@@ -427,17 +459,25 @@
     },
     {
       "company": "Meta",
-      "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
-      "summary": "Meta bringing AI token budgets in January to rein in costs, the Information reports Reuters",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZPQ3hSdXlWYk9acGpsdlFlZGM5VnJURWVHcFk1cjhpQ2c0N3JDdTlDQUFzRW82MEstY2JqYnR1SUFnYVFlWFp4WjhMMDJlQW91MG9WZDMzVlR5WWNBTmlqOEtNNVNhbDY5NS1xMkdoUDNLTEdPTnpaNDdfWjZZOXpyOU1Qc2lLVnVwc1I0TFNLdw?oc=5",
+      "summary": "You can talk to Muse on Meta’s AI smart glasses now The Verge",
       "badge": "new",
       "date": "2026-12-16"
     },
     {
       "company": "Meta",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZPQ3hSdXlWYk9acGpsdlFlZGM5VnJURWVHcFk1cjhpQ2c0N3JDdTlDQUFzRW82MEstY2JqYnR1SUFnYVFlWFp4WjhMMDJlQW91MG9WZDMzVlR5WWNBTmlqOEtNNVNhbDY5NS1xMkdoUDNLTEdPTnpaNDdfWjZZOXpyOU1Qc2lLVnVwc1I0TFNLdw?oc=5",
-      "summary": "You can talk to Muse on Meta’s AI smart glasses now The Verge",
+      "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade - 9to5Google",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHJiLWJuZ0VvMjg2WG92ZDg2T2lONE5LX0dsYlNwSzZMSG1ORkhfWTlSOFZYR2I1cXJTaHhHR1o2SlUzWV82MDc0SzhpdVF0MERvakJMZlludjVFRWZwdmJmaG5lQkM4NUtEWVh0VDZYeWkxNFg2dzhKNkk2NWc0RTlKcFJBU3lrd1F1MTFUeHMtaU5nYTF1UWRDbUFnb19ETDl1eFdFTHY4U3RnLWNFMEpwOTFQd1czdXc?oc=5",
+      "summary": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade 9to5Google",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
+      "summary": "Meta bringing AI token budgets in January to rein in costs, the Information reports Reuters",
       "badge": "new",
       "date": "2026-12-16"
     },
@@ -456,38 +496,6 @@
       "summary": "ChatGPT, Claude And Meta AI Caught In Russian Recruitment Scandal As Fake Job Offers Allegedly Lured Men Benzinga",
       "badge": "new",
       "date": "2026-12-16"
-    },
-    {
-      "company": "Meta",
-      "title": "Muse arrives on Meta AI glasses in the US - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHZtVXVwS2NtaFpoWGJya2Q2T2hQYzdZbWlRT2FTaFVNSjBhamFnODcyZVNBRnNNUDJhek55b00xMnVzTktiUGxRa0VKbzdRNmZZQndqXzljYkpjWG9KdVc2RXdlLW14dUxLYWxia1VlMmRhZ0w2VmFQWTFrb3lrdUR3?oc=5",
-      "summary": "Muse arrives on Meta AI glasses in the US TechCrunch",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta AI chief Alexandr Wang recreates Kabhi Khushi Kabhie Gham for Muse's India launch, with Jaya Bachcha - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNZjlKZVFYeVU5R0JGTTNsY2pjZE1CYzNuanBwLTd2endka0NVNzlmVjl2TXNadjJrNWxIY0ZPRjJmQVMtam1pLVhQV29sZzc5SDY0WXRRcUUyMTJoYTBsbmswLWtpY0xlYm1WNlAzM3dOTnByX3NyWjRIUVJnbkZfczc1SmVzNjM0TlN2UXl1dzBGNTBNTlB5c0UzYlpYR2ZRVHRIMzN1aFh1RWtORWlDMEZObXVjbWZTUGN1UmhSNlRPRWgtTmFJVmZKbDZMYm5TbmJIaDQwX3JsUGhFRWJFYjV3bFJOWHZQTnZPUHpGRkU5NDJCYXBoQnJZMFBjWUtjWURDbWxBd3M3cjBQYlZnTFFaSVVCdmRxcHBmV3ZLWjd3VmZuOE9RQzBwdUhPOEFjc3JOdE1oTW9temRDblpta2trazZpVWNNT3NNYm51UkFvMTRUYmfSAdsCQVVfeXFMTjNmSGdqa2pycnluTHlQcVhQczM5VV9RbjIwdDVhZGRkMWpDLWVKcl9RaXZnSmtHbHo4Yy0xc3ZyeGdNQkxGS19CU3RyUFNpRzlyOGlBN3VYWjRxU2xfOHBvZG14SFFMWU1MNFhLSGZMN3lTVVdvQ0VMRUxfQzlISmVpZDZTU3BwakQ1eXZxUF9SLTZ1dDlSY3h0TklHbkZVM3dNR0xMYk9iNGo1S3BlQ2hBdVNieXZCT2c0Q3ZVcGM2VjVhVlJ4UkY3TGtXNWJpWTRTSTNRcDItRTBCQWFfbUlmbm12WWpBLXFwckhjMVQxOGpQd3Q2eVhORW9zVm1oYXJ4a2I4Q1RBZGFxSVc4cE9YRHIzdkdYczBrUkkybWMxZndBa0RDUUlxRnRoYVJWZGY3QXFvTGRiX2xQdS1rZFhXVmx6X21kb01yRl9IQnlndWZpMjRtLWltQzg?oc=5",
-      "summary": "Meta AI chief Alexandr Wang recreates Kabhi Khushi Kabhie Gham for Muse's India launch, with Jaya Bachcha The Times of India",
-      "badge": "hot",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "OpenAI",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "badge": "new",
-      "date": "2026-12-15"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "badge": "new",
-      "date": "2026-12-15"
     },
     {
       "company": "Google",
@@ -518,14 +526,6 @@
       "title": "3 things we learned from 60 million AI interactions",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "badge": "new",
-      "date": "2026-12-15"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft Copilot Surpasses 80 Million Weekly Users - The Information",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU1VMZUxRZ0VkZFdnU1h5NjZ1Y3lKVzNHR1l2ck45OHMwcmxMM1QzdmgwZWR0NTJXanRwTHNRSXNVa1RKamk2MUt0em1ERFFfNWM1NmZZVXY1Q3ZVd3o0WUtWbkZndWRmMEN4UDdsaklqWjQwVWpfazFtUk9XT0czTU1vRkVXOUxhRW1oNmQ1SER0UHhXVmw4?oc=5",
-      "summary": "Microsoft Copilot Surpasses 80 Million Weekly Users The Information",
       "badge": "new",
       "date": "2026-12-15"
     },
