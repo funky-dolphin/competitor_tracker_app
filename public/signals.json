@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-20T03:18:55Z",
+  "updated": "2026-12-20T11:29:50Z",
   "signals": [
+    {
+      "company": "Anthropic",
+      "title": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYbFFOMDdaSFJVcFd0dEthM1dNZFMtVEtsc3NvUUVZN2N6VllLUDFVMnBzRHkzUzcxNzZvZ2pRb1BTZ3VqYjNqcFNQU1dsOENxRXBDekxKQjQ0aXZtYmQ1cGlkei1OZUo3NlM3Qk1IOHpFa3BUWEU0Z1FYNnp6dw?oc=5",
+      "summary": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice WSJ",
+      "badge": "new",
+      "date": "2026-12-20"
+    },
     {
       "company": "Apple",
       "title": "Watch the 2026 MLS Cup live on Apple TV",
@@ -43,9 +51,17 @@
     },
     {
       "company": "Anthropic",
-      "title": "Expanding our safeguards on AI research - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "summary": "Expanding our safeguards on AI research Anthropic Anthropic expands Claude safeguards on AI research CNBC Anthropic’s guardrails against open science will rapidly increase AI risk Interconnects AI",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+      "summary": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? TechCrunch",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk - Interconnects AI",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
+      "summary": "Anthropic’s guardrails against open science will rapidly increase AI risk Interconnects AI",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -54,6 +70,14 @@
       "title": "Anthropic, Jensen, and the year of AI’s reputation problem - The Verge",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0FMNnZoWjZtbHVKdDVWWGZNYU5Edl9BTlNUT1BScGhIblJYMkw3UVdSLWxZQTNLOU95ZEFrYWhHNDZXRWw5VDBjWFh6aHBOVC1fT1pBbWV6c3RuZHFEQklmWjVmUUN4WkdqTEY3M1Nqd09hcndxSzFXS0o0RlNxZTBzSEhaUDBQWHdiYndOTEhBOXVSTWE1WE1NZnNIOENCMTREQmt6bHpqVTlNTFB3?oc=5",
       "summary": "Anthropic, Jensen, and the year of AI’s reputation problem The Verge",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Expanding our safeguards on AI research - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "summary": "Expanding our safeguards on AI research Anthropic Anthropic expands Claude safeguards on AI research CNBC Anthropic’s guardrails against open science will rapidly increase AI risk Interconnects AI",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -94,30 +118,6 @@
       "title": "Anthropic expands Claude safeguards on AI research - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
       "summary": "Anthropic expands Claude safeguards on AI research Reuters",
-      "badge": "new",
-      "date": "2026-12-19"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk - Interconnects AI",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
-      "summary": "Anthropic’s guardrails against open science will rapidly increase AI risk Interconnects AI",
-      "badge": "new",
-      "date": "2026-12-19"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic's 'Terminator' Models Were Built To Save Us - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXdnc1BhanV1WW93bzh1bVdkLS0zWXR1OXFLdy1QU3RiZXRxUWxVc2xVX0VYbXd0d05lUzIwUlQ0dG1sZEtGREtRN0NHZ0RfT0dCdnBwQXZvbXl5ZElBbmVMSUQtM3B3SS0yZU5mZUUyMjRXRjhUUENtZVdNMnZ6VE9CTWs4WlhwYkJkWnVIaVNKVUVzdlpKM3ZGQkNGUllmY1pTeUJhTzhyQ1gtOUE?oc=5",
-      "summary": "Anthropic's 'Terminator' Models Were Built To Save Us Forbes",
-      "badge": "new",
-      "date": "2026-12-19"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic says its next Opus will block LLM pretraining research - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE90TFBVRTl4QXhpVUxTTzNoM1BjWXJzZVdHcFY1SjI3QU56eGwxdzV1YW90Tmx3elJmWC0xSWdXVkh5Zw?oc=5",
-      "summary": "Anthropic says its next Opus will block LLM pretraining research Digg",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -210,38 +210,6 @@
       "date": "2026-12-18"
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft is rewriting its decades-old Windows tools in Rust with AI, so why are Teams, Outlook and Copilot still web apps? - Windows Latest",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREh0N19ZTks3aVNTUzZFcUotVUtXMW1wRUg5Y1UwbW0tbmhFcmxISE15LXZlQ1dTQVFKUFJhSkVRSDhPbVEweUNGaGpPUElkWWdGQTBoVmhoS3Nsb1FsemdWbGZKOUNnYjY1WDZDYW9UVDNUdXJhOUptWkdNNmMwTTkxQ0ZILVpjdVhlN3IwRy1kRHN4LWVHTEtHV05rYnN0eDhMQ0IxZzNXNy00NUdueGpUcmxsNkg0eVdSaHhtVTNOOEkwRS02b05nc0tNNTdTenVTRUdWYXFCWWFHUzd0d3NxTVlFQ1hxQXJHUXN5WEdXU1pW?oc=5",
-      "summary": "Microsoft is rewriting its decades-old Windows tools in Rust with AI, so why are Teams, Outlook and Copilot still web apps? Windows Latest",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2F6dGhDeTg2YU01bklieXVYcFJfeWRQRG9FbUMwRUJvZ1hmNnI2d1hBRnpLRTZiaTRwallTdzN2WUwzQXlTbEoySjR2b2F5cm1RN3IzUDNtbkRZQmE3VFBIVHZuZXhOQk9JNzRSb00zWjhFTkpZRkJueFQ2dlJkUTdxcHlMaDhlamdsTmFadFkzZ2MtdlVkbVdkOHdLTWpkUXcyWVY4RXZ2R1I0bzA5cjN5aWpHbFdfbHVZMWJQbUNSRmtFU3JfS0h2Wl9yWHBnZzhoMkFERHdRQzU5azVqNGtEblF2WmhXcVlWc2gzU1Mxa3VV?oc=5",
-      "summary": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third Benzinga",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft Copilot Paid Seat Growth Hits Record Low - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2IzMWMwRGhDM3FNX2dUd255UHAtQlh3U3pfWmhfLWJucEFEMHVaNnZLbjYxUUU3UU12VVd4RlBXVnp5dDhRY3ZxeG1DNXZhal8weFQ4TTYtY0JhNFVoNllhWHJuYmo5WU84ZW5UMU1TNEVFb252WTZDbGhKZGxiOUVaZlBSUHljOE5BR29sQVRLT3pEY2hBYXZOQ083ZUtiR1JQWmNsWmZRc2hT?oc=5",
-      "summary": "Microsoft Copilot Paid Seat Growth Hits Record Low PYMNTS.com",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Imagine IT Launches Free 60-Minute Workshop to Get Businesses Ready for Microsoft 365 Copilot - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdXZkU19VcU0wbTNsTHpTNDE1WVY0SE1OX2haV29LVkpyWXlaOEotdGxwNVdzcDNaTTJpMzh1LTczeV9Zdk9idnc4NGZNVXVFRVdOUGlqbEl1OUMwYmYzQTJhSy1MRDNXT1poOUQxQ2pSZEhTNFVpR0h1Q3ktYlhjcDZrSVBsQ3NPSHpxNEFqcWlFQkFmZVVBai1OTWZMUEFKZElFNWtWRjFtLU9kaWZwWGE1bUVjaHRweXNVaG40R2tSZHdGUmdQbE1YeU9aRDk0TXRkYWM4R0lZcmFING1HbVZ2RQ?oc=5",
-      "summary": "Imagine IT Launches Free 60-Minute Workshop to Get Businesses Ready for Microsoft 365 Copilot The Detroit News",
-      "badge": "hot",
-      "date": "2026-12-18"
-    },
-    {
       "company": "Perplexity",
       "title": "Testing gaps in new AI security models - VentureBeat",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVl4bjZiTXBBMUVJbFo3TmtrclMwQ1ZpeWtkVElyRURQSjY1R0lBbVFuWXVUN3EyMUhvNDVyVnBSalJXWXB1Ny1IekhoQjIzMnM4SHBLSGp5d25PeHFsSmItQ000ZzdUTjBJSHlOcmUtM0JRNURTUDlkcF9ITU0zZkZWRElnRnpHV1lQSHN3YVVtckRkaS1xQ3BZalFPQnFsYU5FQ2E5aTJicHowTk5lWnFyS3lkODhXbHE1VHBNSE45SkpLTzJnRmlIeGtMOXJOd0d3bzBMYmJJMnJHMk0zZGpmWHNxSlQtMFdTSEZHdmV6eFRfcElQWQ?oc=5",
@@ -282,6 +250,38 @@
       "date": "2026-12-18"
     },
     {
+      "company": "Microsoft",
+      "title": "Microsoft is rewriting its decades-old Windows tools in Rust with AI, so why are Teams, Outlook and Copilot still web apps? - Windows Latest",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREh0N19ZTks3aVNTUzZFcUotVUtXMW1wRUg5Y1UwbW0tbmhFcmxISE15LXZlQ1dTQVFKUFJhSkVRSDhPbVEweUNGaGpPUElkWWdGQTBoVmhoS3Nsb1FsemdWbGZKOUNnYjY1WDZDYW9UVDNUdXJhOUptWkdNNmMwTTkxQ0ZILVpjdVhlN3IwRy1kRHN4LWVHTEtHV05rYnN0eDhMQ0IxZzNXNy00NUdueGpUcmxsNkg0eVdSaHhtVTNOOEkwRS02b05nc0tNNTdTenVTRUdWYXFCWWFHUzd0d3NxTVlFQ1hxQXJHUXN5WEdXU1pW?oc=5",
+      "summary": "Microsoft is rewriting its decades-old Windows tools in Rust with AI, so why are Teams, Outlook and Copilot still web apps? Windows Latest",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2F6dGhDeTg2YU01bklieXVYcFJfeWRQRG9FbUMwRUJvZ1hmNnI2d1hBRnpLRTZiaTRwallTdzN2WUwzQXlTbEoySjR2b2F5cm1RN3IzUDNtbkRZQmE3VFBIVHZuZXhOQk9JNzRSb00zWjhFTkpZRkJueFQ2dlJkUTdxcHlMaDhlamdsTmFadFkzZ2MtdlVkbVdkOHdLTWpkUXcyWVY4RXZ2R1I0bzA5cjN5aWpHbFdfbHVZMWJQbUNSRmtFU3JfS0h2Wl9yWHBnZzhoMkFERHdRQzU5azVqNGtEblF2WmhXcVlWc2gzU1Mxa3VV?oc=5",
+      "summary": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third Benzinga",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft Copilot Paid Seat Growth Hits Record Low - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2IzMWMwRGhDM3FNX2dUd255UHAtQlh3U3pfWmhfLWJucEFEMHVaNnZLbjYxUUU3UU12VVd4RlBXVnp5dDhRY3ZxeG1DNXZhal8weFQ4TTYtY0JhNFVoNllhWHJuYmo5WU84ZW5UMU1TNEVFb252WTZDbGhKZGxiOUVaZlBSUHljOE5BR29sQVRLT3pEY2hBYXZOQ083ZUtiR1JQWmNsWmZRc2hT?oc=5",
+      "summary": "Microsoft Copilot Paid Seat Growth Hits Record Low PYMNTS.com",
+      "badge": "new",
+      "date": "2026-12-18"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Imagine IT Launches Free 60-Minute Workshop to Get Businesses Ready for Microsoft 365 Copilot - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdXZkU19VcU0wbTNsTHpTNDE1WVY0SE1OX2haV29LVkpyWXlaOEotdGxwNVdzcDNaTTJpMzh1LTczeV9Zdk9idnc4NGZNVXVFRVdOUGlqbEl1OUMwYmYzQTJhSy1MRDNXT1poOUQxQ2pSZEhTNFVpR0h1Q3ktYlhjcDZrSVBsQ3NPSHpxNEFqcWlFQkFmZVVBai1OTWZMUEFKZElFNWtWRjFtLU9kaWZwWGE1bUVjaHRweXNVaG40R2tSZHdGUmdQbE1YeU9aRDk0TXRkYWM4R0lZcmFING1HbVZ2RQ?oc=5",
+      "summary": "Imagine IT Launches Free 60-Minute Workshop to Get Businesses Ready for Microsoft 365 Copilot The Detroit News",
+      "badge": "hot",
+      "date": "2026-12-18"
+    },
+    {
       "company": "OpenAI",
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
@@ -318,38 +318,6 @@
       "title": "What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "summary": "Scrolling collage of various artistic works",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjlIamhUWlNkdjh0bFluSW1iWU8wT3lzUlA0cHdUSnZjYk1hQ0VFdEw4WTFIeDBHQmJJdUtwbjZyOXlwLW5WYV9LbTgyMlpzZmUwVmcyOHNUR0QwSzUwR1BEZkpPbXpsZmZWRC0xbVVacGxtRVdobUI2dXA2aWJLdkliazRqRUhxdmpVNGlNYnZUUGRPaDZRUTBtMEZrR1U0U3c?oc=5",
-      "summary": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply The Information",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3N6NUJ6X3I5eVEzbTVDUTYxY2JKN01GaXpoRVJNNXE3TEg0T0RMWWJkQWRpQURtVEQwQTExcVNwTFNXNGZTd1lfUkdPYnREN1VaM1dkVDh1M0R2SWNacjBhUkZYU3VWSlZWcE1NOG03SV9ZUTlsMklsdFVuUWlQTEtqR1hGdFhtc3NlSEUzbm4yb3o5TXRMOW05Tjg0NjhwcmMxZHZIQTVlVzlzaVhRcVlmNGtlRk5zekpEeA?oc=5",
-      "summary": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports Reuters",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Microsoft",
-      "title": "NFL Week 15 predictions by Microsoft Copilot AI for every game - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjQtTEtNR2w0NnVCZUN5ZDlta19HWHlzU2REM3BSQWltc1ZOaWVid19ON3IzSEFPU2Q1a3lEa1lmdU5RVW92QTZtZ21Uek4zbjY1am44WWQtUUV6UE9mMXRYNkFMdnB5Vm9WSWhEU2NaR01LQXg5T3lNZ1hSSTY3Z2pESnFUZnV6RTR3N0lYcTlJZUcxWFBvS1hINGJxSXBOdHBoNWdR?oc=5",
-      "summary": "NFL Week 15 predictions by Microsoft Copilot AI for every game USA Today",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Microsoft Copilot growth slowed sharply in September quarter: report (MSFT) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVlFRG92UlN2WnRnbkdwajhTMXZHMlZoN3RDTU5sUTNOa214b21NVEgwUWRlVWl2bi0yYllIMzIycTQzOTBVY19FSjJmWjBybGtGT3g4ZGNySjUxTlpXRXpHU2RpZ2RqaTFOdEFkWGIwaEZjMzRKSm01WFd6XzBfU1U0bWZGNGJQLXhENTRBbG12eEk3OTFKbWdpZWlkSXBkb254cFd6QlI?oc=5",
-      "summary": "Microsoft Copilot growth slowed sharply in September quarter: report (MSFT) Seeking Alpha",
       "badge": "new",
       "date": "2026-12-17"
     },
@@ -403,14 +371,6 @@
     },
     {
       "company": "Meta",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJCSms5ZEJJMjZqSVJPVmM1YkdhT29yZFhIaEMtWmxYbHRaZDYtRWJLUUM4YWdDMEN6VDBmdzUwVnJoYUlWZk1KQ1FTZzZzckg0YjItWGZSb0I4N1RiQm1vS2o3OWM5cGZSbXJ0WDNuX2t3TE9aRmNxb3pZaXZtWDd4WV9jejRDaGJUcktQNTBHSjN5NVdaS1FCQnRZcmV1QnZwTFYxOTQ?oc=5",
-      "summary": "Meta’s Muse can now make images and videos, so brace for holiday AI slop TechCrunch",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Meta",
       "title": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion - Fortune",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFliXzdrZ0ltMXdRQ2Y2bnk1Sl9VNnFwemRqbDdyVEphRlhJMDY1SEJWekFWOF93czdZaE82SEdPSzFKT1IwZFJqNVBrSmdaZzdIQ2tpQ2RfSnlaSFFwUlptT3pBeWFFRmJRYlp3R1FCbWNBUE13OHVTV0RNVkhUTmZQR2duZWM?oc=5",
       "summary": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion Fortune",
@@ -419,9 +379,49 @@
     },
     {
       "company": "Meta",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJCSms5ZEJJMjZqSVJPVmM1YkdhT29yZFhIaEMtWmxYbHRaZDYtRWJLUUM4YWdDMEN6VDBmdzUwVnJoYUlWZk1KQ1FTZzZzckg0YjItWGZSb0I4N1RiQm1vS2o3OWM5cGZSbXJ0WDNuX2t3TE9aRmNxb3pZaXZtWDd4WV9jejRDaGJUcktQNTBHSjN5NVdaS1FCQnRZcmV1QnZwTFYxOTQ?oc=5",
+      "summary": "Meta’s Muse can now make images and videos, so brace for holiday AI slop TechCrunch",
+      "badge": "new",
+      "date": "2026-12-17"
+    },
+    {
+      "company": "Meta",
       "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40 - VentureBeat",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM1FiNTF0T1JHOFpiZDY2d2NlUVNLcEJVNDFFeHJ0Z0dobDk3QVFZY29MN0ZfV2lPTFlXRl85bjhmb2sxbkk5dFRmQjBLN1VqZllsMHNfaWYwYXBZU0FZT09KYTBqRmlrTnNTNmhnYmp6MF9GU1BNWldiMFJwSVZKVXEwbEdjZURtb1pCd0lpcVlPR2RnTTlRZGpPQ0tUYndRbGNmejlTYWJwcmVqUHg4OW9sdU82d0J6b0REdE9HTmJPYTNLUEtxeWxNcDJZNTh4X0RON1FDZ0JGWEo3ZTJWQzl6c2twZw?oc=5",
       "summary": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40 VentureBeat",
+      "badge": "new",
+      "date": "2026-12-17"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjlIamhUWlNkdjh0bFluSW1iWU8wT3lzUlA0cHdUSnZjYk1hQ0VFdEw4WTFIeDBHQmJJdUtwbjZyOXlwLW5WYV9LbTgyMlpzZmUwVmcyOHNUR0QwSzUwR1BEZkpPbXpsZmZWRC0xbVVacGxtRVdobUI2dXA2aWJLdkliazRqRUhxdmpVNGlNYnZUUGRPaDZRUTBtMEZrR1U0U3c?oc=5",
+      "summary": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply The Information",
+      "badge": "new",
+      "date": "2026-12-17"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3N6NUJ6X3I5eVEzbTVDUTYxY2JKN01GaXpoRVJNNXE3TEg0T0RMWWJkQWRpQURtVEQwQTExcVNwTFNXNGZTd1lfUkdPYnREN1VaM1dkVDh1M0R2SWNacjBhUkZYU3VWSlZWcE1NOG03SV9ZUTlsMklsdFVuUWlQTEtqR1hGdFhtc3NlSEUzbm4yb3o5TXRMOW05Tjg0NjhwcmMxZHZIQTVlVzlzaVhRcVlmNGtlRk5zekpEeA?oc=5",
+      "summary": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports Reuters",
+      "badge": "new",
+      "date": "2026-12-17"
+    },
+    {
+      "company": "Microsoft",
+      "title": "NFL Week 15 predictions by Microsoft Copilot AI for every game - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjQtTEtNR2w0NnVCZUN5ZDlta19HWHlzU2REM3BSQWltc1ZOaWVid19ON3IzSEFPU2Q1a3lEa1lmdU5RVW92QTZtZ21Uek4zbjY1am44WWQtUUV6UE9mMXRYNkFMdnB5Vm9WSWhEU2NaR01LQXg5T3lNZ1hSSTY3Z2pESnFUZnV6RTR3N0lYcTlJZUcxWFBvS1hINGJxSXBOdHBoNWdR?oc=5",
+      "summary": "NFL Week 15 predictions by Microsoft Copilot AI for every game USA Today",
+      "badge": "new",
+      "date": "2026-12-17"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft Copilot growth slowed sharply in September quarter: report (MSFT) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVlFRG92UlN2WnRnbkdwajhTMXZHMlZoN3RDTU5sUTNOa214b21NVEgwUWRlVWl2bi0yYllIMzIycTQzOTBVY19FSjJmWjBybGtGT3g4ZGNySjUxTlpXRXpHU2RpZ2RqaTFOdEFkWGIwaEZjMzRKSm01WFd6XzBfU1U0bWZGNGJQLXhENTRBbG12eEk3OTFKbWdpZWlkSXBkb254cFd6QlI?oc=5",
+      "summary": "Microsoft Copilot growth slowed sharply in September quarter: report (MSFT) Seeking Alpha",
       "badge": "new",
       "date": "2026-12-17"
     },
@@ -446,22 +446,6 @@
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "summary": "Gemini Titanium logo on a metallic blue background",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "Microsoft",
-      "title": "ChatGPT just showed Microsoft what Copilot should have been - PCWorld",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZE5oeUZ6cTRuRDRYUEJmR25mQ0tfREQ0emV1ZXBwcVNPSkgyMHVHbF9YVkc1WGVia2MzY21vNlVEM1pTOW9kYlFJbUgtdm50Z3o1YnZnclN2M01GemtJR3NQY0pubkR4TGlGZkM1bmNqMy1WNEtQUTZWME0xTzZ0R3FRVS1FRGpRQlFlVGV5VlNNRldPelJocDJDT0gyMHJCWFZhcW9Scw?oc=5",
-      "summary": "ChatGPT just showed Microsoft what Copilot should have been PCWorld",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "Microsoft",
-      "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5",
-      "summary": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up TipRanks",
       "badge": "new",
       "date": "2026-12-16"
     },
@@ -502,6 +486,22 @@
       "title": "Muse arrives on Meta AI glasses in the US - TechCrunch",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHZtVXVwS2NtaFpoWGJya2Q2T2hQYzdZbWlRT2FTaFVNSjBhamFnODcyZVNBRnNNUDJhek55b00xMnVzTktiUGxRa0VKbzdRNmZZQndqXzljYkpjWG9KdVc2RXdlLW14dUxLYWxia1VlMmRhZ0w2VmFQWTFrb3lrdUR3?oc=5",
       "summary": "Muse arrives on Meta AI glasses in the US TechCrunch",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Microsoft",
+      "title": "ChatGPT just showed Microsoft what Copilot should have been - PCWorld",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZE5oeUZ6cTRuRDRYUEJmR25mQ0tfREQ0emV1ZXBwcVNPSkgyMHVHbF9YVkc1WGVia2MzY21vNlVEM1pTOW9kYlFJbUgtdm50Z3o1YnZnclN2M01GemtJR3NQY0pubkR4TGlGZkM1bmNqMy1WNEtQUTZWME0xTzZ0R3FRVS1FRGpRQlFlVGV5VlNNRldPelJocDJDT0gyMHJCWFZhcW9Scw?oc=5",
+      "summary": "ChatGPT just showed Microsoft what Copilot should have been PCWorld",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Microsoft",
+      "title": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVpCVi02Z1U3WFltaGhpY2gtWGQzSVlidnZhQjJ2SGxXZGJsSEtaYWxZSXBmeTBoeTFSenpSTlZqTV9CeENfcDh1NHpOTGJ1SkpITGxJdmk2TkpwYUdpZnNxdlZwRExseDQ1dHlSTEcwcUxPSjRkZGgtOWtoNkNteWJPS0J2UF9oeTdqVzljMWFGTVF2Y2RrU2RaU0JZa19CX0ZaZWs3VERveC1Sc2c?oc=5",
+      "summary": "80 Million Active Weekly Copilot Users Helps Microsoft Stock (NASDAQ:MSFT) Tick Up TipRanks",
       "badge": "new",
       "date": "2026-12-16"
     },
