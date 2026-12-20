@@ -1,11 +1,59 @@
 {
-  "updated": "2026-12-19T20:48:32Z",
+  "updated": "2026-12-20T03:18:55Z",
   "signals": [
+    {
+      "company": "Apple",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "badge": "new",
+      "date": "2026-12-20"
+    },
+    {
+      "company": "Apple",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "badge": "watch",
+      "date": "2026-12-20"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Home Collection available starting today",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+      "badge": "new",
+      "date": "2026-12-20"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music introduces Selfie Sing",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+      "badge": "hot",
+      "date": "2026-12-20"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-20"
+    },
     {
       "company": "Anthropic",
       "title": "Expanding our safeguards on AI research - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "summary": "Expanding our safeguards on AI research Anthropic Anthropic expands Claude safeguards on AI research Reuters Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? TechCrun",
+      "summary": "Expanding our safeguards on AI research Anthropic Anthropic expands Claude safeguards on AI research CNBC Anthropic’s guardrails against open science will rapidly increase AI risk Interconnects AI",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic, Jensen, and the year of AI’s reputation problem - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0FMNnZoWjZtbHVKdDVWWGZNYU5Edl9BTlNUT1BScGhIblJYMkw3UVdSLWxZQTNLOU95ZEFrYWhHNDZXRWw5VDBjWFh6aHBOVC1fT1pBbWV6c3RuZHFEQklmWjVmUUN4WkdqTEY3M1Nqd09hcndxSzFXS0o0RlNxZTBzSEhaUDBQWHdiYndOTEhBOXVSTWE1WE1NZnNIOENCMTREQmt6bHpqVTlNTFB3?oc=5",
+      "summary": "Anthropic, Jensen, and the year of AI’s reputation problem The Verge",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -19,9 +67,9 @@
     },
     {
       "company": "Anthropic",
-      "title": "Anthropic’s AI agents asked for permission 61,435 times in one day - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTAzQ0V6bU12ZkRuZUF2VGxpWmRaWjJ2cGkybFprOEM5djRjak04S0I3bnZOMUp2TWdDa084SWpZTTlEQk4zWWdDUUxOcEpHMlhITDNvRDR0RTRTZjVLZHZYUnJ4UFVyay1FLUNYQzlyV0dZd1pnaXMwLTgtclNUWHE4N2Jndw?oc=5",
-      "summary": "Anthropic’s AI agents asked for permission 61,435 times in one day The Jerusalem Post",
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+      "summary": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google Axios",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -30,6 +78,14 @@
       "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch - The New Stack",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VeG15ZnJqZHVJb2tQeF9SRndJUEFFR3BWVXZva2JGRXF0WUlicXN4QXJ4OHF4eVNpdld5RkRCM0tpTWptY3daYWJsaUEzMEloWWRLSVk0TjlRcE85a1hLbEtlU2ExX28yRVE?oc=5",
       "summary": "Anthropic built a programming language to verify AI-generated code — but there’s a catch The New Stack",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic’s AI agents asked for permission 61,435 times in one day - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbTAzQ0V6bU12ZkRuZUF2VGxpWmRaWjJ2cGkybFprOEM5djRjak04S0I3bnZOMUp2TWdDa084SWpZTTlEQk4zWWdDUUxOcEpHMlhITDNvRDR0RTRTZjVLZHZYUnJ4UFVyay1FLUNYQzlyV0dZd1pnaXMwLTgtclNUWHE4N2Jndw?oc=5",
+      "summary": "Anthropic’s AI agents asked for permission 61,435 times in one day The Jerusalem Post",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -66,46 +122,6 @@
       "date": "2026-12-19"
     },
     {
-      "company": "Apple",
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
-      "badge": "new",
-      "date": "2026-12-19"
-    },
-    {
-      "company": "Apple",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-      "badge": "watch",
-      "date": "2026-12-19"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Home Collection available starting today",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
-      "badge": "new",
-      "date": "2026-12-19"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music introduces Selfie Sing",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
-      "badge": "hot",
-      "date": "2026-12-19"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple begins Mac mini final assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
-      "badge": "new",
-      "date": "2026-12-19"
-    },
-    {
       "company": "Perplexity",
       "title": "Perplexity for Mac can now import your Codex and Claude Code setup - 9to5Mac",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVlfMlZLRTFGbmZfd2NYS1JTZzlNZzBIM2gwVDJXcFZCWll1Z092WW9xN2RFUDM1ckE5MjJkalR3NHQxelRIaDlYUmJlbGxzaE1EYzlhSGE5c3pVaFNPLWtZeWVreXFfTUFYWW9KQjgyN25BMzhTUE9wVUp3bDFHQQ?oc=5",
@@ -126,6 +142,14 @@
       "title": "Meta's AI ambitions circle back to advertising - Axios",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5",
       "summary": "Meta's AI ambitions circle back to advertising Axios",
+      "badge": "new",
+      "date": "2026-12-19"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSDlJMms0bWY0UU5fa3VJSjZyNmFZWHhsTDFJYTd4UERlaVJVZE95clcweWt4a1ozc080TkFKdmtyeEZ6bTh4Z3FMb0NCN1RLMzNzN1JyM294TVBfRTBKTk5pYnlfV2E5LWFvNDlxZWhFWmdGUTktU3hENzFmRWdnZFJPXzV5NzdYY20zRFM2ZXFGNVhHaVd1WVlnUU10TERQdHdBVUpQeUxqOHhCVlM4?oc=5",
+      "summary": "Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price Seeking Alpha",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -174,22 +198,6 @@
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
-      "summary": "Anthropic soars 12% to close above $2 trillion market cap for the first time CNBC Anthropic market cap tops $2 trillion as stock soars to record high Yahoo Finance Here's What a $6,500 Investment in A",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They're Creating Hopeless Corporate Gridlock - Futurism",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVpybzRCQVRrOTRnQzExcEdWTUVrLS0tNHhrczhpTUJEeThQNEtMdVFXQUx6eVd3YWQxSVlJa01uSlhhSUJKV2N3UkppdmtLaDltX3RibzVoeHNIUVJGekY3UkZyR1FBZV9zYlpkNXpzUDdSaG9UWVN0NWtXVTJ1eEpZcDRJbUh0VVdrRTB3dDlZUXVS?oc=5",
-      "summary": "Anthropic Has Deployed a Huge Number of AI Agents Internally and They're Creating Hopeless Corporate Gridlock Futurism",
       "badge": "new",
       "date": "2026-12-18"
     },
@@ -494,14 +502,6 @@
       "title": "Muse arrives on Meta AI glasses in the US - TechCrunch",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHZtVXVwS2NtaFpoWGJya2Q2T2hQYzdZbWlRT2FTaFVNSjBhamFnODcyZVNBRnNNUDJhek55b00xMnVzTktiUGxRa0VKbzdRNmZZQndqXzljYkpjWG9KdVc2RXdlLW14dUxLYWxia1VlMmRhZ0w2VmFQWTFrb3lrdUR3?oc=5",
       "summary": "Muse arrives on Meta AI glasses in the US TechCrunch",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "Meta",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZPQ3hSdXlWYk9acGpsdlFlZGM5VnJURWVHcFk1cjhpQ2c0N3JDdTlDQUFzRW82MEstY2JqYnR1SUFnYVFlWFp4WjhMMDJlQW91MG9WZDMzVlR5WWNBTmlqOEtNNVNhbDY5NS1xMkdoUDNLTEdPTnpaNDdfWjZZOXpyOU1Qc2lLVnVwc1I0TFNLdw?oc=5",
-      "summary": "You can talk to Muse on Meta’s AI smart glasses now The Verge",
       "badge": "new",
       "date": "2026-12-16"
     },
