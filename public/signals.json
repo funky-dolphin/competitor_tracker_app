@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-21T23:58:19Z",
+  "updated": "2026-12-22T05:57:22Z",
   "signals": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic expects self-improving AI to arrive by next summer - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkZhNGNFYWhvN3ZtUF9DSkJUa0ZNcF8yS3dTaGl4R3d0clpoWnVSR2c3X0s0WEIyaWZjanlHREFrNnpTdGtKeGIyMGhmMVozcUZZc3NaRXJMN1YzTDNIUE1SR0M2b0JycXJ4a3VvcFdhSUZTaHhLU2hIYmtDamhOd1hpb0U?oc=5",
+      "summary": "Anthropic expects self-improving AI to arrive by next summer Financial Times",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Anthropic",
+      "title": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXUtWk84enZlWXRJd2c2X2J4ZTdXNnVjZGFhS1lJRW8tZG9pLUtUbmtpNVpveTk4X0VweDl6Y3Q0Y3J6ODgxQkk1NmctZ1N6YTRBb09VdVI4VnYyMWZCTlhfZHo5b0d2NHhwZERrLTRPQU1kdVZTYW05XzBNeUtFYWp3TTVlZEl2bmV4TWxNZ3ZFSE03NWUxVjZnaldpdHhlSkRWaw?oc=5",
+      "summary": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027 Yahoo Finance",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Apple",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Apple",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "badge": "watch",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Home Collection available starting today",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music introduces Selfie Sing",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+      "badge": "hot",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
     {
       "company": "OpenAI",
       "title": "Introducing OpenAI Voyager",
@@ -27,6 +83,14 @@
     },
     {
       "company": "OpenAI",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "badge": "new",
+      "date": "2026-12-21"
+    },
+    {
+      "company": "OpenAI",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
@@ -37,8 +101,24 @@
       "company": "Anthropic",
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
-      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic Anthropic and OpenAI announce new models as safety debate intensifies CNBC Anthropic Doubles Down on Decision to Add Controversial New Safeg",
+      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic Anthropic and OpenAI announce new models as safety debate intensifies CNBC Anthropic updates Claude’s rules in move aimed at better policing",
       "badge": "hot",
+      "date": "2026-12-21"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMTNGckhjVzhPWHJ2VDFIb05VYnZhYUxGT3BhZkdfZnZHUXI0bDhadlNyaC03WHFJVUdoUHZkei1xWGVtQVVWaDR5cEFGa1BnZ2ZsaGNNMjdDdnNMUUZjUzVsblozUERKVDRvQ2puU3ZVdkthREJ4Yk50UXhiMEk3dTlZYnhCOFNrQkdkaEpkc2FUemM2ejR6V0tyRHhFSHRPN3lycWktN19nM0JsaWw0Ql9iMkNOLUkyQzM0cEg0X0Qwb0k1SzVhT0pSc3k2ekhvbExNdjZ2emt2WEVhWnB0VGE0ZlQzUFVKNHpyelg5QVlUMDlqVWtIRFVxN3IxZTZHaG0wT3o5c21lZw?oc=5",
+      "summary": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 The Motley Fool",
+      "badge": "new",
+      "date": "2026-12-21"
+    },
+    {
+      "company": "Anthropic",
+      "title": "This \"Smart\" AI Buy Gives Us SpaceX and Anthropic (With an 8.6% Dividend) - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGRVeGRnUkR4NXZqTEdFNEVYS3hWTVk1ejZ5SmRCQ0s2VDFRTm1GYnVLV0V1UE5hdHN3QWk0MFNzcG00MTBOZTEwY1ZPb3dUYngwQWpQZTdwWURPS1N1OG1ONHdQaHVGSERIb0l6ZHVucUxwMFVqbFJyV25acHU4QjJJdDRmSHZNR3NHZ2JwNA?oc=5",
+      "summary": "This \"Smart\" AI Buy Gives Us SpaceX and Anthropic (With an 8.6% Dividend) Nasdaq",
+      "badge": "new",
       "date": "2026-12-21"
     },
     {
@@ -82,14 +162,6 @@
       "date": "2026-12-21"
     },
     {
-      "company": "Anthropic",
-      "title": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
-      "summary": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports Reuters",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
       "company": "Google",
       "title": "70 of our most helpful tips and prompts of 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -106,42 +178,10 @@
       "date": "2026-12-21"
     },
     {
-      "company": "Apple",
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Apple",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-      "badge": "watch",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Home Collection available starting today",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music introduces Selfie Sing",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
-      "badge": "hot",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple begins Mac mini final assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "company": "Microsoft",
+      "title": "Microsoft Stock (NASDAQ:MSFT) Gains amid Reports that Copilot is Handling On-Premises Systems - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMF9ybTNFdnUxRjFmSXlxaUJmRlZZZWplVGVaTFZxRlVKVk9tMm5MQmo3Zm9QWUJPYm5WaVl5WmhDaFc2ekRPMl83azVjQWtVd05DTlBIVDlKSW9VeE5IWW9JUWZhTkZxNllSVEhtWXRsbXN5c2Y1aHJGenA5MjJlZ3lhVk0zTWY5SU9YWUVTZzI3ZlpSR0pEbkNLSmxKcDJTak95R2kya1lWZmRKcWhVWFRHdUg2Vk4wQ3R0Mg?oc=5",
+      "summary": "Microsoft Stock (NASDAQ:MSFT) Gains amid Reports that Copilot is Handling On-Premises Systems TipRanks",
       "badge": "new",
       "date": "2026-12-21"
     },
@@ -163,9 +203,9 @@
     },
     {
       "company": "Meta",
-      "title": "Meta's Muse AI tools reached Video 2 after a pulled Instagram feature - qz.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVzBfV254WmI2WjJ3OGZ2OTFxUWx1THBuVnhWdEVkWWxpYWloV25mdFFyS1h6V2JkSFEzNW9aQUlqdDNWSklzZGhLRmk2RjEzZzVPeUhmSm03RVl6WGp0djR6cjRhbUQ4eWQ5SlQtWFh3U0w2aVh6ZW9BQ3d2NXlhb2kxaWo?oc=5",
-      "summary": "Meta's Muse AI tools reached Video 2 after a pulled Instagram feature qz.com",
+      "title": "Muse on Meta Smart Glasses Hands-On: Equal Parts Useful and Scary - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qT0d2N2V2Znhscl9XYjhOMExoNk1pM203SDlXb2QtTWFrZGhYcDNpNDVWT1ZJejU3SVBHY05VamN6MVlzWUp3SnhBdXcteldaM3JUSXBYOVdzNXh1bjlTT01yS1BvZjZfUVI0TGNNM2pFY2Z5U2NfcVFPaw?oc=5",
+      "summary": "Muse on Meta Smart Glasses Hands-On: Equal Parts Useful and Scary Gizmodo",
       "badge": "new",
       "date": "2026-12-21"
     },
@@ -178,28 +218,12 @@
       "date": "2026-12-21"
     },
     {
-      "company": "Anthropic",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
-      "summary": "Anthropic to block Claude from being used to pretrain new AI models CNBC Anthropic's critics say it's trying to keep the next AI breakthrough for itself Axios Anthropic will block Claude from helping ",
-      "badge": "hot",
-      "date": "2026-12-20"
-    },
-    {
-      "company": "Anthropic",
-      "title": "OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1EQ0RLSHZSNzZscnI1X1dlSzJvZnQxN2MtUTVwNHNzdERSQk5Yb2pKMXlPMG9pOVR4ZXFld2RDWEdIbFFGeDNzZGlaVjE2LUtVMU1Xd0N6XzNNTEVfaXBrSHZ5Q29rNTBKTjNBTWd5XzJqWmt4NEJDNnVkQmItem9Kc1hXM1lzWllURnF6aUVQUTVvc19xQnAwdVpadzBlZldqdWZGWQ?oc=5",
-      "summary": "OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish Fortune",
+      "company": "Meta",
+      "title": "Meta's Muse AI tools reached Video 2 after a pulled Instagram feature - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVzBfV254WmI2WjJ3OGZ2OTFxUWx1THBuVnhWdEVkWWxpYWloV25mdFFyS1h6V2JkSFEzNW9aQUlqdDNWSklzZGhLRmk2RjEzZzVPeUhmSm03RVl6WGp0djR6cjRhbUQ4eWQ5SlQtWFh3U0w2aVh6ZW9BQ3d2NXlhb2kxaWo?oc=5",
+      "summary": "Meta's Muse AI tools reached Video 2 after a pulled Instagram feature qz.com",
       "badge": "new",
-      "date": "2026-12-20"
-    },
-    {
-      "company": "Anthropic",
-      "title": "We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says - Futurism",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXZjdzVhY0JEdDVGVC1pbVY3Y1ZTUGlnaWQ3eE1FUDhJT3hjeGNBWnR4SWhUTlJjWGk3UEdxTzlidzdLOXNzSnNBa2R3b0MwQUJ0bm80c3RKN0xYdUllZHJUdkRpbkRsbnYxNkREMU9UN0FCZmxJcHRkSVZhNUtfbQ?oc=5",
-      "summary": "We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says Futurism",
-      "badge": "new",
-      "date": "2026-12-20"
+      "date": "2026-12-21"
     },
     {
       "company": "Microsoft",
@@ -211,17 +235,17 @@
     },
     {
       "company": "Microsoft",
-      "title": "Microsoft's former adviser to CEO Mat Velloso 'corrects' Satya Nadella on his statement that only 11 deve - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNRHlxY1NDZ2xBUzJtNFRqUDdxbklFM3BzNzFhWnJCX0ttemtwU0N2OFZwM29NanBuVDJpQWZCOXNfQUgwNUZqWlF0Ny0yNFdhT2VRQlF6WUVOUzlPRF94aU0yUmVvMWhheHhIdlRWU01xVmRvTy1tU1NHRGctOFpUQjNsUmw4QWx3MGVNcmVENnJ1UTM1emJ5WEEtQl83WDRScXRSTk1mTm5Ja0hVWXFCRHllM3dNR2tieWFzbVJkc3h3WWprNEJVRmhpVnJ5TURuRTliWjA5d0lfUjB0c1dKbkVDYlZON21DN3lSd1UxNmd0TkVVMDg5bmRKZTZQc0JOSnVPLWxnd1VpUF8xay13SHJMSk9Jc05pS2hjZXBGOENoaTIzZ1k0ZjQ5YlRuRFZ4R3lfZURtYTBJUGxpUmdKWTA0d2ZhNUFNVUNiekxkM3g5N2htRGZ5OFAxZHZTMUQ0ODgyNkJvVlVnRVZueDk4aUZtY0l0eW40WFh0UThyNzV3WnlEcjF3TVlzeThGZWlhT1pVaG5iTHNJbS13QUZTaS1OS0RwVGo2bHBFMGlaUzBCdHJmaFl3MVlpazNHZFdWaGfSAccDQVVfeXFMT1g3TmNkTTZFYV9pbzRDamdiblNxMTJLcnYyNW53ODlqTEpJYXdXcVJhWmZ6OHRsVFZSVE1hcEpnRkhmeXJBYmxvR1FaZ2VMVHFPWm5rcmIwN003QUpOT1NwR3N4SFRYU09Od1NGTTVicXIyXzdwSFh1MU93Y3JtVTAzUWEwQ210WVJmYkRGNzdMeGNtamNFcWMxVVNOVWtzcTBubExEbkthYmdUclhHMzlWYll5bUF0RVAzSUJRZzI0cE9CSVBTdkVCWkhSTG9Wdl9MRXpscEEtdERpYVladVRELUVWY2ljM3gyWkxTSG1SS0l4OXFSQTlsTkV4YjZPeGVNZXN1SDROTndxU1F4dmZUSU9GcFFYWF9kcEZvc2NlN2d4NDF0Y1h5NVk5aGRtdTFIN0stVjk1U1F4ZGRWTDZRZWFyNlJqT0tnVXE0RDExSDNUeHZMQjZGczhCd0NjTU12Z19GbkZmV1hGZXR5S2tXSFZFZFBHZExDV2xyeUxPMGdXYU5Rc2M2eGZraEVZaVZXMWdoZzdkRFhDMGVQX0xmVVBFREhqODM0LXVWNngzUlUzaVZBT0xEZDlNQ05POFhZdS1zV0U?oc=5",
-      "summary": "Microsoft's former adviser to CEO Mat Velloso 'corrects' Satya Nadella on his statement that only 11 deve The Times of India",
+      "title": "\"I don't see the AI slop thing that everyone's talking about,\" says Microsoft's AI CEO, who built his own podcast app with Claude, not Copilot - Windows Latest",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcGtsVFIySzRmVGQxNzgtQWVsVzJDU2VmSFBEUy1UVUwyckpLeDNIOUNIeWEtejBUS2ItemxZSkRSVEE1U0RWdDV6RzA4S01URFNmdnY3YldiOXZQWVVfZDNidVpIbGdIQXBiLVkyOWtGa3NBS2loUXRJQmhiTVVtSlpfOXk4ZXpHRVFBVk4xWVdmNTc2NEh6cXdEM3RwbnNzM1pHaVk3d2pvWDREbHl0djVvUXlmc3VmZlVhNHczR09hQUJqM2M2c0x2UTROVDVIY09KODFGM2owNEo3RE4zSnNLNkI3MWttSHpoTThIWEFZRThPRU92czJtSV9Eb0VVbi1CMmdaRQ?oc=5",
+      "summary": "\"I don't see the AI slop thing that everyone's talking about,\" says Microsoft's AI CEO, who built his own podcast app with Claude, not Copilot Windows Latest",
       "badge": "new",
       "date": "2026-12-20"
     },
     {
       "company": "Microsoft",
-      "title": "\"I don't see the AI slop thing that everyone's talking about,\" says Microsoft's AI CEO, who built his own podcast app with Claude, not Copilot - Windows Latest",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcGtsVFIySzRmVGQxNzgtQWVsVzJDU2VmSFBEUy1UVUwyckpLeDNIOUNIeWEtejBUS2ItemxZSkRSVEE1U0RWdDV6RzA4S01URFNmdnY3YldiOXZQWVVfZDNidVpIbGdIQXBiLVkyOWtGa3NBS2loUXRJQmhiTVVtSlpfOXk4ZXpHRVFBVk4xWVdmNTc2NEh6cXdEM3RwbnNzM1pHaVk3d2pvWDREbHl0djVvUXlmc3VmZlVhNHczR09hQUJqM2M2c0x2UTROVDVIY09KODFGM2owNEo3RE4zSnNLNkI3MWttSHpoTThIWEFZRThPRU92czJtSV9Eb0VVbi1CMmdaRQ?oc=5",
-      "summary": "\"I don't see the AI slop thing that everyone's talking about,\" says Microsoft's AI CEO, who built his own podcast app with Claude, not Copilot Windows Latest",
+      "title": "Microsoft's former adviser to CEO Mat Velloso 'corrects' Satya Nadella on his statement that only 11 deve - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNRHlxY1NDZ2xBUzJtNFRqUDdxbklFM3BzNzFhWnJCX0ttemtwU0N2OFZwM29NanBuVDJpQWZCOXNfQUgwNUZqWlF0Ny0yNFdhT2VRQlF6WUVOUzlPRF94aU0yUmVvMWhheHhIdlRWU01xVmRvTy1tU1NHRGctOFpUQjNsUmw4QWx3MGVNcmVENnJ1UTM1emJ5WEEtQl83WDRScXRSTk1mTm5Ja0hVWXFCRHllM3dNR2tieWFzbVJkc3h3WWprNEJVRmhpVnJ5TURuRTliWjA5d0lfUjB0c1dKbkVDYlZON21DN3lSd1UxNmd0TkVVMDg5bmRKZTZQc0JOSnVPLWxnd1VpUF8xay13SHJMSk9Jc05pS2hjZXBGOENoaTIzZ1k0ZjQ5YlRuRFZ4R3lfZURtYTBJUGxpUmdKWTA0d2ZhNUFNVUNiekxkM3g5N2htRGZ5OFAxZHZTMUQ0ODgyNkJvVlVnRVZueDk4aUZtY0l0eW40WFh0UThyNzV3WnlEcjF3TVlzeThGZWlhT1pVaG5iTHNJbS13QUZTaS1OS0RwVGo2bHBFMGlaUzBCdHJmaFl3MVlpazNHZFdWaGfSAccDQVVfeXFMT1g3TmNkTTZFYV9pbzRDamdiblNxMTJLcnYyNW53ODlqTEpJYXdXcVJhWmZ6OHRsVFZSVE1hcEpnRkhmeXJBYmxvR1FaZ2VMVHFPWm5rcmIwN003QUpOT1NwR3N4SFRYU09Od1NGTTVicXIyXzdwSFh1MU93Y3JtVTAzUWEwQ210WVJmYkRGNzdMeGNtamNFcWMxVVNOVWtzcTBubExEbkthYmdUclhHMzlWYll5bUF0RVAzSUJRZzI0cE9CSVBTdkVCWkhSTG9Wdl9MRXpscEEtdERpYVladVRELUVWY2ljM3gyWkxTSG1SS0l4OXFSQTlsTkV4YjZPeGVNZXN1SDROTndxU1F4dmZUSU9GcFFYWF9kcEZvc2NlN2d4NDF0Y1h5NVk5aGRtdTFIN0stVjk1U1F4ZGRWTDZRZWFyNlJqT0tnVXE0RDExSDNUeHZMQjZGczhCd0NjTU12Z19GbkZmV1hGZXR5S2tXSFZFZFBHZExDV2xyeUxPMGdXYU5Rc2M2eGZraEVZaVZXMWdoZzdkRFhDMGVQX0xmVVBFREhqODM0LXVWNngzUlUzaVZBT0xEZDlNQ05POFhZdS1zV0U?oc=5",
+      "summary": "Microsoft's former adviser to CEO Mat Velloso 'corrects' Satya Nadella on his statement that only 11 deve The Times of India",
       "badge": "new",
       "date": "2026-12-20"
     },
@@ -294,14 +318,6 @@
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "url": "https://openai.com/business/customer-stories/qodo",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "badge": "new",
       "date": "2026-12-18"
     },
@@ -434,14 +450,6 @@
       "date": "2026-12-17"
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply - The Information",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjlIamhUWlNkdjh0bFluSW1iWU8wT3lzUlA0cHdUSnZjYk1hQ0VFdEw4WTFIeDBHQmJJdUtwbjZyOXlwLW5WYV9LbTgyMlpzZmUwVmcyOHNUR0QwSzUwR1BEZkpPbXpsZmZWRC0xbVVacGxtRVdobUI2dXA2aWJLdkliazRqRUhxdmpVNGlNYnZUUGRPaDZRUTBtMEZrR1U0U3c?oc=5",
-      "summary": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply The Information",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
       "company": "Apple",
       "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
       "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
@@ -502,14 +510,6 @@
       "title": "The redesigned Apple Health app is now available",
       "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
       "summary": "New health and fitness features and experiences are available today with iOS 27.3 and iPadOS 27.3 to support users throughout 2027 and beyond.",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "Meta",
-      "title": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can - Engadget",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEctYmtmUW1qLXV4WXEtYWpsM0hBaHh6Nm1FWUxUQlRMQm9tOFRFQ2VfODBzQk1ya2E5VnVxQ1JOR2RZWUdlcEdVMjJ5Q0Q4NmVyU3NFY0tERGVRQVFUeGtfTENFbjRyTUV4X2drbEdWUTNZcV9PSkhrVG94TTN6X1R2ekxkbURGUkJPWQ?oc=5",
-      "summary": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can Engadget",
       "badge": "new",
       "date": "2026-12-16"
     },
