@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-22T13:32:40Z",
+  "updated": "2026-12-22T22:41:38Z",
   "signals": [
+    {
+      "company": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "badge": "watch",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+      "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says Reuters",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
+      "summary": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds Financial Times",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Anthropic",
+      "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVENKMDlPQUJXaWxmM3ZUdzUwS3BtVzNwaldxd3dENGJkZWtMbndFVUJJbTZKYjJwTzljTDFHZnh4OTduNFpzcHVkYjBSSHkxdlRNcGJjdU5TMHpIbmlGU3VsX3UwcktxMG80WjY2emh4RFRaX1RSWTNZUkVtX1RyTVBvNUtXTnhXSDFQcExkeDRpeEItdEt6TDRGX1ZueFZ1bHRFQVVBN0VGanF3TFUyVGl0U0xJYU9UaF9xaw?oc=5",
+      "summary": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment Gizmodo",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+      "summary": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat CoinDesk",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
     {
       "company": "Anthropic",
       "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 - CNBC",
@@ -26,18 +82,18 @@
       "date": "2026-12-22"
     },
     {
-      "company": "Perplexity",
-      "title": "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXJwek5aSlZfX1Q3ZGY1VFpSeEFKSjFrSS1VN3NUNWduMVh6U094VWE3VzVScWFDSmJ2M1R6SWJuX0ZYczlleXZ4X0lzWGNmM0VQV1JUTk5Pczh1RWdrZnM4bGlTanhqR2FESmpxNTVIcTAtMTN4YmhyeTg3Nm9mQS1UWFNuVEhIMUlpUmNybUVaTEJvMnVnWmdYZnhMc255Sll4Tkt0azRRdF9ZU2wxY2tjaExxZ1FpRXU3d25QLUVCZw?oc=5",
-      "summary": "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth Bloomberg.com",
+      "company": "Microsoft",
+      "title": "Microsoft Edge will start prompting users to sync passwords with Copilot - TechSpot",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGtfcTZSdFduSmRBUzZrUFU4eXJoSktrZ0RDd0c4T1F1Zk45T3lXNnlPZ0oySUNPbUJVczRjRXI5OXBLSjJLVnFseW1RbTRRMEZldjlrNE92bUtwcFZ1SnNSdHhmQW95cHNEVEVXNWxLdmxVbjZ5TEF6eThPc0JQOWlFeFhVWUxkNGpxVl9hWjdPWUYtZ0ZpaXQ2Z002aDZtdXAw?oc=5",
+      "summary": "Microsoft Edge will start prompting users to sync passwords with Copilot TechSpot",
       "badge": "new",
       "date": "2026-12-22"
     },
     {
-      "company": "Perplexity",
-      "title": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? - Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTBXb3Fud3NkY1VKUXl1eFQ3T0dHZ2pNTktpczR6T3p5TFNyZEhKV2hVcktyOWxLSUszWDd2T0w1MV9Lei1GQUlVdGY1cnI1RkoxZUQtWDNUV082bllOcVlXVnR4T2RZTkUzdnZYOGRXM3NfMFA2Ml9sYUM0QUNycA?oc=5",
-      "summary": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? Cryptonews",
+      "company": "Microsoft",
+      "title": "In an AI-centric work world, what’s next for Microsoft Office? - GeekWire",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1ZjQXdBX3RHLTh0a0JyajhZWlZMb3JNZms1RVk4a0lEdmVUX0YxVFdIR2I3dGZ4cU9Wc3Z2SFB0VGpNSDVKcDkzLWZwN3BBS2JyQXdqMWgtUWtxSFh2OHdGb29kcmRBT094Um5GQllEb01WNzd5YXViSGJyUk1iYml2d1AyV2JvN2p1SzJyRVlXZWtq?oc=5",
+      "summary": "In an AI-centric work world, what’s next for Microsoft Office? GeekWire",
       "badge": "new",
       "date": "2026-12-22"
     },
@@ -90,6 +146,54 @@
       "date": "2026-12-22"
     },
     {
+      "company": "Perplexity",
+      "title": "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXJwek5aSlZfX1Q3ZGY1VFpSeEFKSjFrSS1VN3NUNWduMVh6U094VWE3VzVScWFDSmJ2M1R6SWJuX0ZYczlleXZ4X0lzWGNmM0VQV1JUTk5Pczh1RWdrZnM4bGlTanhqR2FESmpxNTVIcTAtMTN4YmhyeTg3Nm9mQS1UWFNuVEhIMUlpUmNybUVaTEJvMnVnWmdYZnhMc255Sll4Tkt0azRRdF9ZU2wxY2tjaExxZ1FpRXU3d25QLUVCZw?oc=5",
+      "summary": "Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth Bloomberg.com",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Basis Set: ‘no one cared’ about AI startups’ gross margins a year ago - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMk11YWw2OHN4SjRPSUgtdkt6Ul9qSWlEMU9GTXpTUkN2TGN3WklMQ09PdUNKNzZ0bjFicWFkY1FNYXR1Z0ljb183RkdyY3FHZ0RubUZLZS11d0ZSMjBacmFiQUNYSFVObGNSSDYyVWRWcXQ0RUN1NW5Ob01lT2w3bW5ORERGYTd4T3gxMzZ3RThtQ1pOVHlWWGVsUmpTTnZ5?oc=5",
+      "summary": "Basis Set: ‘no one cared’ about AI startups’ gross margins a year ago The Next Web",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Perplexity’s updated Search APIs win the speed round in Artificial Analysis’s test - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBDeWlaaXFLVFhXXzFSdVpFbEZOZENiQXByOGcxNHgzQ3hrQmdDRDRpLU80cUVSc0Mtc0RfaU1fcEFwQQ?oc=5",
+      "summary": "Perplexity’s updated Search APIs win the speed round in Artificial Analysis’s test Digg",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? - Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTBXb3Fud3NkY1VKUXl1eFQ3T0dHZ2pNTktpczR6T3p5TFNyZEhKV2hVcktyOWxLSUszWDd2T0w1MV9Lei1GQUlVdGY1cnI1RkoxZUQtWDNUV082bllOcVlXVnR4T2RZTkUzdnZYOGRXM3NfMFA2Ml9sYUM0QUNycA?oc=5",
+      "summary": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? Cryptonews",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta Muses can now talk to each other - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnNrSmNodjB1dVRoTVJuUFJSaUNZVW5seG1YTTE1dlFza2JOYV9LZDVHbVB1enA1UVNTdXdGLWhWbWR4aGRPbG9OZFhIYUxqOWFreWR6ZXBZN1pXSGlzXzJLNFpiVnZpS2oxTjAtZVRPaVJJZm5reS1IcEdVWG5xbQ?oc=5",
+      "summary": "Meta Muses can now talk to each other The Verge",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta Muse Charm Review: The AI Agent Device You Knew You Didn’t Need - CNET",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuUHRBWmh3Sjg3T2ptX1EyWFdjRE5lWE54NGJTWEdNS3RLMm1XakdTa3FEWnhyM1k4RUNaenU3VlIzZVRibUg3RGY5MGdUamRWNU5WcEV2QWJZQVdoZXlqYnp2elZoMEJNTTY1Y1BLOGNlbl9OMGJMRVcyVzhpaUU?oc=5",
+      "summary": "Meta Muse Charm Review: The AI Agent Device You Knew You Didn’t Need CNET",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
       "company": "OpenAI",
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
@@ -131,14 +235,6 @@
     },
     {
       "company": "Anthropic",
-      "title": "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5",
-      "summary": "Anthropic and OpenAI announce new models as safety debate intensifies CNBC Anthropic debuts new models with controversial restrictions on AI research The Verge Anthropic and OpenAI Launch New AI Model",
-      "badge": "hot",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Anthropic",
       "title": "Piloting a speed limit on AI self-improvement - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
       "summary": "Piloting a speed limit on AI self-improvement Anthropic",
@@ -147,57 +243,17 @@
     },
     {
       "company": "Anthropic",
-      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
-      "summary": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak Bloomberg.com",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
-      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic Anthropic and OpenAI announce new models as safety debate intensifies CNBC Anthropic updates Claude’s rules in move aimed at better policing",
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5",
+      "summary": "Anthropic and OpenAI announce new models as safety debate intensifies CNBC Anthropic debuts new models with controversial restrictions on AI research The Verge Anthropic and OpenAI Launch New AI Model",
       "badge": "hot",
       "date": "2026-12-21"
     },
     {
       "company": "Anthropic",
-      "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMTNGckhjVzhPWHJ2VDFIb05VYnZhYUxGT3BhZkdfZnZHUXI0bDhadlNyaC03WHFJVUdoUHZkei1xWGVtQVVWaDR5cEFGa1BnZ2ZsaGNNMjdDdnNMUUZjUzVsblozUERKVDRvQ2puU3ZVdkthREJ4Yk50UXhiMEk3dTlZYnhCOFNrQkdkaEpkc2FUemM2ejR6V0tyRHhFSHRPN3lycWktN19nM0JsaWw0Ql9iMkNOLUkyQzM0cEg0X0Qwb0k1SzVhT0pSc3k2ekhvbExNdjZ2emt2WEVhWnB0VGE0ZlQzUFVKNHpyelg5QVlUMDlqVWtIRFVxN3IxZTZHaG0wT3o5c21lZw?oc=5",
-      "summary": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027 The Motley Fool",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Anthropic",
-      "title": "This \"Smart\" AI Buy Gives Us SpaceX and Anthropic (With an 8.6% Dividend) - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGRVeGRnUkR4NXZqTEdFNEVYS3hWTVk1ejZ5SmRCQ0s2VDFRTm1GYnVLV0V1UE5hdHN3QWk0MFNzcG00MTBOZTEwY1ZPb3dUYngwQWpQZTdwWURPS1N1OG1ONHdQaHVGSERIb0l6ZHVucUxwMFVqbFJyV25acHU4QjJJdDRmSHZNR3NHZ2JwNA?oc=5",
-      "summary": "This \"Smart\" AI Buy Gives Us SpaceX and Anthropic (With an 8.6% Dividend) Nasdaq",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100 - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5",
-      "summary": "Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100 Barron's",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Perplexity",
-      "title": "OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXFnemY3aGF6eVRGb2RSWms1ZHRrMktISnFldEtWWE9CTGlkM2U2Q2I4ZWxEWWtaYjA5MjRfWTZJb0kwakEwUjIzRzR2UXl2SzJEWGtNX3pHOFVhZ3Bqc1hCWWZFNV93UEF4RUxxazduSnpLc0xvUl9USS1HcFZsb1BBNjF3cHRtZXpPeXBxR3dZR2lQVkF6WlBCY2w0R1RYZHhNaUJiY1E5bVlvMnhWZkY0dTAtd3h5ZGZWdGdyT0FTYXlHN0E?oc=5",
-      "summary": "OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots TechCrunch",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Perplexity",
-      "title": "SnapTrade Brings Brokerage Trading to Perplexity - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRERrS1RtdU95WndZMmRULWJySTNWby1pUmpCYWZ4YUl2T3l2OVpDb3RFa3lLdHFoQ3UxcFplNXU0cXdCNGZlbTVUWElxV1Z1X0t6Z1dha1gxRXJqZGV5UWtYUlloRk9tZ1hrU001akdvV2dBVE9ETVVhOW9HN0RzNjhVeHZWMG92cEU4bzFEZHY4Zm5KUU05SWNEeGpHQk1STXpWYk9aYw?oc=5",
-      "summary": "SnapTrade Brings Brokerage Trading to Perplexity The Detroit News",
+      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
+      "summary": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak Bloomberg.com",
       "badge": "new",
       "date": "2026-12-21"
     },
@@ -230,6 +286,22 @@
       "title": "Microsoft Stock (NASDAQ:MSFT) Gains amid Reports that Copilot is Handling On-Premises Systems - TipRanks",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMF9ybTNFdnUxRjFmSXlxaUJmRlZZZWplVGVaTFZxRlVKVk9tMm5MQmo3Zm9QWUJPYm5WaVl5WmhDaFc2ekRPMl83azVjQWtVd05DTlBIVDlKSW9VeE5IWW9JUWZhTkZxNllSVEhtWXRsbXN5c2Y1aHJGenA5MjJlZ3lhVk0zTWY5SU9YWUVTZzI3ZlpSR0pEbkNLSmxKcDJTak95R2kya1lWZmRKcWhVWFRHdUg2Vk4wQ3R0Mg?oc=5",
       "summary": "Microsoft Stock (NASDAQ:MSFT) Gains amid Reports that Copilot is Handling On-Premises Systems TipRanks",
+      "badge": "new",
+      "date": "2026-12-21"
+    },
+    {
+      "company": "Perplexity",
+      "title": "OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXFnemY3aGF6eVRGb2RSWms1ZHRrMktISnFldEtWWE9CTGlkM2U2Q2I4ZWxEWWtaYjA5MjRfWTZJb0kwakEwUjIzRzR2UXl2SzJEWGtNX3pHOFVhZ3Bqc1hCWWZFNV93UEF4RUxxazduSnpLc0xvUl9USS1HcFZsb1BBNjF3cHRtZXpPeXBxR3dZR2lQVkF6WlBCY2w0R1RYZHhNaUJiY1E5bVlvMnhWZkY0dTAtd3h5ZGZWdGdyT0FTYXlHN0E?oc=5",
+      "summary": "OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots TechCrunch",
+      "badge": "new",
+      "date": "2026-12-21"
+    },
+    {
+      "company": "Perplexity",
+      "title": "SnapTrade Brings Brokerage Trading to Perplexity - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRERrS1RtdU95WndZMmRULWJySTNWby1pUmpCYWZ4YUl2T3l2OVpDb3RFa3lLdHFoQ3UxcFplNXU0cXdCNGZlbTVUWElxV1Z1X0t6Z1dha1gxRXJqZGV5UWtYUlloRk9tZ1hrU001akdvV2dBVE9ETVVhOW9HN0RzNjhVeHZWMG92cEU4bzFEZHY4Zm5KUU05SWNEeGpHQk1STXpWYk9aYw?oc=5",
+      "summary": "SnapTrade Brings Brokerage Trading to Perplexity The Detroit News",
       "badge": "new",
       "date": "2026-12-21"
     },
@@ -330,62 +402,6 @@
       "date": "2026-12-18"
     },
     {
-      "company": "OpenAI",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "badge": "hot",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "OpenAI",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "OpenAI",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Is Perplexity AI Free? Yes, but the Free Plan Gets 3 Pro Searches a Day - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yYVVra3FKcm9LbXhxSWFkRkRIYi1nblBtSVVSay1JMUg5UnBKemJrd2VvNmNQaGV0dXg2aXBmME1vLTRndEg0YldYNmRGUHNjR3Qydw?oc=5",
-      "summary": "Is Perplexity AI Free? Yes, but the Free Plan Gets 3 Pro Searches a Day Fello AI",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Perplexity's new agent collaborates with a medley of models - The Register",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclllY2RiY3JrdTlKcEZrVVFCaDJqaGRmcFAxUS0xX1F4WWNiNWduajF6SUUtX1dxTVNxV1NmTWN0ekpHTEF3cUZHUWVoaWxGN1JvZlBUOUg2THViN1RtNzY3RVB3aWp2LV9RUllFUnpOc2RoOHh5UEtGZjZiUTZ6UEx0SW94OVZmRTM4aU81UVMtc0NNdk05QXJPVktNUUpHVzJkQ2pGXzlBUzRzRnNaVll2TDkwdw?oc=5",
-      "summary": "Perplexity's new agent collaborates with a medley of models The Register",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Testing gaps in new AI security models - VentureBeat",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVl4bjZiTXBBMUVJbFo3TmtrclMwQ1ZpeWtkVElyRURQSjY1R0lBbVFuWXVUN3EyMUhvNDVyVnBSalJXWXB1Ny1IekhoQjIzMnM4SHBLSGp5d25PeHFsSmItQ000ZzdUTjBJSHlOcmUtM0JRNURTUDlkcF9ITU0zZkZWRElnRnpHV1lQSHN3YVVtckRkaS1xQ3BZalFPQnFsYU5FQ2E5aTJicHowTk5lWnFyS3lkODhXbHE1VHBNSE45SkpLTzJnRmlIeGtMOXJOd0d3bzBMYmJJMnJHMk0zZGpmWHNxSlQtMFdTSEZHdmV6eFRfcElQWQ?oc=5",
-      "summary": "Testing gaps in new AI security models VentureBeat",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Perplexity AI Wants Immediate Appeal Of Agent Access Ruling - Mealey's",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT0x3THFJdkpnS2VBNDEtOHZ3X01ISk9Wb2xjOFM1S2ZkRnBpVVotVzNrcHFKQ0JqQkFvSkJRbjd3MjB2WG1RTzFzSWJuenVWYV9pV3RWdDJOV3R5MGk2ZkhGWlhiTV9kaEhwZkJUWUgxMG1PU3djbjJBaERtdThCS1FrZlRSTnlpRVI4eFFvOVNLMWdjdU0wOG5EbGJLbW9TYXhtSE5jc1U3M2pVZzh1ejM1LU9QRkF2bjRpLTQ0aldRTjAyZjg0S3ZxRGItSzVFdlBUNGEzb9IBYkFVX3lxTE5SdjZIbUo0Y2VmTGF2aEtzNmRLbW5mQUc4MG0yb2VQdUpHc01pSFI5eVBRTmR6Z21TUWMzSVBveWYwY1Q0dDY1dGVveDNBQnNvQ25XM3ZIeEJnMVJQT3hGazZB?oc=5",
-      "summary": "Perplexity AI Wants Immediate Appeal Of Agent Access Ruling Mealey's",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
       "company": "Google",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -402,18 +418,18 @@
       "date": "2026-12-18"
     },
     {
-      "company": "Microsoft",
-      "title": "“11 people did not build Microsoft Copilot Cowork,” counters Satya Nadella’s ex-adviser, as Microsoft’s own blog says “many employees have contributed” - Windows Latest",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbnNvcmVKQUNjM2RveXZIRG5ZMGYtU1pnNWNPUW1PTDNJcWt3MHlXMXdxXy10cmxjcjVFYU5tVFNmNkR1dEdjZkdWVjZIS1NwUFc0QmpYUE82TGtDV2xrWU9xUUVXclFNTTZPSmo5VzJkXzFYT1o2QWFXTmhuRE9WbEVuTVprU2txZjBwcjl6T3hMTDMzMUJJS0lfeVVDc1UwVm9xekpjUHNMMjFKeTBuT1NSYWJuZ0dfTU5VbDhaYVpqZWlNQXpCcmdJMEVCOTRDY2J6WnV1TXZyU0VkZU51N092Z05sUWF1R1Y2SXFGLVhfMEpldkdIUmJfUGQwOUEzN3BTckhfTm1NajFhUnV6WG5IRQ?oc=5",
-      "summary": "“11 people did not build Microsoft Copilot Cowork,” counters Satya Nadella’s ex-adviser, as Microsoft’s own blog says “many employees have contributed” Windows Latest",
+      "company": "Perplexity",
+      "title": "Is Perplexity AI Free? Yes, but the Free Plan Gets 3 Pro Searches a Day - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yYVVra3FKcm9LbXhxSWFkRkRIYi1nblBtSVVSay1JMUg5UnBKemJrd2VvNmNQaGV0dXg2aXBmME1vLTRndEg0YldYNmRGUHNjR3Qydw?oc=5",
+      "summary": "Is Perplexity AI Free? Yes, but the Free Plan Gets 3 Pro Searches a Day Fello AI",
       "badge": "new",
       "date": "2026-12-18"
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2F6dGhDeTg2YU01bklieXVYcFJfeWRQRG9FbUMwRUJvZ1hmNnI2d1hBRnpLRTZiaTRwallTdzN2WUwzQXlTbEoySjR2b2F5cm1RN3IzUDNtbkRZQmE3VFBIVHZuZXhOQk9JNzRSb00zWjhFTkpZRkJueFQ2dlJkUTdxcHlMaDhlamdsTmFadFkzZ2MtdlVkbVdkOHdLTWpkUXcyWVY4RXZ2R1I0bzA5cjN5aWpHbFdfbHVZMWJQbUNSRmtFU3JfS0h2Wl9yWHBnZzhoMkFERHdRQzU5azVqNGtEblF2WmhXcVlWc2gzU1Mxa3VV?oc=5",
-      "summary": "Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third Benzinga",
+      "company": "Perplexity",
+      "title": "Perplexity's new agent collaborates with a medley of models - The Register",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclllY2RiY3JrdTlKcEZrVVFCaDJqaGRmcFAxUS0xX1F4WWNiNWduajF6SUUtX1dxTVNxV1NmTWN0ekpHTEF3cUZHUWVoaWxGN1JvZlBUOUg2THViN1RtNzY3RVB3aWp2LV9RUllFUnpOc2RoOHh5UEtGZjZiUTZ6UEx0SW94OVZmRTM4aU81UVMtc0NNdk05QXJPVktNUUpHVzJkQ2pGXzlBUzRzRnNaVll2TDkwdw?oc=5",
+      "summary": "Perplexity's new agent collaborates with a medley of models The Register",
       "badge": "new",
       "date": "2026-12-18"
     },
@@ -470,22 +486,6 @@
       "title": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion - Fortune",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFliXzdrZ0ltMXdRQ2Y2bnk1Sl9VNnFwemRqbDdyVEphRlhJMDY1SEJWekFWOF93czdZaE82SEdPSzFKT1IwZFJqNVBrSmdaZzdIQ2tpQ2RfSnlaSFFwUlptT3pBeWFFRmJRYlp3R1FCbWNBUE13OHVTV0RNVkhUTmZQR2duZWM?oc=5",
       "summary": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion Fortune",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJCSms5ZEJJMjZqSVJPVmM1YkdhT29yZFhIaEMtWmxYbHRaZDYtRWJLUUM4YWdDMEN6VDBmdzUwVnJoYUlWZk1KQ1FTZzZzckg0YjItWGZSb0I4N1RiQm1vS2o3OWM5cGZSbXJ0WDNuX2t3TE9aRmNxb3pZaXZtWDd4WV9jejRDaGJUcktQNTBHSjN5NVdaS1FCQnRZcmV1QnZwTFYxOTQ?oc=5",
-      "summary": "Meta’s Muse can now make images and videos, so brace for holiday AI slop TechCrunch",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40 - VentureBeat",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM1FiNTF0T1JHOFpiZDY2d2NlUVNLcEJVNDFFeHJ0Z0dobDk3QVFZY29MN0ZfV2lPTFlXRl85bjhmb2sxbkk5dFRmQjBLN1VqZllsMHNfaWYwYXBZU0FZT09KYTBqRmlrTnNTNmhnYmp6MF9GU1BNWldiMFJwSVZKVXEwbEdjZURtb1pCd0lpcVlPR2RnTTlRZGpPQ0tUYndRbGNmejlTYWJwcmVqUHg4OW9sdU82d0J6b0REdE9HTmJPYTNLUEtxeWxNcDJZNTh4X0RON1FDZ0JGWEo3ZTJWQzl6c2twZw?oc=5",
-      "summary": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40 VentureBeat",
       "badge": "new",
       "date": "2026-12-17"
     },
