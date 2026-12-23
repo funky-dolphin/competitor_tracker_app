@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-22T22:41:38Z",
+  "updated": "2026-12-23T04:30:30Z",
   "signals": [
+    {
+      "company": "Apple",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "badge": "new",
+      "date": "2026-12-23"
+    },
+    {
+      "company": "Apple",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "badge": "watch",
+      "date": "2026-12-23"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Home Collection available starting today",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+      "badge": "new",
+      "date": "2026-12-23"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music introduces Selfie Sing",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+      "badge": "hot",
+      "date": "2026-12-23"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-23"
+    },
     {
       "company": "OpenAI",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -27,6 +67,38 @@
     },
     {
       "company": "Anthropic",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METR",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocEhOVWlLOTB6WUcyUzB6ckxnRTZEeEsyRDQ4RUlOQklXSGJWY2U3cjk5eEthWGx5dk5MSUpQeERoT3hIWHhxc3ZwNWZEa28tbmI0OUVrMjg0cXFyRUdyNDR3Tll4WVRoSU1jbTBqcw?oc=5",
+      "summary": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems METR",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+      "summary": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat CoinDesk",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+      "summary": "Bitcoin rallies after Anthropic research appears to temper quantum jitters CNBC",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXV6M2hvelNIN2RTUC1PSVJTSTYtMEhZcGd3S0JqTWVoUTlqNUZTMlU5VDlBSjJfZUh0TXZpRGtHNnBWMVVDeExGVENiUFhYQzFQb3otR21MS29fVjJIeS1mRzRTNk1aXzNRTndSWTdyX1NLcnltX0FBaWdnVnpKQ3pveTBBT2tjY2l3ekExWVVHY2hEeHVDMGZyRER2UQ?oc=5",
+      "summary": "Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design Yahoo Finance",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Anthropic",
       "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
       "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says Reuters",
@@ -46,14 +118,6 @@
       "title": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment - Gizmodo",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVENKMDlPQUJXaWxmM3ZUdzUwS3BtVzNwaldxd3dENGJkZWtMbndFVUJJbTZKYjJwTzljTDFHZnh4OTduNFpzcHVkYjBSSHkxdlRNcGJjdU5TMHpIbmlGU3VsX3UwcktxMG80WjY2emh4RFRaX1RSWTNZUkVtX1RyTVBvNUtXTnhXSDFQcExkeDRpeEItdEt6TDRGX1ZueFZ1bHRFQVVBN0VGanF3TFUyVGl0U0xJYU9UaF9xaw?oc=5",
       "summary": "AI Safety Watchdog Warns Humans Cannot Fully Account for All the Risks of AI Misalignment Gizmodo",
-      "badge": "new",
-      "date": "2026-12-22"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
-      "summary": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat CoinDesk",
       "badge": "new",
       "date": "2026-12-22"
     },
@@ -99,6 +163,14 @@
     },
     {
       "company": "Microsoft",
+      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft - ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NT3JZOVAxenh3Q1NVQ25HOVVFSmhGSTVmTHBCWldveFJjczcxV0VFYUVGQjVOY25uU3ZMTzJSd2M4c2xJeFprWDVncDVIRzBsZWYxSDFMMzNta0pMTFRqS1czMFpzaURpWUVOaGZteWtycE42QmY0V2x2TUtkM1E?oc=5",
+      "summary": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft ZDNET",
+      "badge": "new",
+      "date": "2026-12-22"
+    },
+    {
+      "company": "Microsoft",
       "title": "How To Create Stunning Christmas Photos Using AI: 10 Best Prompts You Must Try - NDTV",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUNHdnJ0Z2g0bE1IMDJ5Y2g3UEdCeDhSNy1nX25zeVJHRU5LMFNEMldoSnF4X1RvaFlQWjVnSlRBNGJWMC1PS19hbGk2ZEhOcHVLeS00Nk5zT1QyZGlRdjBLNS1hVDRXWDhtVUU1eHdtLUdsbEd3VjdEZXlxZ3Y2U3JmdTVMREJYS2x4a3FVRElBUnlYczZpRUt5TjJBYzV4YWY5Ym5DeTdPV3JjN2ljaGx0WmHSAbwBQVVfeXFMTWYxRFl2eDJXRXBQdVMtS3hpdGtJVVkwSUJvMVlfM295dVRYejAxdmlxZ0dpYkJIU0lJM1JHM2U1cXF5WGNTcWNhbHJzSlU4aUI5SW83bW5lRWJmMzdEck1vNXJqVnRJU2puZTJoenVSSWVIVTZBNG9QeEswc2JHOGpZVWxkMXpNYlhYZkZ3VjN1NHBXZzZGUG9OUDVGZHE1VHc1TmtBY3BKZEJPTlI3VHhOZjVtTnNtNko5cjg?oc=5",
       "summary": "How To Create Stunning Christmas Photos Using AI: 10 Best Prompts You Must Try NDTV",
@@ -106,42 +178,10 @@
       "date": "2026-12-22"
     },
     {
-      "company": "Apple",
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
-      "badge": "new",
-      "date": "2026-12-22"
-    },
-    {
-      "company": "Apple",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-      "badge": "watch",
-      "date": "2026-12-22"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Home Collection available starting today",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
-      "badge": "new",
-      "date": "2026-12-22"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music introduces Selfie Sing",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
-      "badge": "hot",
-      "date": "2026-12-22"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple begins Mac mini final assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "company": "Perplexity",
+      "title": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? - Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTBXb3Fud3NkY1VKUXl1eFQ3T0dHZ2pNTktpczR6T3p5TFNyZEhKV2hVcktyOWxLSUszWDd2T0w1MV9Lei1GQUlVdGY1cnI1RkoxZUQtWDNUV082bllOcVlXVnR4T2RZTkUzdnZYOGRXM3NfMFA2Ml9sYUM0QUNycA?oc=5",
+      "summary": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? Cryptonews",
       "badge": "new",
       "date": "2026-12-22"
     },
@@ -170,18 +210,18 @@
       "date": "2026-12-22"
     },
     {
-      "company": "Perplexity",
-      "title": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? - Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTBXb3Fud3NkY1VKUXl1eFQ3T0dHZ2pNTktpczR6T3p5TFNyZEhKV2hVcktyOWxLSUszWDd2T0w1MV9Lei1GQUlVdGY1cnI1RkoxZUQtWDNUV082bllOcVlXVnR4T2RZTkUzdnZYOGRXM3NfMFA2Ml9sYUM0QUNycA?oc=5",
-      "summary": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? Cryptonews",
+      "company": "Meta",
+      "title": "Meta Muses can now talk to each other - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnNrSmNodjB1dVRoTVJuUFJSaUNZVW5seG1YTTE1dlFza2JOYV9LZDVHbVB1enA1UVNTdXdGLWhWbWR4aGRPbG9OZFhIYUxqOWFreWR6ZXBZN1pXSGlzXzJLNFpiVnZpS2oxTjAtZVRPaVJJZm5reS1IcEdVWG5xbQ?oc=5",
+      "summary": "Meta Muses can now talk to each other The Verge",
       "badge": "new",
       "date": "2026-12-22"
     },
     {
       "company": "Meta",
-      "title": "Meta Muses can now talk to each other - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnNrSmNodjB1dVRoTVJuUFJSaUNZVW5seG1YTTE1dlFza2JOYV9LZDVHbVB1enA1UVNTdXdGLWhWbWR4aGRPbG9OZFhIYUxqOWFreWR6ZXBZN1pXSGlzXzJLNFpiVnZpS2oxTjAtZVRPaVJJZm5reS1IcEdVWG5xbQ?oc=5",
-      "summary": "Meta Muses can now talk to each other The Verge",
+      "title": "Meta’s Muse AI Agent Is About to Get Even Creepier With Targeted Ads - CNET",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcjBxaWJDZnpmaU1icGp5MDZ5bVNvcXNEZDJSWFJXVmxfaUZIc21fU2VQZVhoZmlWaE1PMGZadGdja1dRRDl0Wjc1YUxXajdHRTh0VWVlUnhvSjBadDNPNHM0NDRKYWNXQnRKNDhEU2IwYVFNS0NwdVNYOVBaZF9lSQ?oc=5",
+      "summary": "Meta’s Muse AI Agent Is About to Get Even Creepier With Targeted Ads CNET",
       "badge": "new",
       "date": "2026-12-22"
     },
@@ -234,30 +274,6 @@
       "date": "2026-12-21"
     },
     {
-      "company": "Anthropic",
-      "title": "Piloting a speed limit on AI self-improvement - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
-      "summary": "Piloting a speed limit on AI self-improvement Anthropic",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5",
-      "summary": "Anthropic and OpenAI announce new models as safety debate intensifies CNBC Anthropic debuts new models with controversial restrictions on AI research The Verge Anthropic and OpenAI Launch New AI Model",
-      "badge": "hot",
-      "date": "2026-12-21"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
-      "summary": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak Bloomberg.com",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
       "company": "Google",
       "title": "70 of our most helpful tips and prompts of 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -267,17 +283,17 @@
     },
     {
       "company": "Microsoft",
-      "title": "Copilot users have until December 31 to save their old chats: Act now - Windows Central",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakJQMTk4SERJUk9kN0xodnFHWC1TS2l4SmhxNHZSR3N3MGQ3blNDZjUzM3pZd1NsbU5XYTkxOVFfSGF6UUlVZWExTjVGcU9ZZlFlY2VvUkhkNllsTGt4Y3BDb0tYZlBEM2kzZ3hVZjZ6V3lkZHUycmNMeFBpVDdhYTJzMDh5U3dxWTRURWs5bVFZTlo2M2FyQXdycDBkZkhjdzQ0Z2hFZUQyeEt3T2Y1azBidGF6SmFRdm9ObmVMRQ?oc=5",
-      "summary": "Copilot users have until December 31 to save their old chats: Act now Windows Central",
+      "title": "Microsoft will ask you to voluntarily sync your passwords and browsing history to Copilot for Windows 11 from January, if you use Edge - Windows Latest",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWHEtdHY2dXBzak1nWHoyUS1VUmZkN2tvX2xwazN6cHViMVU4MDJhQU5MU0FLeDlrcW54Zkd5OVNLRFp0TzZhQWNsYm1pY2R4eTYxeGlRcURsOHRwTDkxMExETGVJbHNFV1l0dmYtaWRaWXk0YlV2V1ZPOE5MeExPX0hKWGVBR3R3OWR6Z2NVSGl1Y1RFTDVlSWZkZmRtTWhqc0lLTUxaVnp4bXo4V2NmajhIYmotbXhDYUc4ZVVzVDR1SUZIeGRCZ3JKQTZveUVCRW5IS2JkZEp0YUdWWkZzRWxvOWNjV3lQTDN3NlVSTjF2aWluRDBwRy1YWDFiWVRnTDA2SUFn?oc=5",
+      "summary": "Microsoft will ask you to voluntarily sync your passwords and browsing history to Copilot for Windows 11 from January, if you use Edge Windows Latest",
       "badge": "new",
       "date": "2026-12-21"
     },
     {
       "company": "Microsoft",
-      "title": "Microsoft will ask you to voluntarily sync your passwords and browsing history to Copilot for Windows 11 from January, if you use Edge - Windows Latest",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWHEtdHY2dXBzak1nWHoyUS1VUmZkN2tvX2xwazN6cHViMVU4MDJhQU5MU0FLeDlrcW54Zkd5OVNLRFp0TzZhQWNsYm1pY2R4eTYxeGlRcURsOHRwTDkxMExETGVJbHNFV1l0dmYtaWRaWXk0YlV2V1ZPOE5MeExPX0hKWGVBR3R3OWR6Z2NVSGl1Y1RFTDVlSWZkZmRtTWhqc0lLTUxaVnp4bXo4V2NmajhIYmotbXhDYUc4ZVVzVDR1SUZIeGRCZ3JKQTZveUVCRW5IS2JkZEp0YUdWWkZzRWxvOWNjV3lQTDN3NlVSTjF2aWluRDBwRy1YWDFiWVRnTDA2SUFn?oc=5",
-      "summary": "Microsoft will ask you to voluntarily sync your passwords and browsing history to Copilot for Windows 11 from January, if you use Edge Windows Latest",
+      "title": "Copilot users have until December 31 to save their old chats: Act now - Windows Central",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakJQMTk4SERJUk9kN0xodnFHWC1TS2l4SmhxNHZSR3N3MGQ3blNDZjUzM3pZd1NsbU5XYTkxOVFfSGF6UUlVZWExTjVGcU9ZZlFlY2VvUkhkNllsTGt4Y3BDb0tYZlBEM2kzZ3hVZjZ6V3lkZHUycmNMeFBpVDdhYTJzMDh5U3dxWTRURWs5bVFZTlo2M2FyQXdycDBkZkhjdzQ0Z2hFZUQyeEt3T2Y1azBidGF6SmFRdm9ObmVMRQ?oc=5",
+      "summary": "Copilot users have until December 31 to save their old chats: Act now Windows Central",
       "badge": "new",
       "date": "2026-12-21"
     },
@@ -410,22 +426,6 @@
       "date": "2026-12-18"
     },
     {
-      "company": "Microsoft",
-      "title": "Microsoft is rewriting its decades-old Windows tools in Rust with AI, so why are Teams, Outlook and Copilot still web apps? - Windows Latest",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREh0N19ZTks3aVNTUzZFcUotVUtXMW1wRUg5Y1UwbW0tbmhFcmxISE15LXZlQ1dTQVFKUFJhSkVRSDhPbVEweUNGaGpPUElkWWdGQTBoVmhoS3Nsb1FsemdWbGZKOUNnYjY1WDZDYW9UVDNUdXJhOUptWkdNNmMwTTkxQ0ZILVpjdVhlN3IwRy1kRHN4LWVHTEtHV05rYnN0eDhMQ0IxZzNXNy00NUdueGpUcmxsNkg0eVdSaHhtVTNOOEkwRS02b05nc0tNNTdTenVTRUdWYXFCWWFHUzd0d3NxTVlFQ1hxQXJHUXN5WEdXU1pW?oc=5",
-      "summary": "Microsoft is rewriting its decades-old Windows tools in Rust with AI, so why are Teams, Outlook and Copilot still web apps? Windows Latest",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Is Perplexity AI Free? Yes, but the Free Plan Gets 3 Pro Searches a Day - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yYVVra3FKcm9LbXhxSWFkRkRIYi1nblBtSVVSay1JMUg5UnBKemJrd2VvNmNQaGV0dXg2aXBmME1vLTRndEg0YldYNmRGUHNjR3Qydw?oc=5",
-      "summary": "Is Perplexity AI Free? Yes, but the Free Plan Gets 3 Pro Searches a Day Fello AI",
-      "badge": "new",
-      "date": "2026-12-18"
-    },
-    {
       "company": "Perplexity",
       "title": "Perplexity's new agent collaborates with a medley of models - The Register",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclllY2RiY3JrdTlKcEZrVVFCaDJqaGRmcFAxUS0xX1F4WWNiNWduajF6SUUtX1dxTVNxV1NmTWN0ekpHTEF3cUZHUWVoaWxGN1JvZlBUOUg2THViN1RtNzY3RVB3aWp2LV9RUllFUnpOc2RoOHh5UEtGZjZiUTZ6UEx0SW94OVZmRTM4aU81UVMtc0NNdk05QXJPVktNUUpHVzJkQ2pGXzlBUzRzRnNaVll2TDkwdw?oc=5",
@@ -474,18 +474,18 @@
       "date": "2026-12-17"
     },
     {
-      "company": "Meta",
-      "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5",
-      "summary": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device The New York Times",
+      "company": "Perplexity",
+      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection - MarkTechPost",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEJoRjhJdm9vY3FjaU9JSUVxNHBzWHJ2eFAwb0JuYmI3a3RUQjJvOHliU0hCOU43alpwanczeDdkU3hydnZDckRzTU1IVG44bC10TVFBN21FaGJqOXp5Q1ZqNkxleVIzN0tSYXZGWTNXSnk3MHpQWHpTNVZzTDhGeVF4WnpiaGh3ZDdWZ29sdUZ0aXF6aFpYNUNSWdIBmwFBVV95cUxOSEJoRjhJdm9vY3FjaU9JSUVxNHBzWHJ2eFAwb0JuYmI3a3RUQjJvOHliU0hCOU43alpwanczeDdkU3hydnZDckRzTU1IVG44bC10TVFBN21FaGJqOXp5Q1ZqNkxleVIzN0tSYXZGWTNXSnk3MHpQWHpTNVZzTDhGeVF4WnpiaGh3ZDdWZ29sdUZ0aXF6aFpYNUNSWQ?oc=5",
+      "summary": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection MarkTechPost",
       "badge": "new",
       "date": "2026-12-17"
     },
     {
       "company": "Meta",
-      "title": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFliXzdrZ0ltMXdRQ2Y2bnk1Sl9VNnFwemRqbDdyVEphRlhJMDY1SEJWekFWOF93czdZaE82SEdPSzFKT1IwZFJqNVBrSmdaZzdIQ2tpQ2RfSnlaSFFwUlptT3pBeWFFRmJRYlp3R1FCbWNBUE13OHVTV0RNVkhUTmZQR2duZWM?oc=5",
-      "summary": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion Fortune",
+      "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5",
+      "summary": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device The New York Times",
       "badge": "new",
       "date": "2026-12-17"
     },
