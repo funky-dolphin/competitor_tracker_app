@@ -1,11 +1,19 @@
 {
-  "updated": "2026-12-26T04:15:28Z",
+  "updated": "2026-12-26T12:18:00Z",
   "signals": [
     {
       "company": "Anthropic",
-      "title": "Anthropic Researcher Says AI Found a Nuclear Test in Old Apollo 8 Photos - Gizmodo",
+      "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? - Gizmodo",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSGZ5Ty1xenN3d25PazUzSEZsZTdsdFROM2VNLWhtbENpSkljeTBTMk5ZZUNSWndFUFNiWlAyYnZnbGF4aEJibHVVc2ZfZldtWjZ5cUU3TF80RmtrTkZDY3lLNDlBUUJ5ZGZZTG4zYVZRX3JzdUx5eWZEY2tobU5RTjBnTUdsTDBuTS10RlJXbGtVVjJjcEFadHJOVUszUUVPbEw4ajJNaFVsZHdnaWc?oc=5",
-      "summary": "Anthropic Researcher Says AI Found a Nuclear Test in Old Apollo 8 Photos Gizmodo",
+      "summary": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968? Gizmodo",
+      "badge": "new",
+      "date": "2026-12-26"
+    },
+    {
+      "company": "Anthropic",
+      "title": "In Memoriam: We lost a world without rogue AI - Morning Brew",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2pFc3NtbnlhdWMyR2xLT21yWmVWUDRWYXktQ1NPaVVVdXM2LXlRVktaTGJYVFJ3VnVJWDJPY0g5N20tMGlOTUUwbTZzUWJUQW9QSFpDaGJLNXJ6NURWdWJpNGs4OWVmX0hsTWFZLXJubjI0NnhST0VUSzRGSU1HVDJHVDFBUGs?oc=5",
+      "summary": "In Memoriam: We lost a world without rogue AI Morning Brew",
       "badge": "new",
       "date": "2026-12-26"
     },
@@ -46,6 +54,14 @@
       "title": "Apple begins Mac mini final assembly in Houston",
       "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
       "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-26"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Perplexity Predicts Bitcoin Bull Run to $150,000 - Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzhHbURfRWNhaG9PaDhoTmRqUEVCSUZpRE4tbkdVVDBjdmQyTm5lQlJ4SHNKYjVveGF2ZnlndTZHZGN5X3ZBVHVEZ0ZWbzFYQ1JEbkkwX2dyNkhHbktJYTBJRHQ3dU1DZWcyZTRpZ3FlLVYwV2w0aW5HR1JHTlVEV3JhUlRDSjNCcmtB?oc=5",
+      "summary": "Perplexity Predicts Bitcoin Bull Run to $150,000 Cryptonews",
       "badge": "new",
       "date": "2026-12-26"
     },
@@ -110,14 +126,6 @@
       "title": "OpenAI CEO Sam Altman calls for new federal AI agency, warns of 'urgent moment' - Fox News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWjliYUdLREtNYTVWTU95ZTY5M3RkMlRTc0Z3Sjc1RVBrbTJsOEZqQVhZdWpvcE5SQUR1aUZkYi0wSDJPLWRVckk1QUxXTVFXUS11eFc2aXdUdmJJOUhFdE5sc0VLa0JlMFRRZUNyU0Rld1hxZDBzNzVRVWhGRVRXcjVwVERGNHdhMjRjTG9Wcw?oc=5",
       "summary": "OpenAI CEO Sam Altman calls for new federal AI agency, warns of 'urgent moment' Fox News",
-      "badge": "new",
-      "date": "2026-12-24"
-    },
-    {
-      "company": "Anthropic",
-      "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
-      "summary": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence The Washington Post",
       "badge": "new",
       "date": "2026-12-24"
     },
@@ -211,17 +219,17 @@
     },
     {
       "company": "Meta",
-      "title": "Meta Brings Smart AI Glasses Below No-Name Sunglasses Pricing With Its Record Low Ray-Ban Headliner (Gen 2) - Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdG5EVGxZUU91V2ZILVBwUndFNXVTcDM1Q1V3TnFZbkZ4R3VoeVZlbkVCNlYtUzBzQm1UbWtqR1pVR0RZc2xTdzB2dUJHYjlDU1NzU1RtWHprYzNycG5oa3lZdVhtVUhHamhzYk9BVkxzc0ZLLXpONUVEcngxeF9vZUdaWDBtR3VNV1k5LTBJSVNOUU5mbnNvaHhUN0NfLVEyejVoWXQtOVc0M2I1di1YcDBTeFFaT2hYazJodElROXR3WDYyNnRQM0QydVdnYzdoQXc?oc=5",
-      "summary": "Meta Brings Smart AI Glasses Below No-Name Sunglasses Pricing With Its Record Low Ray-Ban Headliner (Gen 2) Gizmodo",
+      "title": "Meta introduces white paper series exploring AI for marketers - Social Media Today",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU01TMHJ5MW03bHFVUlRmV1BadDhRV255YTNHU3dDWkRvdkxhYjBQRjBpRVNLU1BfWXhBc0d3SkVGbkF3dGxocVBNZi1VX2NCU21yaFFRaGN4NXk5RGU5elBtbGNMSnJzR1AyM2w3WS01MDdEOHBfNDhkOEhMaDJGQ0tFRlJWZjRUZVZEWDJqRGpnUTBlbzZBOWxLWmpMNjRsVm53TWxpaXdvUQ?oc=5",
+      "summary": "Meta introduces white paper series exploring AI for marketers Social Media Today",
       "badge": "new",
       "date": "2026-12-23"
     },
     {
       "company": "Meta",
-      "title": "Meta introduces white paper series exploring AI for marketers - Social Media Today",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU01TMHJ5MW03bHFVUlRmV1BadDhRV255YTNHU3dDWkRvdkxhYjBQRjBpRVNLU1BfWXhBc0d3SkVGbkF3dGxocVBNZi1VX2NCU21yaFFRaGN4NXk5RGU5elBtbGNMSnJzR1AyM2w3WS01MDdEOHBfNDhkOEhMaDJGQ0tFRlJWZjRUZVZEWDJqRGpnUTBlbzZBOWxLWmpMNjRsVm53TWxpaXdvUQ?oc=5",
-      "summary": "Meta introduces white paper series exploring AI for marketers Social Media Today",
+      "title": "Meta Brings Smart AI Glasses Below No-Name Sunglasses Pricing With Its Record Low Ray-Ban Headliner (Gen 2) - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdG5EVGxZUU91V2ZILVBwUndFNXVTcDM1Q1V3TnFZbkZ4R3VoeVZlbkVCNlYtUzBzQm1UbWtqR1pVR0RZc2xTdzB2dUJHYjlDU1NzU1RtWHprYzNycG5oa3lZdVhtVUhHamhzYk9BVkxzc0ZLLXpONUVEcngxeF9vZUdaWDBtR3VNV1k5LTBJSVNOUU5mbnNvaHhUN0NfLVEyejVoWXQtOVc0M2I1di1YcDBTeFFaT2hYazJodElROXR3WDYyNnRQM0QydVdnYzdoQXc?oc=5",
+      "summary": "Meta Brings Smart AI Glasses Below No-Name Sunglasses Pricing With Its Record Low Ray-Ban Headliner (Gen 2) Gizmodo",
       "badge": "new",
       "date": "2026-12-23"
     },
@@ -386,14 +394,6 @@
       "date": "2026-12-21"
     },
     {
-      "company": "Google",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-      "badge": "new",
-      "date": "2026-12-21"
-    },
-    {
       "company": "Microsoft",
       "title": "Microsoft will ask you to voluntarily sync your passwords and browsing history to Copilot for Windows 11 from January, if you use Edge - Windows Latest",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWHEtdHY2dXBzak1nWHoyUS1VUmZkN2tvX2xwazN6cHViMVU4MDJhQU5MU0FLeDlrcW54Zkd5OVNLRFp0TzZhQWNsYm1pY2R4eTYxeGlRcURsOHRwTDkxMExETGVJbHNFV1l0dmYtaWRaWXk0YlV2V1ZPOE5MeExPX0hKWGVBR3R3OWR6Z2NVSGl1Y1RFTDVlSWZkZmRtTWhqc0lLTUxaVnp4bXo4V2NmajhIYmotbXhDYUc4ZVVzVDR1SUZIeGRCZ3JKQTZveUVCRW5IS2JkZEp0YUdWWkZzRWxvOWNjV3lQTDN3NlVSTjF2aWluRDBwRy1YWDFiWVRnTDA2SUFn?oc=5",
@@ -434,18 +434,18 @@
       "date": "2026-12-21"
     },
     {
+      "company": "Google",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "badge": "new",
+      "date": "2026-12-21"
+    },
+    {
       "company": "Perplexity",
       "title": "Perplexity for Mac can now import your Codex and Claude Code setup - 9to5Mac",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVlfMlZLRTFGbmZfd2NYS1JTZzlNZzBIM2gwVDJXcFZCWll1Z092WW9xN2RFUDM1ckE5MjJkalR3NHQxelRIaDlYUmJlbGxzaE1EYzlhSGE5c3pVaFNPLWtZeWVreXFfTUFYWW9KQjgyN25BMzhTUE9wVUp3bDFHQQ?oc=5",
       "summary": "Perplexity for Mac can now import your Codex and Claude Code setup 9to5Mac",
-      "badge": "new",
-      "date": "2026-12-19"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Perplexity pitches 12 engineering Teammates for code review and on-call chores - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE91cGxUN2NJMHRNbklCTHpfV0cxUXdaTjB1SFJQWVpHT24yS0UzVjg4Y2FreFFfT1FPbWkzazJTUTNYUQ?oc=5",
-      "summary": "Perplexity pitches 12 engineering Teammates for code review and on-call chores Digg",
       "badge": "new",
       "date": "2026-12-19"
     },
@@ -456,6 +456,14 @@
       "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "badge": "hot",
       "date": "2026-12-18"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "summary": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
+      "badge": "new",
+      "date": "2026-12-17"
     },
     {
       "company": "Google",
@@ -483,22 +491,6 @@
     },
     {
       "company": "Apple",
-      "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-      "summary": "Available today, the 27.3 software updates make Siri AI even more capable, allowing it to help with more complex tasks across Apple apps and offering support for more languages.",
-      "badge": "new",
-      "date": "2026-12-17"
-    },
-    {
-      "company": "Google",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "summary": "Gemini Titanium logo on a metallic blue background",
-      "badge": "new",
-      "date": "2026-12-16"
-    },
-    {
-      "company": "Apple",
       "title": "10 things to try with Siri AI",
       "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
       "summary": "With the 27.3 software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products.",
@@ -512,6 +504,22 @@
       "summary": "New health and fitness features and experiences are available today with iOS 27.3 and iPadOS 27.3 to support users throughout 2027 and beyond.",
       "badge": "new",
       "date": "2026-12-16"
+    },
+    {
+      "company": "Google",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "badge": "new",
+      "date": "2026-12-16"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+      "summary": "Apple Arcade is unwrapping a festive holiday update for Sneaky Sasquatch on December 15.",
+      "badge": "new",
+      "date": "2026-12-15"
     },
     {
       "company": "Google",
@@ -542,14 +550,6 @@
       "title": "3 things we learned from 60 million AI interactions",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "badge": "new",
-      "date": "2026-12-15"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-      "summary": "Apple Arcade is unwrapping a festive holiday update for Sneaky Sasquatch on December 15.",
       "badge": "new",
       "date": "2026-12-15"
     },
