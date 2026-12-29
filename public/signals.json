@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-28T15:23:59Z",
+  "updated": "2026-12-29T01:25:43Z",
   "signals": [
+    {
+      "company": "Apple",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "badge": "new",
+      "date": "2026-12-29"
+    },
+    {
+      "company": "Apple",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "badge": "watch",
+      "date": "2026-12-29"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Home Collection available starting today",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+      "badge": "new",
+      "date": "2026-12-29"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music introduces Selfie Sing",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+      "badge": "hot",
+      "date": "2026-12-29"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-29"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+      "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters",
+      "badge": "new",
+      "date": "2026-12-28"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic Alienates Safety Researchers with Latest Blocks - The Information",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmRsUndQU1hMTUpzSXpVcDlJbXBUT2VmSVdVTXZXcEpTTHBSRTlUcEV4V19jWUFlWkRySDd1T0EyZzd0ZjRIUHFsd0Fub0lsX25QNUl1VkRBSGpvQkJTUmc5Q2RkS2F1Mi1hcVRibWU4cGt4Y1MtYXEwMkFzMUw1MXI5YlpvOE9yaExGVGJMLWg5OUt4RW00T3ZOb0dHNmYwUFRVNi13WEY?oc=5",
+      "summary": "Anthropic Alienates Safety Researchers with Latest Blocks The Information",
+      "badge": "new",
+      "date": "2026-12-28"
+    },
+    {
+      "company": "Anthropic",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOE9SdlU0amFSNnA3ZDhRLV9vb2R0cFFBeTh3TWpsbUd2S2lYVktYQWZZQmN6Q3lSZEx6ZkJTYkZnVHJZVXhVMWZGZjJkVktpem5WNVlrdFE0MzdYVFBqSVpQakVlc1ZGaWwwMjBLQ18tNDFmQjJGUzlQLXFmUHdVSkRIQUdTck5vMWNjejRRSl9DZDRCVnF3bW1KWmpwaE5B?oc=5",
+      "summary": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 TechCrunch",
+      "badge": "new",
+      "date": "2026-12-28"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it's in damage-control mode - Digital Trends",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVy1fQ0Y4dVpwRGJaM2loVmxyMmZnN2dONkVELVlrZk1SZmZvZEVZTkpvZE52YjVoclZJSkNHcEZQd0Z6TzVYUFFmcXR5UnBpMEpGazdBcmg1QU9od1NHeUZpV0doUXZfYno3TDhkZi1PN3NCai0wTGtmYzQ3ckVCdnd3Q2RnVTBJd3JZdDNrQkZUTTlkS0t0UjR6a2xSV1h4NVpBSGhCVEg3OVRTRml4ZmdBTEd4S015M1ZiSUJld1BsZS1ZWWgtT0xKRnptT2R2R0tsemxwNVJmeWt1?oc=5",
+      "summary": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it's in damage-control mode Digital Trends Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop Gizmo",
+      "badge": "new",
+      "date": "2026-12-28"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVVqclNkZWxLbTl1UlpxLW4tbGgwSFFUaEpEVHVXU3JCNWtrSlpvelNoSFlfTmRXbmNadTRFZWU0cTZ4THRfMFFQSEJYVkJEUHJqMy11UUx3Z2JQM2dxbFJiaUcwcnUxeE1wUzhzSGhwaGNRbm1vbTdweFhrSm51NWhDRUV1OXFZYTIweV95N2ZjQ2FyT0N0RENOZzE5SDJxZjIwd0dGOXhmcDF1UFBvTExqYWp2Y0RxVzhXTEJB?oc=5",
+      "summary": "Stocks are hit with a double-whammy — plus, our Anthropic investment case CNBC",
+      "badge": "new",
+      "date": "2026-12-28"
+    },
     {
       "company": "Anthropic",
       "title": "Google follows Anthropic in blocking AI from breaking 'widely used cryptography' - Yahoo Finance",
@@ -18,10 +98,10 @@
       "date": "2026-12-28"
     },
     {
-      "company": "Anthropic",
-      "title": "Anthropic Alienates Safety Researchers with Latest Blocks - The Information",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmRsUndQU1hMTUpzSXpVcDlJbXBUT2VmSVdVTXZXcEpTTHBSRTlUcEV4V19jWUFlWkRySDd1T0EyZzd0ZjRIUHFsd0Fub0lsX25QNUl1VkRBSGpvQkJTUmc5Q2RkS2F1Mi1hcVRibWU4cGt4Y1MtYXEwMkFzMUw1MXI5YlpvOE9yaExGVGJMLWg5OUt4RW00T3ZOb0dHNmYwUFRVNi13WEY?oc=5",
-      "summary": "Anthropic Alienates Safety Researchers with Latest Blocks The Information",
+      "company": "Google",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
       "badge": "new",
       "date": "2026-12-28"
     },
@@ -34,42 +114,18 @@
       "date": "2026-12-28"
     },
     {
-      "company": "Apple",
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "company": "Perplexity",
+      "title": "Can a word-guessing game keep AI under control? - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVFoQmlMS1BJRnZZeXZhdG9UQmYyc1BmdldyLVVsejFzYzhaNkJaRUM5Z2NwRnFqLU0xNDlicGQ0ZmhmUzliLUhpbHl1XzhrOHBzbldWX3VBUlNKYWFDa0JrUHhNQmc2dWZGNFl2MDBUSUdOZk9ZVThGelR4TnZWNmI5SjlObjA5UlZWUWxCa19PbFpRU0pIZHVUdjNtTV9rMHdOQWFsdVVNTmhhNjFmY0ptRm83bjFic2h2cnJPQkxtb2RONFE?oc=5",
+      "summary": "Can a word-guessing game keep AI under control? TechCrunch",
       "badge": "new",
       "date": "2026-12-28"
     },
     {
-      "company": "Apple",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-      "badge": "watch",
-      "date": "2026-12-28"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Home Collection available starting today",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
-      "badge": "new",
-      "date": "2026-12-28"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music introduces Selfie Sing",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
-      "badge": "hot",
-      "date": "2026-12-28"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple begins Mac mini final assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "company": "Perplexity",
+      "title": "Researchers Flag Gaps in OpenAI's Perplexity Pacing Plan - Emergent",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcGtjQU94X28xekFUVEdiTFNsMVg4NjZGWUpLbkpGQ002a1ROclFmZzB3YV9sWTROR1BFLVg3SEFDV0NYWWJ4TmRWbFZGZnA4Vng3TGxkVzVZakJ6SGk0c3hhTlhpcDdnSWdkcU5VbHpqeXNrRVFyaTBRRE5JOTFoWjB3?oc=5",
+      "summary": "Researchers Flag Gaps in OpenAI's Perplexity Pacing Plan Emergent",
       "badge": "new",
       "date": "2026-12-28"
     },
@@ -110,38 +166,6 @@
       "title": "How Anthropic CEO Dario Amodei Uses Claude to Make Company Decisions - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXpZSHBoRFdBeVdRTXdjWVhCZ2w1MmhLVFV3endONlpzZ21zSjg4anQ2YUNpRHlmaEcyLVNTdHU4T1JCTmloX3JCOEY1TWR4NUZJZGY4SHd5czVLQ29faldvMk02U184TFlvODhpZTY4WWFBSjc0eGxvYzdSeFJtREVkQ3pvX0d6cjFhNUJEWHFwQ2k0VnVRN1ByZldmMkI2SXRxLTVlcw?oc=5",
       "summary": "How Anthropic CEO Dario Amodei Uses Claude to Make Company Decisions Business Insider",
-      "badge": "new",
-      "date": "2026-12-27"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Is Anthropic Stock a Buy Before 2027? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUljNnFqamgwUGJwN0l2d19xTkVwWlR1QnkzT2t0SmdQYjl1UVAzLUlaQjFyY2szTmluTGZqUmRjUHR5S1AteEsybTJLdjJMZHZmd2ZabXVnLUljTVExOVdNeWY0UGJsVGlkdFVyc2UwV1Y0b18tQ2tvNjlQb2hEcG1KUHhxX3g4akE0N3lOYlNjQQ?oc=5",
-      "summary": "Is Anthropic Stock a Buy Before 2027? Yahoo Finance",
-      "badge": "new",
-      "date": "2026-12-27"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Ant Group AI team joins global backlash to block Anthropic from using its models - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5",
-      "summary": "Ant Group AI team joins global backlash to block Anthropic from using its models South China Morning Post",
-      "badge": "new",
-      "date": "2026-12-27"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnhkRGNpTVJZbWZ1QU9CNHVmT1JkZmdRZ0NMU29GYlYxd3JVYk5EOWdhU2U3LWprTHkxUG9PSWN3cVBHdWgtWjE4UDQ0MlRwNVZtTWVubjZaNFA3LVIwaW1JTzJ4QUI0YWlxTFpSZlNVR2E3WlRSTk1VRG80VnJCVXdxRlJ6VzRoQW5rQlNMTGJlOTRVUVQtNzduTVhXS0JfcElHN2Nzc3lTU1gzWjl0VGp4OTNuTmYtSkNJbHVmcTU?oc=5",
-      "summary": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 The Motley Fool",
-      "badge": "new",
-      "date": "2026-12-27"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Meet Nikita Khandheria, the Indian-origin entrepreneur who began managing a restaurant at 17; her San Francisco events business now counts OpenAI and Anthropic as clients and handles budgets of up to $2.5 million - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPc0lISFppVF9qOUdYUVRGZ25YQWRncmNLMHU2SlFNS2MtNGFsTWVTWWRvY3d2a1NBbkQwbGNYRUdoOG0wNlpSeklVckw5d1c5Zk82a2xFejRKeE5RSEtleDVHOXhzMU5xMng4OXFGWDVaVVFFbFM4WmpfUk9DaWZ3alFKeUU1YzhaeGk5RmUtUHYwQ05URmJaLWEyMUh5VmloMm5uYy1nbEY4N0RqUGRqRHBCRlp5VFhWQklGN3VBckpVdUtkeDliTkpWaGh5MVRiNzlPU2lSSTJxOE9rVDJFUXE1NFBCYk1sLWRreF9CWjZWel80U0lYY2dMeGxjXzdHNFVNT213NE51YlhocTBuRG5sQ3NEcmMzSTNtamxNMDNtbV96cC1SY3lyUXlBS25EZER5VTRlMGhWQmRVXzZxNExWR1hTY204VTZ4Rk5NWFlaVlRsTGxuc0tiMUhZOG5UNy1mRXpxTFB2OVE1Ym5QdUJLcG9sanphSHRMVms0SkxORktRSG9jYzhDdEJHZ29uZmc?oc=5",
-      "summary": "Meet Nikita Khandheria, the Indian-origin entrepreneur who began managing a restaurant at 17; her San Francisco events business now counts OpenAI and Anthropic as clients and handles budgets of up to ",
       "badge": "new",
       "date": "2026-12-27"
     },
@@ -227,17 +251,17 @@
     },
     {
       "company": "Meta",
-      "title": "North Texas veterans with vision loss turn to free AI glasses - Dallas News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFFQUF85VlNWVXNpV0F5UGZmVHZQZ051Q1QzeGludVJSMHRmTWcwR0YyWlNjYVRWRGFreWNWck9IV0xVVjhLRl9DdDdHMGhtWV9hY3FLNXZ2MFpuY25HRVg4NnNqMnptcmd2MW1aUjlaV0JOaXdweU9zZDl1anNYWmE4cWJWazB2NWtvaWR3eXc3dVA2a1BCaVdpd0ZDOVVu?oc=5",
-      "summary": "North Texas veterans with vision loss turn to free AI glasses Dallas News",
+      "title": "Meta planned to scan and destroy millions of books for AI, court docs reveal - Lee News Central",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNclpwaU0taUVia3BOaXZnUUstVy1vcklQeUJ3dkgtaTBtNlBSckxHbHc1aUw0UUdFUWZ0UDA3RGZtY0piRGxXYmxPaUxGWXZ1WmdZTWdHOEpmM293LTJmSW1OazM4NXg5c2lpRjZQSi02WEF5SlRZS2VzQmZQYVc4eUplTlMwMEIwT2FHUG5Od3pwSXpUd29QT0Y2VTZyV2lyRHFBSlpmYWdiWUJsWUhnZkNsc0Zab0JfNmFqS0d6WWxCR3JjajhLeVMxR013TnBKU3MwMWlCRGdUdl9xYTRjajJFOVJWbkswM3BKeDgteXNVZDlHTTBPZDhOYkwyRFNhY3JN?oc=5",
+      "summary": "Meta planned to scan and destroy millions of books for AI, court docs reveal Lee News Central",
       "badge": "new",
       "date": "2026-12-26"
     },
     {
       "company": "Meta",
-      "title": "Meta planned to scan and destroy millions of books for AI, court docs reveal - Lee News Central",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNclpwaU0taUVia3BOaXZnUUstVy1vcklQeUJ3dkgtaTBtNlBSckxHbHc1aUw0UUdFUWZ0UDA3RGZtY0piRGxXYmxPaUxGWXZ1WmdZTWdHOEpmM293LTJmSW1OazM4NXg5c2lpRjZQSi02WEF5SlRZS2VzQmZQYVc4eUplTlMwMEIwT2FHUG5Od3pwSXpUd29QT0Y2VTZyV2lyRHFBSlpmYWdiWUJsWUhnZkNsc0Zab0JfNmFqS0d6WWxCR3JjajhLeVMxR013TnBKU3MwMWlCRGdUdl9xYTRjajJFOVJWbkswM3BKeDgteXNVZDlHTTBPZDhOYkwyRFNhY3JN?oc=5",
-      "summary": "Meta planned to scan and destroy millions of books for AI, court docs reveal Lee News Central",
+      "title": "North Texas veterans with vision loss turn to free AI glasses - Dallas News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFFQUF85VlNWVXNpV0F5UGZmVHZQZ051Q1QzeGludVJSMHRmTWcwR0YyWlNjYVRWRGFreWNWck9IV0xVVjhLRl9DdDdHMGhtWV9hY3FLNXZ2MFpuY25HRVg4NnNqMnptcmd2MW1aUjlaV0JOaXdweU9zZDl1anNYWmE4cWJWazB2NWtvaWR3eXc3dVA2a1BCaVdpd0ZDOVVu?oc=5",
+      "summary": "North Texas veterans with vision loss turn to free AI glasses Dallas News",
       "badge": "new",
       "date": "2026-12-26"
     },
@@ -338,14 +362,6 @@
       "date": "2026-12-23"
     },
     {
-      "company": "Perplexity",
-      "title": "The Briefing: Trademark Infringement by Hallucination: Breaking Down NYT v Perplexity (Featured) - JD Supra",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORGFnLTZPVnVVaXdBeEZiRnZLMUY4UHpyNEo4VHAzbmdkR1pIWWl3SWU0cmhIamI5cTlFSlZ3RG02VWR6b2NkUmZFbGZ1LUdsRWVQeVJUUnVMYkNlZXRUcEppVlNNMThfZzZrbzB3SFI2cmFzQjU1MDlVazFPZzFGZkEzVHU1Zw?oc=5",
-      "summary": "The Briefing: Trademark Infringement by Hallucination: Breaking Down NYT v Perplexity (Featured) JD Supra",
-      "badge": "new",
-      "date": "2026-12-23"
-    },
-    {
       "company": "OpenAI",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -371,14 +387,6 @@
     },
     {
       "company": "Microsoft",
-      "title": "In an AI-centric work world, what’s next for Microsoft Office? - GeekWire",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1ZjQXdBX3RHLTh0a0JyajhZWlZMb3JNZms1RVk4a0lEdmVUX0YxVFdIR2I3dGZ4cU9Wc3Z2SFB0VGpNSDVKcDkzLWZwN3BBS2JyQXdqMWgtUWtxSFh2OHdGb29kcmRBT094Um5GQllEb01WNzd5YXViSGJyUk1iYml2d1AyV2JvN2p1SzJyRVlXZWtq?oc=5",
-      "summary": "In an AI-centric work world, what’s next for Microsoft Office? GeekWire",
-      "badge": "new",
-      "date": "2026-12-22"
-    },
-    {
-      "company": "Microsoft",
       "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft - ZDNET",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NT3JZOVAxenh3Q1NVQ25HOVVFSmhGSTVmTHBCWldveFJjczcxV0VFYUVGQjVOY25uU3ZMTzJSd2M4c2xJeFprWDVncDVIRzBsZWYxSDFMMzNta0pMTFRqS1czMFpzaURpWUVOaGZteWtycE42QmY0V2x2TUtkM1E?oc=5",
       "summary": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft ZDNET",
@@ -387,17 +395,17 @@
     },
     {
       "company": "Microsoft",
-      "title": "The Copilot+ sticker has been doing too much work. Microsoft's January brain swap could change that. - Windows Central",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORG1xNTc3ajlSRnJrN2cyTUY4VGtjYkE5SU5tRE1rdjU1WkZ1R0NMZHp1QUJnWlhFZWtTYVN0MjlYb1Z0OUJ4NEZiR2JOV3kzcVVteHRUb2tfT29fc2Q1dU55QlVTUXQxYzJscEJLbW1ZUXU5a1JkRlBHa3FRTWo4d0s1dW1EOUhyNU9MNjBiS0l0dlNJVFB0QTBxdWpxVVYwX0QzdkdIMS1aRmZfWnhJdmI5WTFFXzlmcm9iYmRKZU96SHNPNFRwTW1WeUdNakJkYmhZcWdkMUQ4bEhPNDJFVTR5dGNrWGdvVThTaGc5M0dGVFhETDljUzBmMFM4Zw?oc=5",
-      "summary": "The Copilot+ sticker has been doing too much work. Microsoft's January brain swap could change that. Windows Central",
+      "title": "In an AI-centric work world, what’s next for Microsoft Office? - GeekWire",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1ZjQXdBX3RHLTh0a0JyajhZWlZMb3JNZms1RVk4a0lEdmVUX0YxVFdIR2I3dGZ4cU9Wc3Z2SFB0VGpNSDVKcDkzLWZwN3BBS2JyQXdqMWgtUWtxSFh2OHdGb29kcmRBT094Um5GQllEb01WNzd5YXViSGJyUk1iYml2d1AyV2JvN2p1SzJyRVlXZWtq?oc=5",
+      "summary": "In an AI-centric work world, what’s next for Microsoft Office? GeekWire",
       "badge": "new",
       "date": "2026-12-22"
     },
     {
-      "company": "Perplexity",
-      "title": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? - Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNTBXb3Fud3NkY1VKUXl1eFQ3T0dHZ2pNTktpczR6T3p5TFNyZEhKV2hVcktyOWxLSUszWDd2T0w1MV9Lei1GQUlVdGY1cnI1RkoxZUQtWDNUV082bllOcVlXVnR4T2RZTkUzdnZYOGRXM3NfMFA2Ml9sYUM0QUNycA?oc=5",
-      "summary": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen? Cryptonews",
+      "company": "Microsoft",
+      "title": "The Copilot+ sticker has been doing too much work. Microsoft's January brain swap could change that. - Windows Central",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORG1xNTc3ajlSRnJrN2cyTUY4VGtjYkE5SU5tRE1rdjU1WkZ1R0NMZHp1QUJnWlhFZWtTYVN0MjlYb1Z0OUJ4NEZiR2JOV3kzcVVteHRUb2tfT29fc2Q1dU55QlVTUXQxYzJscEJLbW1ZUXU5a1JkRlBHa3FRTWo4d0s1dW1EOUhyNU9MNjBiS0l0dlNJVFB0QTBxdWpxVVYwX0QzdkdIMS1aRmZfWnhJdmI5WTFFXzlmcm9iYmRKZU96SHNPNFRwTW1WeUdNakJkYmhZcWdkMUQ4bEhPNDJFVTR5dGNrWGdvVThTaGc5M0dGVFhETDljUzBmMFM4Zw?oc=5",
+      "summary": "The Copilot+ sticker has been doing too much work. Microsoft's January brain swap could change that. Windows Central",
       "badge": "new",
       "date": "2026-12-22"
     },
@@ -534,14 +542,6 @@
       "title": "How scientists really use AI, according to new data",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-      "badge": "new",
-      "date": "2026-12-15"
-    },
-    {
-      "company": "Google",
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
       "badge": "new",
       "date": "2026-12-15"
     },
