@@ -1,11 +1,75 @@
 {
-  "updated": "2026-12-29T22:59:18Z",
+  "updated": "2026-12-30T04:39:54Z",
   "signals": [
     {
+      "company": "Apple",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Apple",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "badge": "watch",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Home Collection available starting today",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music introduces Selfie Sing",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+      "badge": "hot",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY1FUdDVTUXhpbHNrNXotSUJ1VkY4Mkg0YUc2WU9HS2FhQzZSS0NsWndEb29XNU1oSEp5cVlTV2pYSXZEZnR1bVpGVHFRRkdKbmRIMjRsejZKNk5mOU4wWnRWRWNXWGU2WVMwczZhSld5ZFNIbndMMmJZNGRCRGJ1Rjg5ejZENmFVWmN3NVNQR3NHUE9jaHAwV3ZRS0FQR2JLY1g1OVZja2FxbUVkME1UOHBnR1pnem5JSjlBZmNpSW1XazQ5SE4tTmZvaTk2T3pDb19XYms2REdjcG8?oc=5",
+      "summary": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture TechCrunch",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’ - Variety",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYzhMNmxKa3lPWGhhYjh2RllLS0xhczVycDhqRTZHSGNTUlNEa0hsZWFKM0pDNVZfQWxYdkhnQXp4ZEtpNXRmS0M2d3JsZUhxQ3lla3dHdUt2clY3VVNucDRDVWtZb1MwYnZrM1hULVMzVGJsam9hcW03aXFUbldWR0FndEJFY0JPREo4Y0o5VE94Uk1lY2xva1B2cw?oc=5",
+      "summary": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’ Variety",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event - The National",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRVFjSXhUeTRMVWh0dXBCaVE1cGpzNHRmdzlrUlNlc0xHdDRmbmZJN3ota1dOTWJXWmZlSXJYczgtemo3UUhMVWNxWEpURExocnlNUVhsOUlycDdWeWJyTzBPemZGY282c0gybXZXa0JDbkpSYjRteVhDYWVOMURmeG9JQmVJZ1hOdEt6Vm8wU1hhTHJQMl9tQlhkSnlueWNkOGNoZ2E0dw?oc=5",
+      "summary": "Meta AI chief Alexandr Wang is 'sorry' for comments made about humans during tech event The National",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
       "company": "Anthropic",
-      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
-      "summary": "Anthropic turns off cybersecurity test after AI scanned users’ desktops The Guardian Anthropic removes Claude feature that silently scanned your devices The Verge Anthropic collected Claude user data.",
+      "title": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
+      "summary": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool Forbes Anthropic ends Claude data collection test from desktops after privacy backlash CNBC Claude Desktop privacy backlash tests",
       "badge": "new",
       "date": "2026-12-29"
     },
@@ -22,6 +86,30 @@
       "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5",
       "summary": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. Yahoo Finance",
+      "badge": "new",
+      "date": "2026-12-29"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Would Warren Buffett Buy Anthropic Right Now? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3VpNkVydWp2dWxZUXdLc2NvZFVNd3hfOWNSY2w3VFBhXzBIcXprMm5NWE9WaUZkM1V5MmtJS0U1Tl9GVFFndmFMVjlxWkdFdlFPWS1RdVc2OUVGVEtmZmRtUU5CTE00T0poMGtrLWpvX21tS1M4d08tb3BWeTlodWRUNnZROXVZUV9JQUg1UXk?oc=5",
+      "summary": "Would Warren Buffett Buy Anthropic Right Now? The Motley Fool",
+      "badge": "new",
+      "date": "2026-12-29"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ?oc=5",
+      "summary": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress NBC News",
+      "badge": "new",
+      "date": "2026-12-29"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+      "summary": "Anthropic turns off cybersecurity test after AI scanned users’ desktops The Guardian Anthropic removes Claude feature that silently scanned your devices The Verge Anthropic collected Claude user data.",
       "badge": "new",
       "date": "2026-12-29"
     },
@@ -58,14 +146,6 @@
       "date": "2026-12-29"
     },
     {
-      "company": "Anthropic",
-      "title": "Claude’s office suite is a logical step toward workplace slopification - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObzV5S3FpNGo2UWVOeDV2S01rTW5QVlk2U1ptaHBZbm9EZzlfcWtFQVpoTlJDbnNUcHpEMC0yT3NTY3dZVHRDdUh6WDRNTGVfdGcwSS1mWWpoVVVseUxWb1ZlcmNkdnF3Mnc0RFhaNXNYOE14M2VDcmtTdHV5Rk5DTlpFS0lMY3JNcmJJcktOcURCUXIzR0Rwc01LYm5SWTZz?oc=5",
-      "summary": "Claude’s office suite is a logical step toward workplace slopification The Verge",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
       "company": "Google",
       "title": "60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -90,51 +170,11 @@
       "date": "2026-12-29"
     },
     {
-      "company": "Apple",
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Apple",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-      "badge": "watch",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Home Collection available starting today",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music introduces Selfie Sing",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
-      "badge": "hot",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple begins Mac mini final assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
       "company": "Meta",
       "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
-      "summary": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant The New York Times Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work Th",
-      "badge": "new",
+      "summary": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant The New York Times Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces Fox Business M",
+      "badge": "watch",
       "date": "2026-12-29"
     },
     {
@@ -154,26 +194,18 @@
       "date": "2026-12-29"
     },
     {
-      "company": "Anthropic",
-      "title": "Anthropic removes Claude Desktop module that collected user device data - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTlpHWlQxVEpKNnpkRWpjT3Rod3Vsd0pwZ3JaSE9kQk9TNEdjT3pxZHdMLWMyVVRoUGNZNFpJUzF4dG1tQnBEWHR0bDVKeFZkaU1EeS1oa1BIY1RrTFVWNGZXcHg2N0ptRmZiYi12SVY1WjRVVDU1SjR0bm1CV0NxdDRBMXp6TzVRRDZpZVRlNlNJQ1Jfa3k3WlNWOUp3UHhfeGs2WTQwbkF0Nmx6?oc=5",
-      "summary": "Anthropic removes Claude Desktop module that collected user device data SiliconANGLE Claude users are canceling in fury over Anthropic's hidden tracking tool Axios Anthropic removes Claude feature tha",
-      "badge": "new",
-      "date": "2026-12-28"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
-      "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters",
-      "badge": "new",
-      "date": "2026-12-28"
-    },
-    {
       "company": "Google",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "badge": "new",
+      "date": "2026-12-28"
+    },
+    {
+      "company": "Microsoft",
+      "title": "After Microsoft’s big Copilot push, Satya Nadella wonders if AI “will actually leave people better off” - XDA",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ0R6MWROcnFyTGpwcjJlbGd2ZkpjYmlMM3JfQ2lBZzk5OWtfTnhSdS15dGJHbFpEcnVBT0dwSjkteWU2VldiOEsyTUhBVUdyTm5WbkM2S0paX1VFVHRPWndNQ2FBZWtVWVZkOGtDYVp0am9oZGRvNG5ud0luLUY5cGZHNWVWOWtYU1VHV2FjQ05MTjJnMFpDcHNtSjJjdnQ2aVR0dFNrMWtObE55RjQ3RHdqekx3ME54N21aR0llSHZSUVdWS3BxaFppdw?oc=5",
+      "summary": "After Microsoft’s big Copilot push, Satya Nadella wonders if AI “will actually leave people better off” XDA",
       "badge": "new",
       "date": "2026-12-28"
     },
@@ -195,17 +227,17 @@
     },
     {
       "company": "Perplexity",
-      "title": "Can a word-guessing game keep AI under control? - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVFoQmlMS1BJRnZZeXZhdG9UQmYyc1BmdldyLVVsejFzYzhaNkJaRUM5Z2NwRnFqLU0xNDlicGQ0ZmhmUzliLUhpbHl1XzhrOHBzbldWX3VBUlNKYWFDa0JrUHhNQmc2dWZGNFl2MDBUSUdOZk9ZVThGelR4TnZWNmI5SjlObjA5UlZWUWxCa19PbFpRU0pIZHVUdjNtTV9rMHdOQWFsdVVNTmhhNjFmY0ptRm83bjFic2h2cnJPQkxtb2RONFE?oc=5",
-      "summary": "Can a word-guessing game keep AI under control? TechCrunch",
+      "title": "I cancelled my ChatGPT, Perplexity, and Gemini subscriptions for Claude — and I should have sooner - XDA",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTAxSVdNX0RsZGZfUWlxT09Ua2NoMEpBVnFtMHVqeHJFRkg3T0ItRGJqY0Z5eGZJZXVLSkRSTDFWSE5UTEJZNmp5V0hSM1JwWkpyZVlUWDNqbGlvY0VnNEdtOTI0cE5qQldveFRuQmFRd3JKS2ROTUFLQlBsRW12bUFTOFZkYzl6b3lfaGxFZHVpLTRCZklPSlUwTkJBcTF1RndYcWx2SVI0NTZmaW1nazFVUThfQmRBQzZyYnBiVmY1bWsx?oc=5",
+      "summary": "I cancelled my ChatGPT, Perplexity, and Gemini subscriptions for Claude — and I should have sooner XDA",
       "badge": "new",
       "date": "2026-12-28"
     },
     {
       "company": "Perplexity",
-      "title": "I cancelled my ChatGPT, Perplexity, and Gemini subscriptions for Claude — and I should have sooner - XDA",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTAxSVdNX0RsZGZfUWlxT09Ua2NoMEpBVnFtMHVqeHJFRkg3T0ItRGJqY0Z5eGZJZXVLSkRSTDFWSE5UTEJZNmp5V0hSM1JwWkpyZVlUWDNqbGlvY0VnNEdtOTI0cE5qQldveFRuQmFRd3JKS2ROTUFLQlBsRW12bUFTOFZkYzl6b3lfaGxFZHVpLTRCZklPSlUwTkJBcTF1RndYcWx2SVI0NTZmaW1nazFVUThfQmRBQzZyYnBiVmY1bWsx?oc=5",
-      "summary": "I cancelled my ChatGPT, Perplexity, and Gemini subscriptions for Claude — and I should have sooner XDA",
+      "title": "Can a word-guessing game keep AI under control? - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVFoQmlMS1BJRnZZeXZhdG9UQmYyc1BmdldyLVVsejFzYzhaNkJaRUM5Z2NwRnFqLU0xNDlicGQ0ZmhmUzliLUhpbHl1XzhrOHBzbldWX3VBUlNKYWFDa0JrUHhNQmc2dWZGNFl2MDBUSUdOZk9ZVThGelR4TnZWNmI5SjlObjA5UlZWUWxCa19PbFpRU0pIZHVUdjNtTV9rMHdOQWFsdVVNTmhhNjFmY0ptRm83bjFic2h2cnJPQkxtb2RONFE?oc=5",
+      "summary": "Can a word-guessing game keep AI under control? TechCrunch",
       "badge": "new",
       "date": "2026-12-28"
     },
@@ -322,22 +354,6 @@
       "date": "2026-12-26"
     },
     {
-      "company": "Meta",
-      "title": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial? - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQkpxV3BiUDFVLUtlQzZhOHVmc0RHQlZFOWEtclJXc0hndWQtdmlzdWF1eVRmeEg0cFd4Ry1xMW92TmQzUEg3TnRob19uQlFnSWRQTThOYlNqa1d3alBaSjFwYjdUVjFtWVJfYTdzSlhHVlpWeWhBRnc2MzlhRktFQXhIQlZKUGF0ajZ1RGxrV1ctYlo1WEM0TXRma3NEaURJTU1ObEpfR1NNeUxLbjBmMGM2OVpwNVhURHhtS21pZTdiZ0HSAcoBQVVfeXFMUDFnTlE1TGVLbklia1lERlJCNkhmM2l1VUFWZjdKbEZxY051S1dZOHVvalRZRHAxdjNuOVJuS3U5SGFnWFZKOFZRaW1OcXVaaTlLcTU5SkUwNGFYcUhoUFVPWkxNZkhEYmFDcmZIMC1ST3phYmdhbmtaaXc4NmNlemNFZU9lTUtVVGszYXgwWEJ2ZDQ1ZTZzQ1lmdFlVa0NCaHQ4R050enJSbWNIdkxBcWtreFFRZEZLSk82ekF5bzVGNlZ6eDcyWk4zdw?oc=5",
-      "summary": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial? The Indian Express",
-      "badge": "new",
-      "date": "2026-12-26"
-    },
-    {
-      "company": "Meta",
-      "title": "Dutch landmark ruling against AI glasses: will the EU follow? - DutchNews.nl",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSF9iclhFNEs0cjN4QWlIX2JBS3ZDeEJISVZPaVV2NV9oRk01aXp5SjVwdUpNd3cyd28waGpZdFdJTUViV2JsRUlVSW02VTlNSTYwS296ZkxjU0s2cGx2UElXUzBzSDhxUTNuWm1fX1QxZlF5dFM3SnAzajllN0lhcG01NmpBanpxcWNUM1JRRE1TaHNWT0NtMw?oc=5",
-      "summary": "Dutch landmark ruling against AI glasses: will the EU follow? DutchNews.nl",
-      "badge": "new",
-      "date": "2026-12-26"
-    },
-    {
       "company": "Microsoft",
       "title": "Microsoft wants Copilot to turn your boring PowerPoint slides into \"engaging\" videos - Neowin",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVGSkpKaURidE54Ui1GZmJ3TjEzNHdQR1BNaW5qdi1IRHloVFB3SDRzQjM5WmJXdHFSWXZqX3FkU1Q4anRONmFpN1NHcThFRWZvOXRIeUZGd1gtZll1Sks2c28tUWdMc21tM3ExN1BKQXJZaXpSWFEyWXZwLWhjb2hYUk1XQVF4ZUFfLXlwR0xFMXpCOWdRazl1YkdzU2JHbDRRc2s4ZE9SWVFVaGQtYw?oc=5",
@@ -358,14 +374,6 @@
       "title": "NFL Week 16 predictions by Microsoft Copilot AI for every game - USA Today",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVliMVJ0Q1piZkt4cDIzLVJzM0oweTdiRzJZQXVvVGpIV3RtQkJtRV84aHRGSGV1QS1oclhPX0RiU0tJbDdDaENMTjN1ODhMREYyWGIwQU5IWE1kSzlEREV6c19rWUFSb09KelhQZnJWblluRmNKYl9oaFBmYjNaZVg3dzRhbFBVeEdnVEdRRlBTYXBYV2JQTWFSRlEwRExORDBoNkFkUXdRRnltVy1jNlk4Zw?oc=5",
       "summary": "NFL Week 16 predictions by Microsoft Copilot AI for every game USA Today",
-      "badge": "new",
-      "date": "2026-12-24"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta's AI glasses are already banned in the world's lowest-lying country - PhoneArena",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQk9fRUJzbldHV3RsVnczb1NqdXR1ek5TMHFoNjdVRC1zaVBqNkJMNGhWeFgza0FCOE1BeVFEaDBNSWw2dDh3blI5NnJhQklELXpNS0ZfaDIwdVhxSThsYXYxU1BtWlRBd0w3cHEtM1hKWjVoZWNPNVVGaktNTXBMaQ?oc=5",
-      "summary": "Meta's AI glasses are already banned in the world's lowest-lying country PhoneArena",
       "badge": "new",
       "date": "2026-12-24"
     },
@@ -415,14 +423,6 @@
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "badge": "watch",
-      "date": "2026-12-22"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft - ZDNET",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NT3JZOVAxenh3Q1NVQ25HOVVFSmhGSTVmTHBCWldveFJjczcxV0VFYUVGQjVOY25uU3ZMTzJSd2M4c2xJeFprWDVncDVIRzBsZWYxSDFMMzNta0pMTFRqS1czMFpzaURpWUVOaGZteWtycE42QmY0V2x2TUtkM1E?oc=5",
-      "summary": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft ZDNET",
-      "badge": "new",
       "date": "2026-12-22"
     },
     {
