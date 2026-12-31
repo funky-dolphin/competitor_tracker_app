@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-30T13:32:41Z",
+  "updated": "2026-12-31T00:01:29Z",
   "signals": [
+    {
+      "company": "Apple",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "badge": "new",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Apple",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "badge": "watch",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Home Collection available starting today",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+      "badge": "new",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music introduces Selfie Sing",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+      "badge": "hot",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2026-12-31"
+    },
+    {
+      "company": "Anthropic",
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+      "summary": "How Elon Musk Copied Anthropic’s A.I. and Got Caught The New York Times Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute Reuters SpaceX Secretly Used Anthropic's AI to Train",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Anthropic",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says Reuters",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic scrambles to win back trust after Claude app test - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmZkSFpDbmVFM2xMZE9BZUtNcWNfdXdyeXROTG9VWDdidW0zUDlZRHNWYVh6YlFlSUNIWlN5WlU0YVdxZmpKZ1I4Y3hyempGdWdBZzZpSHhYT0paeHNlQko5cXd3SkZHRFAzMV9YZ1JEVTJ6dTZnRzZpN1RlTk5pSkQwR3JuX1JHblNTTXJmdEp1N0NNazhRM1Q2cWpfMm8?oc=5",
+      "summary": "Anthropic scrambles to win back trust after Claude app test Yahoo Finance",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
     {
       "company": "Anthropic",
       "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch - CNBC",
@@ -34,42 +98,34 @@
       "date": "2026-12-30"
     },
     {
-      "company": "Apple",
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "company": "Perplexity",
+      "title": "ChatGPT, Google, and Perplexity don't give the same answers. Here's why. - The Conway Daily Sun",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVDEtWnpJWmFRQlJoXzA1TnotZDlEWWFtb1Jiald4Z2RQazVmUkMzTUM5NUJRdHJITmo5YnpSdV9ILXhnZkhmT05lN01QWENjNmNfT1doUzJLbmxpUzJnd05tbjNqQmswX2liRWNFWHFWVXRnaTBEeExKdXRWNjJVYTJucUVBRGdLV2hlVzI2WV9uSE1zQzY4Rm9IWm9BNkJOS0dxT3g5NFc3QzFtTm9sSVM2bEhMY292VC1NSEozUWduOXNxZFBDcFN2VE5fUHN6UkI2SkRIY3NFelE2Mi1FekVJZHFQM09NTlhOek5nLTJGbmsx?oc=5",
+      "summary": "ChatGPT, Google, and Perplexity don't give the same answers. Here's why. The Conway Daily Sun",
       "badge": "new",
       "date": "2026-12-30"
     },
     {
-      "company": "Apple",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-      "badge": "watch",
-      "date": "2026-12-30"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Home Collection available starting today",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+      "company": "Meta",
+      "title": "Meta AI chief apologizes for using a slur at private event - PBS",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWtBakJ5ODlienIyQlY1VWJ3aE1IRVQ5ODV1b3RpeFZ4QlFRNXhrbmlVR2NSeWZzcGJrcF9RcXYxMGhQM0VMSUpFdzRZcVJhcDBYdFRWM0FKU3lfY3B3R2h5a0xjV0RoZ0Q1eW9XZEkwMXVSZzVLcGZweDE4U24wSFFEWmN1YkRycHRzTERjLXA3Q1NMYmxxZXl3?oc=5",
+      "summary": "Meta AI chief apologizes for using a slur at private event PBS",
       "badge": "new",
       "date": "2026-12-30"
     },
     {
-      "company": "Apple",
-      "title": "Apple Music introduces Selfie Sing",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
-      "badge": "hot",
+      "company": "Meta",
+      "title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGxvOXIxb2Rla1RLZDlwcHd6b2Y2eUtTSUZiN0pqanVQUU1tb3VaTDlwZXBfTnRUYTVmQ1RZTzhrcFFZRUhVTDFFOUFQQ3BuakFWSkZVSENLMVp1VlRDbXFVR3NJcW1pczlETGlUYlpkeDhpdkFmLTNNRkgwN3dDb2JFdmxaZTNCUU42MkFWN3FNZS0xcExzVg?oc=5",
+      "summary": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans WSJ",
+      "badge": "new",
       "date": "2026-12-30"
     },
     {
-      "company": "Apple",
-      "title": "Apple begins Mac mini final assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "company": "Meta",
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
+      "summary": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur The Guardian",
       "badge": "new",
       "date": "2026-12-30"
     },
@@ -131,6 +187,14 @@
     },
     {
       "company": "Anthropic",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY0liOU44S1hSTVBJQUp6S2pqMXhvdlc0Szg4TWdaSHBlUElkT2Zaei1YT1ZRVVotNFVxMWZ6aU1DbmtxUlJqWWl5djExU2lfRk1oeDJySlJfc1dNUWM3NXBKbGxPeDBzNlNVSDBGU2pzVEttNmw3Wi0zTDZHNG1XNkJIRVJXVGpSakt3VnVjVlFpMmPSAZgBQVVfeXFMTmVpWlhTdlB6Q2xuZG9JV0ppSFd0TGtieUtuOUpieTgtSk1YTHRHWXpoZmozXzFIWFhPMlU4emlJcllZcFFhYjBFd041dkdjclEySlp1a3ktTWE3djRxbEJ3LWd0VnpVTEp4azI5Y3lxcVd2WlM4VGlQTFN5Z1piZ29Ddm8wWE40YzdiM0U1cnQ5NkNvS200MnM?oc=5",
+      "summary": "Anthropic ends Claude data collection test from desktops after privacy backlash CNBC",
+      "badge": "new",
+      "date": "2026-12-29"
+    },
+    {
+      "company": "Anthropic",
       "title": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdzhGbHdMdmU2WFR3LXFrcXJ6aW1pVHA2LVBYX1dyN05BaWdVejBFemhQdjhpcW1jRGdNdXBqaUhJenUtdTMzRlBvajBUR0dKNUgxLWQtM2dmRm9ibENySko0UUFqdnhoVWVibUl2aDVaS2Z0S2U3XzNEV0p5YWZjWVRiWmhRSUdkZ0llU1Nsam5KYTBDUnBjekpubW1SRlo5cUtRYXhEbDJlcmRWYUxoMEh1LVBoY2hNNE1mb0QyaWoxMnc5cjgxS0NpTG5DWEFuREsydzRKeGx2QTZEWHpBVkVGSGZNdEFsc2NiMk1VYmx5YXBsMkFF?oc=5",
       "summary": "DeepSeek beat OpenAI and Anthropic in a $1,000 test. Here's what one economist says that means for the AI trade. Yahoo Finance",
@@ -142,38 +206,6 @@
       "title": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool - Forbes",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
       "summary": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool Forbes Anthropic ends Claude data collection test from desktops after privacy backlash CNBC Claude Desktop privacy backlash tests",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpsbE43TE5iT2FOdVEtVl9oU3AyWkJ6TEdLZ1gwcVJwRjlaTUMxdzlaWWx6TGFIWDM3aXIxNG5vSFpzR2h3aUlxX0lpVXFCX184Y01aNTliaXFEYmRlTWtCRTZwRXd5cmM4MnB5OUczSHdBUl90TjE4N3hLd3dWTndBRHVpVDBWbVVhcGloWG5lT0lFWmNMYVZpa2ZDanNoTHRnY1ZBVzFLRF9IWVJzNHBiSDRsTmdfNU93?oc=5",
-      "summary": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX CNBC",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Would Warren Buffett Buy Anthropic Right Now? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3VpNkVydWp2dWxZUXdLc2NvZFVNd3hfOWNSY2w3VFBhXzBIcXprMm5NWE9WaUZkM1V5MmtJS0U1Tl9GVFFndmFMVjlxWkdFdlFPWS1RdVc2OUVGVEtmZmRtUU5CTE00T0poMGtrLWpvX21tS1M4d08tb3BWeTlodWRUNnZROXVZUV9JQUg1UXk?oc=5",
-      "summary": "Would Warren Buffett Buy Anthropic Right Now? The Motley Fool",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ?oc=5",
-      "summary": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress NBC News",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
-      "summary": "Anthropic turns off cybersecurity test after AI scanned users’ desktops The Guardian Anthropic removes Claude feature that silently scanned your devices The Verge Anthropic collected Claude user data.",
       "badge": "new",
       "date": "2026-12-29"
     },
@@ -198,30 +230,6 @@
       "title": "Microsoft Copilot’s Proactive AI Push: Today in Private Preview, Autopilot Reaches Frontier - Windows Forum",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZkpWOXVZR0ZIanBXQVU3b19FbmZ3WjZ3NW55Tzc0M0tSXzh1bkJ2NzJhcTNlUnR2cXJfdUZUdXFCVFFZU09zU0c1MTctTGtWcHh2blo0cnFWSmFQc0ZZYm9uSFZ6bTY4LS02ZzRxWUxmSWZzUHdYd0lRSkRaaXlfQzFnMXNNMGJFXy1Qd3pDU1U0aERTNVBsRFNWSXZIOExma1Jmb2diSEFFdENXZTdvNTRkcFFyME9UNzJRbzE0d2lsVEFU?oc=5",
       "summary": "Microsoft Copilot’s Proactive AI Push: Today in Private Preview, Autopilot Reaches Frontier Windows Forum",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Meta",
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
-      "summary": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant The New York Times Meta AI chief apologizes after using a slur to describe ‘stupid’ humans CNN Meta AI Chief Apologi",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Meta",
-      "title": "A seductive but dangerous Muse: Meta's AI agent is a taste of what's to come, says RUTH SUNDERLAND - This is Money",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcS1nM0d6R3g5dHUyRkxDUHY5X3hMeEtOQlBiSVRjXzAtLW1lMk1Sell1UjNLSDc4V1ZWeXh4b1VYTnRXVkQ3NTdnaEFRN2dUSDNaWlZIYlJUQ3lpYjVza0d3THVLV1FYSEEzV3lOdmtwRkxQNVFBQVNCUEMwV3pYZjNoNXcxUTdvVEZycVlielFzdWQ0WmNId0NIYUkzVnVPWUdKQWtmcnVONHY3RXJDVVlSWFJJTHY5aFkzdUxhWFdCY3RwdDNpRDdMQWIzUjJUdWYzQzVkTzNNQnUxdWc?oc=5",
-      "summary": "A seductive but dangerous Muse: Meta's AI agent is a taste of what's to come, says RUTH SUNDERLAND This is Money",
-      "badge": "new",
-      "date": "2026-12-29"
-    },
-    {
-      "company": "Meta",
-      "title": "Could AI make human entrepreneurs obsolete? NYT on Meta AI chief's 'unsparing' comments - WSET",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2VpMTdXb1F3ZXBsVTRLMUFBOWpzYlZxdDRnbXVwbEo5eW9LS0F0aUpSZkYzNlBxZ08xaVVvandCSll3Yjl6dTBIV3hoLUZGOTdzbjNQZmZHZFhpb1MwTk1BWENNb09aQy1taWxBTUpFZU43a1QwN1YzYmg5NUpYcjZaNXhfbGFaX0hlbDdZUVZHUm4taDExM3hLeFRUcE9VWEFiWlprNFBoVG9QbzJjVkFUODJQbWY2MlE?oc=5",
-      "summary": "Could AI make human entrepreneurs obsolete? NYT on Meta AI chief's 'unsparing' comments WSET",
       "badge": "new",
       "date": "2026-12-29"
     },
@@ -358,14 +366,6 @@
       "title": "Microsoft wants Copilot to turn your boring PowerPoint slides into \"engaging\" videos - Neowin",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmVGSkpKaURidE54Ui1GZmJ3TjEzNHdQR1BNaW5qdi1IRHloVFB3SDRzQjM5WmJXdHFSWXZqX3FkU1Q4anRONmFpN1NHcThFRWZvOXRIeUZGd1gtZll1Sks2c28tUWdMc21tM3ExN1BKQXJZaXpSWFEyWXZwLWhjb2hYUk1XQVF4ZUFfLXlwR0xFMXpCOWdRazl1YkdzU2JHbDRRc2s4ZE9SWVFVaGQtYw?oc=5",
       "summary": "Microsoft wants Copilot to turn your boring PowerPoint slides into \"engaging\" videos Neowin",
-      "badge": "new",
-      "date": "2026-12-25"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Perplexity's AI Agent Push Fuels 50% Monthly Revenue Surge, ARR Hits $450M - finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fUUZTUFhfTmY3V19raXluUUFqaFFQcU5XQm0tcVlVOHUzUGlWX0xQVWlFd2J2Y2pPRW1IY2J3Vmd2Rk5BOHBwNjgtOFVzR1lSVE0wMWc5NGlKR0NUYktTdw?oc=5",
-      "summary": "Perplexity's AI Agent Push Fuels 50% Monthly Revenue Surge, ARR Hits $450M finance.biggo.com",
       "badge": "new",
       "date": "2026-12-25"
     },
