@@ -1,14 +1,6 @@
 {
-  "updated": "2027-01-01T14:22:47Z",
+  "updated": "2027-01-01T23:09:37Z",
   "signals": [
-    {
-      "company": "Anthropic",
-      "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1QxMEJjVVpFOHRFQTRCbHNYUDlENzVzWC1fRlBNS1dEY1d2a2xUMEhzaWJvV3l6b0pmcGo4RVVQY2dLNllxbDB5ZDVKRklXemM3cURxR3haNUpBMU5ENmp1LURURE1HQlh0X3UwZkJjMmNOT0VaZDVNaldOQ0EyRU1WaEhtMzVkZUMtMkswZFhxWmZZNXJkdXlaNlg?oc=5",
-      "summary": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm Business Insider Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift Forbes Anthropic's data scandal grows",
-      "badge": "new",
-      "date": "2027-01-01"
-    },
     {
       "company": "Anthropic",
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC",
@@ -19,9 +11,57 @@
     },
     {
       "company": "Anthropic",
+      "title": "Anthropic's data scandal grows as more tracking tools surface - Axios",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
+      "summary": "Anthropic's data scandal grows as more tracking tools surface Axios Anthropic says it ‘unintentionally’ sent chat and location data to a third party The Verge Anthropic to audit data practices, vendor",
+      "badge": "new",
+      "date": "2027-01-01"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic Cuts Off SpaceX After Engineers Caught Using Its AI to Train Grok - SFist",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU?oc=5",
+      "summary": "Anthropic Cuts Off SpaceX After Engineers Caught Using Its AI to Train Grok SFist",
+      "badge": "new",
+      "date": "2027-01-01"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1QxMEJjVVpFOHRFQTRCbHNYUDlENzVzWC1fRlBNS1dEY1d2a2xUMEhzaWJvV3l6b0pmcGo4RVVQY2dLNllxbDB5ZDVKRklXemM3cURxR3haNUpBMU5ENmp1LURURE1HQlh0X3UwZkJjMmNOT0VaZDVNaldOQ0EyRU1WaEhtMzVkZUMtMkswZFhxWmZZNXJkdXlaNlg?oc=5",
+      "summary": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm Business Insider Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift Forbes Anthropic's data scandal grows",
+      "badge": "new",
+      "date": "2027-01-01"
+    },
+    {
+      "company": "Anthropic",
       "title": "Anthropic to audit data practices, vendor ties after privacy incidents - Reuters",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
       "summary": "Anthropic to audit data practices, vendor ties after privacy incidents Reuters",
+      "badge": "new",
+      "date": "2027-01-01"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Who will control your PC in 2027: Microsoft, AI, or you? - PCWorld",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcjVTaVI3QlE3WGNRbUgwT2o4OUFXWC03c0szVHBlMFBKcjA2cW1VZ3dnTVJpekpzQzJtMjZKTGdWN3F0NjZtMTlGTXBPSHJLT0liRGNKM2xySVdTOEdyOGlYLVowTjdwbl9GMXhwLUVQTmtIaEozeEFaNnA3UTF4MWJVQ1BGQlA0bE9HT0V3MDV5anJqeTN6RGdwak16UQ?oc=5",
+      "summary": "Who will control your PC in 2027: Microsoft, AI, or you? PCWorld",
+      "badge": "new",
+      "date": "2027-01-01"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Microsoft AI chief predicts you'll campaign for \"AI rights\" in 2027 - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdE9HV0dILWRKZmxnUU05T1dablY5c21jR2RaalpUbURMMVczUEF5QUs5YjY1a2ZjTFVQb3d2eml0b3F6M1F2eVVGeWJidWZ6M2U1enh0TDExcnlHRU9qLWxfc2EwY3FqbHNtNGJaelYwbEEtSFQ3S2JLQmwwaEw4UmE0dEFuUllqTjJJaFlGcGNQbnJZSHc?oc=5",
+      "summary": "Microsoft AI chief predicts you'll campaign for \"AI rights\" in 2027 Yahoo Tech",
+      "badge": "new",
+      "date": "2027-01-01"
+    },
+    {
+      "company": "Microsoft",
+      "title": "Windows AI Agents: Copilot Previews, ChatGPT Skydive and Desktop Permission Controls - Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0FhTUM2b25uaGxIekRmTlJxU3VZUkJwYndoaFljMmhJa3dVWlZJT0hITUFhaWpfTm04WndQRkVvbHhsZHRGQlVoN0pvU0RuUy1qdUphM0xPSGRfQUxNZGg2bUZGcC1MLVIzTGh6SjVaTUZoN0NncTRkZnEwb0RhMjhUMV9PYWthN01naEVRUENaUTR3Yy1seVJma1hFSEd3QmxIdms5MXNCMVNsVUZYcFZCX0VRZnNPaHNGbg?oc=5",
+      "summary": "Windows AI Agents: Copilot Previews, ChatGPT Skydive and Desktop Permission Controls Windows Forum",
       "badge": "new",
       "date": "2027-01-01"
     },
@@ -62,6 +102,14 @@
       "title": "Apple begins Mac mini final assembly in Houston",
       "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
       "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2027-01-01"
+    },
+    {
+      "company": "Perplexity",
+      "title": "Perplexity AI Predicts a Wild Rebound to $125 for Solana: Could This Happen? - Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMEVLRzduX1NLZHlnUEY4V0NaTHpoVmpFcEdFVHI0Q0RKVHgyUk5oX3RXZTBOdExLZ185NXZoTW5hdUtvYXM1TWgyUlowa3h3Mm1ySUZ6QUJEX3J3SWxROHZzOWF5YTMzQUcybmN4dktVYy1pRlBxVUsxZ3hGUm8?oc=5",
+      "summary": "Perplexity AI Predicts a Wild Rebound to $125 for Solana: Could This Happen? Cryptonews",
       "badge": "new",
       "date": "2027-01-01"
     },
@@ -110,22 +158,6 @@
       "title": "Anthropic gives Microsoft a new kind of rival - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzhxeTdXeGxQRXptb3pWNW0yYk1xZFNncUZrSlg2eVgxNFdydzBwNTdLeEtFM0ZyQTdmNWlscFJGamd6Q2hybkxTaVJSYWRtdExFQ25hcGI0MU91WVY4V0paQ3ZCLURNOC1RVGxwbTVlX0NRVUhqMHNkY3F3NE1IeDh1TlluUGZmM3ZHeXpmOGdoay1ZckdIcG1jbnJldw?oc=5",
       "summary": "Anthropic gives Microsoft a new kind of rival Business Insider",
-      "badge": "new",
-      "date": "2026-12-31"
-    },
-    {
-      "company": "Anthropic",
-      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor - SecurityWeek",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa1dpMXJRd0xRdm9sLWU5WHVNOGNTcnJFMTg0WXhGMjJZeHNtYlM4Yks4c0ZFdFpBNnR1ZmdwcVN5aGQ1YkQtLW5RZ3Z1Xy1HMGY3bDAtdGJKZzJ0R3VXWEJEWU9xOWJteV9PSTdfQkZuLWRzbUd4bjJrSFBhQVRhOVZ4TzZsMXowYnc1UF9ZZXh3X21QX1hXWFN0UmV2eGZNX3llX05sSk5RUdIBrwFBVV95cUxNUldCeGtZckd3TnNnV01LaG8welNTNEhZMG12a3FjTTJNS211NGdKQzJyaml5ck5fWmRKZ0x6ZXQ0LV9kMmFfbUwwSExqcnVvNXcyLUwtTnJURDNEN2tnSkFMY3NPYzZGZWRaV0FZNExKdUQtZDJLT3Jmd3Q2MlRqcFFLa0tYN2lXVHBWOGU0N3BYM1FhcWhPdF9tZ0wtZFJzLTZKZ1pyRnRUMnZtMUtz?oc=5",
-      "summary": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor SecurityWeek",
-      "badge": "new",
-      "date": "2026-12-31"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic blocks attempted cyberattack following Google AI code theft - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5",
-      "summary": "Anthropic blocks attempted cyberattack following Google AI code theft Euronews.com",
       "badge": "new",
       "date": "2026-12-31"
     },
@@ -195,9 +227,33 @@
     },
     {
       "company": "Meta",
+      "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces - Fox Business",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VTRmw0LWZ5YUZGRkNKbzNiVUhhblU1Z2FZMnNfX1FuMWpkeXgzb3hOYklrellKemxQNWxrZnVFNEJaZmFJcGFnVk5wZGJUYVNvVjVOb2ZWZFdoRVVnZUpVMkpoS3FMTWlNa3BUUlhOYzdnTENSNFJzSnVIZVhaYVJqRmNiS3ZOLVhMWkNiLVhtSHctd0xxLVI4XzBmX1poNlRIMk5mdXZKVm9tZ3BkMtIBtgFBVV95cUxPbGNqdjcwVWxCTHFWN243WWNUWG5hRFBYUUYybHMxZVNuaDdWUlZHWFI5eTRtOUFsXzVYZ01PVkxRTWZkcVJRY3NvYkRRenNhdmUtdVBHbmhldmR4SVcxMURhTV9SUzhsd0lDV0VnalpmTllwYnVXbW4tUWMzbEk4bVMzcnhuUWFhclZvQzNmMW9mdFZxeFFMd2NwNGNZY0Jha0dpcUlHNVVtUzZob2hOT3dUOTBkUQ?oc=5",
+      "summary": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces Fox Business Meta AI Chief Alexandr Wang Reportedly Called Humans ‘Retards’—Said AI Will Replace Us Forbes Meta A.I. ",
+      "badge": "watch",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Meta",
       "title": "Meta AI chief apologizes for disparaging humans - CNN",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1kwNkhoX1U3MjJwRWNubzV3NEVzN05BZnNoRi1VY2JnLUM2TXRzUkJqQnFpQUxmVVpSTUJuZ1FkeHlIVUYtOUtaa0h0RkMxWUg0SXhCYWlVQ1dmY3ZDNl82aFNCd3pPSFIzMXQ2cWppWmgxMnNsb0FfNU5WVFlOa05UaWlUeGNCWmlNQkxSLUxXU0FqZG1GM1JsYUVMeEI5Y2U5emtaMGI4b013MnlUSHRjMmVlcnlfYkFXNUZR?oc=5",
       "summary": "Meta AI chief apologizes for disparaging humans CNN",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Meta",
+      "title": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HR3VyT2lsVnoxWHd1VDlCYkh2dFY1RkJ5eTh6UWdzNFlrQ3d4ZW8yLTF0VXMwTW9mSEkwdHZQYmdRNHZLUVA3VVlEUHlBZFJOOGRTWFRCZ3pETVFBcW1EY2FhMGFEalRYRVY0a2NZeG5PWHVLeEswYk42eXQ?oc=5",
+      "summary": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books WSJ",
+      "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show - Futurism",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSEk4aXdFNW1LcFBaX2tkNnJ5aGRfdE9NSGltMzhsUGg5V2dTM0tVM3RocGs1NnM0OWVqZjJmNGotZ1pESEZVdEdPLVI5MmFIeE8wUmc2V3lUNXRIV01GMllwNDBKTFJqY19XcGZQTGRKNTFIajJMVXVfTW5DVG1DbDg2UjlQem5f?oc=5",
+      "summary": "Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show Futurism",
       "badge": "new",
       "date": "2026-12-30"
     },
@@ -207,14 +263,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28?oc=5",
       "summary": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio BBC",
       "badge": "watch",
-      "date": "2026-12-30"
-    },
-    {
-      "company": "Meta",
-      "title": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HR3VyT2lsVnoxWHd1VDlCYkh2dFY1RkJ5eTh6UWdzNFlrQ3d4ZW8yLTF0VXMwTW9mSEkwdHZQYmdRNHZLUVA3VVlEUHlBZFJOOGRTWFRCZ3pETVFBcW1EY2FhMGFEalRYRVY0a2NZeG5PWHVLeEswYk42eXQ?oc=5",
-      "summary": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books WSJ",
-      "badge": "new",
       "date": "2026-12-30"
     },
     {
@@ -230,22 +278,6 @@
       "title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans - WSJ",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGxvOXIxb2Rla1RLZDlwcHd6b2Y2eUtTSUZiN0pqanVQUU1tb3VaTDlwZXBfTnRUYTVmQ1RZTzhrcFFZRUhVTDFFOUFQQ3BuakFWSkZVSENLMVp1VlRDbXFVR3NJcW1pczlETGlUYlpkeDhpdkFmLTNNRkgwN3dDb2JFdmxaZTNCUU42MkFWN3FNZS0xcExzVg?oc=5",
       "summary": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans WSJ",
-      "badge": "new",
-      "date": "2026-12-30"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
-      "summary": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur The Guardian",
-      "badge": "new",
-      "date": "2026-12-30"
-    },
-    {
-      "company": "Meta",
-      "title": "Meta AI chief apologizes for using a slur at private event - PBS",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWtBakJ5ODlienIyQlY1VWJ3aE1IRVQ5ODV1b3RpeFZ4QlFRNXhrbmlVR2NSeWZzcGJrcF9RcXYxMGhQM0VMSUpFdzRZcVJhcDBYdFRWM0FKU3lfY3B3R2h5a0xjV0RoZ0Q1eW9XZEkwMXVSZzVLcGZweDE4U24wSFFEWmN1YkRycHRzTERjLXA3Q1NMYmxxZXl3?oc=5",
-      "summary": "Meta AI chief apologizes for using a slur at private event PBS",
       "badge": "new",
       "date": "2026-12-30"
     },
@@ -282,6 +314,14 @@
       "date": "2026-12-29"
     },
     {
+      "company": "Perplexity",
+      "title": "Is Perplexity AI Free? Yes, but the Free Plan Gets 3 Pro Searches a Day - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yYVVra3FKcm9LbXhxSWFkRkRIYi1nblBtSVVSay1JMUg5UnBKemJrd2VvNmNQaGV0dXg2aXBmME1vLTRndEg0YldYNmRGUHNjR3Qydw?oc=5",
+      "summary": "Is Perplexity AI Free? Yes, but the Free Plan Gets 3 Pro Searches a Day Fello AI",
+      "badge": "new",
+      "date": "2026-12-29"
+    },
+    {
       "company": "Google",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -302,14 +342,6 @@
       "title": "Microsoft exec once wanted its own AI model, now calls Copilot's rival-powered approach “awesome” - Windows Report",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnNFOVVGdkxUNnpWeVoybXYtUzFZQXhhWUdyckhhRklpeDJoMUlSSkE1U0pRQ3o0ZHpmOVl5S0tsdk55N2JmUjFKcFA4QWU3aGhXYWEtSXF0Yk81UDgwX3lacDNMVHRfN2VJZ05YMzlsQlAwaFV3SXpMTGZaTy1VU01YdXZ3UUJmeUFrYVNJVkl4T0E4Zm5UWEZUSkFWb2xiS1d2Szl2NTV0anl6NlJaNEFOdmhxbGloSWw1bA?oc=5",
       "summary": "Microsoft exec once wanted its own AI model, now calls Copilot's rival-powered approach “awesome” Windows Report",
-      "badge": "new",
-      "date": "2026-12-28"
-    },
-    {
-      "company": "Microsoft",
-      "title": "20 don’t-miss Microsoft 365 features introduced in 2026 - Computerworld",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3VYY2lQZWhpR0VUY2FfUUdOUW93b2g0Q2szcHhuQVFtU195LUNUQjEybXBtcGd5aUwydHQ5d0gwdW9nTXJnUXFXODdnOVgtS1ROTWFsd0YzeVZlZWtmWWxkS1dLVFJkTGlSdXBMZXRvM0k1bDE3TGtvSXh5bGJLWndQLTVEblZUZVdaUjA0dzJya1hkR2tDekI3c0xTdG9Rc0hXZA?oc=5",
-      "summary": "20 don’t-miss Microsoft 365 features introduced in 2026 Computerworld",
       "badge": "new",
       "date": "2026-12-28"
     },
@@ -346,42 +378,10 @@
       "date": "2026-12-28"
     },
     {
-      "company": "Microsoft",
-      "title": "\"It stinks that we don't have our own model,\" a top Microsoft exec once thought, and now Copilot Cowork has five Claude models and none of Microsoft's - Windows Latest",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQYjV0ZUZCVW0yT21rWUFuZjRlbURMX0JjTTB3elFRMEEyVmtrNkdHeU9veXZRcmNWSTNfTllLYnhQb0ozUGJYdDMtM3ZtOVVURzZrZEstU2xlZWRJbXdSZnlrSjh3U0VWRjBfeVBDRzVNc2RxRWtnQU10LWdVTHBDQlAxVnJPTDhVdEdkRnVWdU1UNGtnNlpOZ29DODFMelhOZXc4MkhRQlFRVm83eHdOOGczT2ZFbFNZVERTbTluWmI1dGlHYTlZNW1ESWkwSVhUaWhYcnBxS1hGRm5OLU9nWDBjQi1lajNGUHpYdHVvUXF1MzMwTmhVV191Z2V1Y1ZzM09lLVIweUg0c3F2c05wRU9iUkc?oc=5",
-      "summary": "\"It stinks that we don't have our own model,\" a top Microsoft exec once thought, and now Copilot Cowork has five Claude models and none of Microsoft's Windows Latest",
-      "badge": "new",
-      "date": "2026-12-27"
-    },
-    {
-      "company": "Microsoft",
-      "title": "Claude and Copilot helped Microsoft rebuild Photos app with over 1,000 AI-written commits - Windows Report",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdXRqbnFfekIwa1Uxa1BvenUzbWVrMjVMZGg1cDlHUm93ZUtLOWZZMXp3TXJxTEZ1MUtaWjNxRzR3ZHJlSS0xMlhWTC1Fa2J2ZTVOSHdZc3BTSC1heVhwcHVBOFdXU0xKQXRMVnNMblMxdTN5UXYzbUZiWEhZem5uNEp0YUwtRUszWlNMaW9wSHNQWURsNUZBSFFVTjc0RkJsWU81cHB2eTBoVTlBeXpDNGk1T01mUQ?oc=5",
-      "summary": "Claude and Copilot helped Microsoft rebuild Photos app with over 1,000 AI-written commits Windows Report",
-      "badge": "new",
-      "date": "2026-12-27"
-    },
-    {
       "company": "Perplexity",
       "title": "A year after sending legal notice to Perplexity over Comet, blocking OpenAI's Dots, and showing door to M - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQX0M2OERpU2tGUDhGMzMyMWUxNm5SM0VBaHZ5bEJtWC15M2c0QXo5ek9jRGhENERvQXI3LV9nNmFGUThSc3R5dnR6UXNsaVUtc2tiSTNtek9jSUFqYldwLXY1TTFzX2RfT1VFQU5TMGgwd3Q5bElLMHE2ZzVIRGxpVksyMVEwSFhZc01RYjAtVHlZX1c4M1JKNVVVLUdTMUR2cjhuRE9VR0hGTGtCY2tDcmRXVzlPSWJaR1JqdUdXS1NOMmEzOERNcUNRT2t1ZHZlc2VpOVBlVnVpTDFLbU1weDI3eXlra25hMm5RVHV2T0FqLUpKWkd4NTJmaExIT0pkaXR6c0s4TUZRekV6ZllsdHpsa2N0VVV2M2dpZjc5LVV6QWpyMG81aGwweGlRb0h4T1BPcGdGYTI2enhBQU5MY29WNFUtWXp2MzVMN2Y5dnF4VFB0by1LZlgxbnQ1N0VLbGZJZEpUazBVdmNPQ2NmQXdJMUc1SWFrMTJpaWRydVd2QnR4YzNlLUQzeURic1NLdXVCQS1EWjFCY1dMbllUdDNQTVY1S0RQVzEzTHpJeDgzaF9SVFBQN0dwVEoxZ0hxYWfSAccDQVVfeXFMTUpGU18xNi1HbHNoNmlpeFRjYzJFNGdvMjh0TTFhVGJrR0lXZ2FheU1BUzFRbzhTcGR4ZmZrSVdOZTJQUS1XSTNKSXZPX1EyaEk5MlBBREg2TkRRYlQ1a0hzZXpMU1c3WURLX3dIR3ByN2c3RFRIZ1Uwc250NHR0dkFiQXZmTmhjdlo0OC1KRm0wNkRFRmZ3VWJSMG10R0xvLVFxS2VScGlPSFFrWjROT3JRakRZcUZqQl9XUFNPOWRoNGpiT0ZGMmZfeHBxeHRxcS1yMUhLWjlTTWQ0Q0l6bUNIYmFsaG9FRXNsdmhYanBGOFZHTVVTb0I0Q3BFQzZfbFVXaUhHbGdIUWYzM3d6NFZfZ2VuQlpCNFVkMEw0V1lZS04tVkFmRGFBdU5aTUFyWDRIbHRCV0xNMGlVbGtLdDBSd0Y1UDBSXzJjVDVVRFc5dXh5YzZhV0dkWmY0V2NUSTl3ZWc2MmxFUkt3eHAzcjBweERPQlJCWDROem9GWlZjQUZJSGNkSzlDWUlSVUtaODE1el94Z2pkclR4Z3dBa2lFbjhzRXRoVy1qZEdEdUxwU2stOTVTMFhONVVzYUxYWTMydDY4Uk0?oc=5",
       "summary": "A year after sending legal notice to Perplexity over Comet, blocking OpenAI's Dots, and showing door to M The Times of India",
-      "badge": "new",
-      "date": "2026-12-27"
-    },
-    {
-      "company": "Perplexity",
-      "title": "AI makes 3D video of honeybee's life, creates 230 wingbeats/second | AI built a custom hardware-accelerated renderer | Inshorts - Inshorts",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMEU2blF6ckJnSGc3QmVhdFBqRF9OMGlKZTRDeFF4UXlCQ0lkdV9mYndkazVuc0xGeVlMWl9DdklZaXdlX0hGOGE0M01DRGlzRnNfa2ZhdmxaTm9iV1R4Q2xrWFlMUXRpR3VkMVE3Z0VnVm5hUEVlcWdHUUsybFU1OFV0elRtN3BLYmt3dHlKTE9TaTcxSzd3WU9oNWVINTNpbUd2Qmc5MFVxSzJOZlHSAbMBQVVfeXFMTTBRUGZkdFZZUk1pOTlBV0lJRG9sMnR1d0ZsdmNPbDJ5WlpBcUYtblB3UkczbFhHVDRWaEpGSmZ0ZUE5dlpWZF9QTDhJSW11MlluRG94ZTlmS0VxV3EyVnA4cnZUUC1oVHA4NEItTU9tWUMwQ1VXeERNVEh6NlY2VTdQLXVNOWJxTVA0YWtjcXdMMXcwejRLQWxLc3JOUFNFTjhiUkZFOW5JWTZYakVzV19TYXM?oc=5",
-      "summary": "AI makes 3D video of honeybee's life, creates 230 wingbeats/second | AI built a custom hardware-accelerated renderer | Inshorts Inshorts",
-      "badge": "new",
-      "date": "2026-12-27"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Perplexity beat Amazon on the desktop. The iPhone is another matter - PPC Land",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajM0MHZ3RmZpcHVqc1VZbGU4Q0lzVWJjM0tQRGE1UHZaLWNYWVdrWmNScnlURUM4SGhUbDRyWUZzSkJRT254Q1JmMG1WX1hVdmVhcEpGQVpWd1NuQllmSVNYZ0xWTWhweGhsbkx0SDBRc2xybUluVFdSdlNoZUd2VHB4LVJEaDNIMk5jZA?oc=5",
-      "summary": "Perplexity beat Amazon on the desktop. The iPhone is another matter PPC Land",
       "badge": "new",
       "date": "2026-12-27"
     },
