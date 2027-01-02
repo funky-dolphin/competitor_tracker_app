@@ -1,6 +1,54 @@
 {
-  "updated": "2027-01-01T23:09:37Z",
+  "updated": "2027-01-02T04:34:05Z",
   "signals": [
+    {
+      "company": "Anthropic",
+      "title": "AI Companies Face Backlash Over Mishandling of User Data - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREprdlZMcHV4NU5tc0dYU0o3Mk5RWUx6RWlWdDZhRVpRSHpUMXoxTTYxRnJlUklhcmladlF5c0d2Z01OZ2RMOTlBdndkVHQxUUhSRDFOSUx2OXVOeG1KbzlPWUkxQ2NnaXY4YXdJcmhIQ3JFWHh4Q1NfR0F2NkNiVWx1b3F4RV8zdTZEaFFkam5hTnJPSWg3RA?oc=5",
+      "summary": "AI Companies Face Backlash Over Mishandling of User Data WSJ",
+      "badge": "new",
+      "date": "2027-01-02"
+    },
+    {
+      "company": "Apple",
+      "title": "Watch the 2026 MLS Cup live on Apple TV",
+      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
+      "badge": "new",
+      "date": "2027-01-02"
+    },
+    {
+      "company": "Apple",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "badge": "watch",
+      "date": "2027-01-02"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Home Collection available starting today",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
+      "badge": "new",
+      "date": "2027-01-02"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple Music introduces Selfie Sing",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
+      "badge": "hot",
+      "date": "2027-01-02"
+    },
+    {
+      "company": "Apple",
+      "title": "Apple begins Mac mini final assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
+      "badge": "new",
+      "date": "2027-01-02"
+    },
     {
       "company": "Anthropic",
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC",
@@ -13,7 +61,15 @@
       "company": "Anthropic",
       "title": "Anthropic's data scandal grows as more tracking tools surface - Axios",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
-      "summary": "Anthropic's data scandal grows as more tracking tools surface Axios Anthropic says it ‘unintentionally’ sent chat and location data to a third party The Verge Anthropic to audit data practices, vendor",
+      "summary": "Anthropic's data scandal grows as more tracking tools surface Axios Anthropic says it ‘unintentionally’ sent chat and location data to a third party The Verge Anthropic Apologizes for Sharing Claude C",
+      "badge": "new",
+      "date": "2027-01-01"
+    },
+    {
+      "company": "Anthropic",
+      "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVVHLTBGQzd0enphekswdzNINS1EdDh2UTZ2V0I0SFRVM0hCRHFhNG01bG1wc2dveUVSc1ZfYk9ZbW92TE1WLUFqal9XQ1lFeGZmd0dodk9QbEdEOW1WV2dRbFQ1M3c0by1GQlZOenJwTjkybTRYWWk4aEpNSWJ1YmpXWjc4SVVqRW9mLTZIS1phTlozSWtRYVI5TQ?oc=5",
+      "summary": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. Yahoo Finance",
       "badge": "new",
       "date": "2027-01-01"
     },
@@ -66,50 +122,10 @@
       "date": "2027-01-01"
     },
     {
-      "company": "Apple",
-      "title": "Watch the 2026 MLS Cup live on Apple TV",
-      "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
-      "summary": "On December 18, fans in more than 100 countries and regions can watch the 2026 MLS Cup championship live on Apple TV.",
-      "badge": "new",
-      "date": "2027-01-01"
-    },
-    {
-      "company": "Apple",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-      "badge": "watch",
-      "date": "2027-01-01"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Home Collection available starting today",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
-      "summary": "Select Apple Home Collection accessories designed in collaboration with LG Electronics and Schneider Electric are now available for purchase.",
-      "badge": "new",
-      "date": "2027-01-01"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple Music introduces Selfie Sing",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
-      "summary": "Apple Music released its highly anticipated Selfie Sing feature, which lets users perform select tracks, capture the moment, and share it with friends.",
-      "badge": "hot",
-      "date": "2027-01-01"
-    },
-    {
-      "company": "Apple",
-      "title": "Apple begins Mac mini final assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "summary": "Apple today announced it has begun shipping Mac mini from its Houston facility for the first time, with units reaching U.S. customers next week.",
-      "badge": "new",
-      "date": "2027-01-01"
-    },
-    {
       "company": "Perplexity",
-      "title": "Perplexity AI Predicts a Wild Rebound to $125 for Solana: Could This Happen? - Cryptonews",
+      "title": "Perplexity AI Predicts Solana Rebound to $125: SOL Outlook - Cryptonews",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lMEVLRzduX1NLZHlnUEY4V0NaTHpoVmpFcEdFVHI0Q0RKVHgyUk5oX3RXZTBOdExLZ185NXZoTW5hdUtvYXM1TWgyUlowa3h3Mm1ySUZ6QUJEX3J3SWxROHZzOWF5YTMzQUcybmN4dktVYy1pRlBxVUsxZ3hGUm8?oc=5",
-      "summary": "Perplexity AI Predicts a Wild Rebound to $125 for Solana: Could This Happen? Cryptonews",
+      "summary": "Perplexity AI Predicts Solana Rebound to $125: SOL Outlook Cryptonews",
       "badge": "new",
       "date": "2027-01-01"
     },
@@ -117,7 +133,7 @@
       "company": "Meta",
       "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
-      "summary": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers The New York Times",
+      "summary": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers The New York Times Meta AI chief apologizes after using a slur to describe ‘stupid’ humans CNN Meta AI chief apologiz",
       "badge": "new",
       "date": "2027-01-01"
     },
@@ -142,22 +158,6 @@
       "title": "Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's Batch. - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMG5OU3hSN09wLVFYUG1zbnBiUW9SNW4yVHJHWThTRGRyUFZUREJoMzIxZUk1V2pHTGJYN19idmpxOUkxY2lfMXBYcW1QblBuc3RqT1kyaDZ5cVA5NS1nVkNLQkhJVFhtTVNNWUppbElxZWlvcjZIUGswWXJPMTFOWVpuckJidDkyLTBLTUh2UVFSb3hEZWMwQVBDQ0I0WDkzd1JWc1gwbnpsNnBUNllhWU1ZUzczWlRZVWJBbFdwRlUxTHdvZi0wYmRyY2drSUNjNDZrdmlibHRWdmpyYTQ0ZVdMVmwtRVdfNUdiWkhMWQ?oc=5",
       "summary": "Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's Batch. The Motley Fool",
-      "badge": "new",
-      "date": "2026-12-31"
-    },
-    {
-      "company": "Anthropic",
-      "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWjZKRW5SVW9RQXRKYzNzYUh2ZmFTVjYxTFhmbVRvUGtqQU5TeHV4SlhXLU56c1ZwLVBrRF92aTd2QVZaWFpYVkxNQWQ1cWc0ZE5WN3VnakloQ01fWXJNdEl1eEdwZkNvSDh0TVhWMXhQNDlISFFMbk9oTDJKeGphSk9mR0M4MjlSdzZrQmwtbUVBdXVDYmJ3MUZScWU4ZEhLRlI1WXNfTW12b3piWEE?oc=5",
-      "summary": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls Bloomberg",
-      "badge": "new",
-      "date": "2026-12-31"
-    },
-    {
-      "company": "Anthropic",
-      "title": "Anthropic gives Microsoft a new kind of rival - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzhxeTdXeGxQRXptb3pWNW0yYk1xZFNncUZrSlg2eVgxNFdydzBwNTdLeEtFM0ZyQTdmNWlscFJGamd6Q2hybkxTaVJSYWRtdExFQ25hcGI0MU91WVY4V0paQ3ZCLURNOC1RVGxwbTVlX0NRVUhqMHNkY3F3NE1IeDh1TlluUGZmM3ZHeXpmOGdoay1ZckdIcG1jbnJldw?oc=5",
-      "summary": "Anthropic gives Microsoft a new kind of rival Business Insider",
       "badge": "new",
       "date": "2026-12-31"
     },
@@ -227,14 +227,6 @@
     },
     {
       "company": "Meta",
-      "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces - Fox Business",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VTRmw0LWZ5YUZGRkNKbzNiVUhhblU1Z2FZMnNfX1FuMWpkeXgzb3hOYklrellKemxQNWxrZnVFNEJaZmFJcGFnVk5wZGJUYVNvVjVOb2ZWZFdoRVVnZUpVMkpoS3FMTWlNa3BUUlhOYzdnTENSNFJzSnVIZVhaYVJqRmNiS3ZOLVhMWkNiLVhtSHctd0xxLVI4XzBmX1poNlRIMk5mdXZKVm9tZ3BkMtIBtgFBVV95cUxPbGNqdjcwVWxCTHFWN243WWNUWG5hRFBYUUYybHMxZVNuaDdWUlZHWFI5eTRtOUFsXzVYZ01PVkxRTWZkcVJRY3NvYkRRenNhdmUtdVBHbmhldmR4SVcxMURhTV9SUzhsd0lDV0VnalpmTllwYnVXbW4tUWMzbEk4bVMzcnhuUWFhclZvQzNmMW9mdFZxeFFMd2NwNGNZY0Jha0dpcUlHNVVtUzZob2hOT3dUOTBkUQ?oc=5",
-      "summary": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces Fox Business Meta AI Chief Alexandr Wang Reportedly Called Humans ‘Retards’—Said AI Will Replace Us Forbes Meta A.I. ",
-      "badge": "watch",
-      "date": "2026-12-30"
-    },
-    {
-      "company": "Meta",
       "title": "Meta AI chief apologizes for disparaging humans - CNN",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1kwNkhoX1U3MjJwRWNubzV3NEVzN05BZnNoRi1VY2JnLUM2TXRzUkJqQnFpQUxmVVpSTUJuZ1FkeHlIVUYtOUtaa0h0RkMxWUg0SXhCYWlVQ1dmY3ZDNl82aFNCd3pPSFIzMXQ2cWppWmgxMnNsb0FfNU5WVFlOa05UaWlUeGNCWmlNQkxSLUxXU0FqZG1GM1JsYUVMeEI5Y2U5emtaMGI4b013MnlUSHRjMmVlcnlfYkFXNUZR?oc=5",
       "summary": "Meta AI chief apologizes for disparaging humans CNN",
@@ -255,6 +247,14 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSEk4aXdFNW1LcFBaX2tkNnJ5aGRfdE9NSGltMzhsUGg5V2dTM0tVM3RocGs1NnM0OWVqZjJmNGotZ1pESEZVdEdPLVI5MmFIeE8wUmc2V3lUNXRIV01GMllwNDBKTFJqY19XcGZQTGRKNTFIajJMVXVfTW5DVG1DbDg2UjlQem5f?oc=5",
       "summary": "Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show Futurism",
       "badge": "new",
+      "date": "2026-12-30"
+    },
+    {
+      "company": "Meta",
+      "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces - Fox Business",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VTRmw0LWZ5YUZGRkNKbzNiVUhhblU1Z2FZMnNfX1FuMWpkeXgzb3hOYklrellKemxQNWxrZnVFNEJaZmFJcGFnVk5wZGJUYVNvVjVOb2ZWZFdoRVVnZUpVMkpoS3FMTWlNa3BUUlhOYzdnTENSNFJzSnVIZVhaYVJqRmNiS3ZOLVhMWkNiLVhtSHctd0xxLVI4XzBmX1poNlRIMk5mdXZKVm9tZ3BkMtIBtgFBVV95cUxPbGNqdjcwVWxCTHFWN243WWNUWG5hRFBYUUYybHMxZVNuaDdWUlZHWFI5eTRtOUFsXzVYZ01PVkxRTWZkcVJRY3NvYkRRenNhdmUtdVBHbmhldmR4SVcxMURhTV9SUzhsd0lDV0VnalpmTllwYnVXbW4tUWMzbEk4bVMzcnhuUWFhclZvQzNmMW9mdFZxeFFMd2NwNGNZY0Jha0dpcUlHNVVtUzZob2hOT3dUOTBkUQ?oc=5",
+      "summary": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces Fox Business Meta AI Chief Alexandr Wang Reportedly Called Humans ‘Retards’—Said AI Will Replace Us Forbes Meta A.I. ",
+      "badge": "watch",
       "date": "2026-12-30"
     },
     {
